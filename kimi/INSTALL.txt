@@ -1,4 +1,4 @@
-xc-compliance · Kimi Work personal plugin v0.2.11
+xc-compliance · Kimi Work personal plugin v0.2.12
 
 ## Import into your personal plugins
 
@@ -27,3 +27,5 @@ If the plugin returns no tool result, say the evidence could not be retrieved an
 Send only minimal generic product or hazard terms, or an exact public official URL and locator. Do not send customer files, personal details, credentials, or confidential information.
 
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
+
+Version 0.2.12 updates the public website links in the plugin manifest. The read-only Kimi Work tool-call acceptance was performed on 0.2.11; this metadata-only source update has not been re-imported in a live Kimi Work client.
