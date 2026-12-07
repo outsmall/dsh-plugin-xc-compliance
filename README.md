@@ -6,11 +6,15 @@ The service uses frozen evidence. Responses identify source URLs and evidence sc
 
 ## Install and enable
 
-Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5.
+Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. The [dsh.pub catalog page](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) pins this bundle to commit `b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610`:
 
-    dsh plugin --profile web add github:outsmall/dsh-plugin-xc-compliance
+    npx dshpub add outsmall/dsh-plugin-xc-compliance --ref b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610
 
-This installs the public GitHub source into the web profile. To install into another profile, replace web with that profile name. Then open Plugins and enable the component; installation leaves it disabled by default.
+On Windows, `dshpub` 0.1.1 can fail with `spawn dsh ENOENT` after validating the bundle ([upstream issue](https://github.com/dsh-pub/dsh-pub/issues/233)). Use the native CLI shim instead:
+
+    dsh.cmd plugin --profile web add "https://github.com/outsmall/dsh-plugin-xc-compliance.git#b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610"
+
+The native Windows command was tested in an isolated DSH home with DeepSeek Harness 0.2.2-rc.5. Both commands target the public GitHub source and the web profile. To use another profile, replace `web` with that profile name. Then open Plugins and enable the component; installation leaves it disabled by default.
 
 Enabling the component discovers exactly two read-only tools. No XC API key is required.
 
@@ -40,7 +44,7 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
 
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
-This author-maintained index pins version 0.2.0 to source commit `7c4a7c6eab71698f177006e743ecc3fa65e17d39`. DSH does not bundle this index by default. It is not a curated registry listing or DSH endorsement. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub community-directory submission is still pending.
+This author-maintained index pins version 0.2.0 to source commit `7c4a7c6eab71698f177006e743ecc3fa65e17d39`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic and pins a later docs/index commit; the plugin runtime files did not change between those commits. Directory inclusion is not a DSH endorsement.
 
 ## Verify
 
@@ -60,7 +64,7 @@ Send generic product or risk keywords and public URLs. Keep credentials, custome
 
 ## Distribution status
 
-This repository is source-installable and is not currently published to npm. It does not appear in DSH's default plugin catalog. Users may opt in to the custom index above; the separate dsh.pub community-directory submission and its review status remain independent.
+This repository is source-installable and is not currently published to npm. It is publicly listed in the [dsh.pub community catalog](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) through GitHub topic auto-discovery. The separate intake PR was closed without merge; the catalog listing does not establish maintainer approval or a successful model call. Users may also opt in to the author-maintained custom index above.
 
 ## Validation and distribution
 
