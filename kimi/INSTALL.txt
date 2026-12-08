@@ -31,3 +31,27 @@ The Chinese and English answer footer is plain text and contains the website dom
 Version 0.2.12 updates the public website links in the plugin manifest. The read-only Kimi Work tool-call acceptance was performed on 0.2.11; this metadata-only source update has not been re-imported in a live Kimi Work client.
 
 On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
+
+## Optional Kimi Code CLI route (tested with 2.9.1)
+
+This is a separate route for Kimi Code CLI users; it does not install the Kimi Work personal plugin or change the existing marketplace request. Merge the following server entry into your existing user-level `~/.kimi-code/mcp.json` (or `$KIMI_CODE_HOME/mcp.json`), preserving your other servers:
+
+```json
+{
+  "mcpServers": {
+    "xc-compliance": {
+      "transport": "http",
+      "url": "https://agent.xiaochucompliance.com/agent-tools/mcp/kimi",
+      "enabled": true,
+      "deferred": true,
+      "enabledTools": ["search_legal_sources", "search_risk_cases"],
+      "startupTimeoutMs": 20000,
+      "toolTimeoutMs": 20000
+    }
+  }
+}
+```
+
+Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work import of 0.2.12, and public marketplace approval are separate checks. Send no customer documents or private details.
+
+Configuration reference: https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp
