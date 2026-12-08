@@ -70,6 +70,8 @@ This repository is source-installable and is not currently published to npm. It 
 
 Runtime modules match candidate.3 used for signed-in desktop model acceptance on 24 November 2026. Packaging and public-commit installation are checked separately for release. dsh.pub is a community directory with its own publication status.
 
+On 8 December 2026, an isolated DeepSeek Harness 0.2.2-rc.5 headless session using the pinned plugin commit made one model invocation and three actual read-only MCP tool calls. A short legal query (`GPSR Article 5`) correctly returned locator error 10002; the model then queried `Regulation (EU) 2023/988 Article 5` and received one matching official-journal excerpt. The Safety Gate `0988/07` query returned one matching historical notification. Both successful results included official source URLs. The final answer used the plain-text website attribution. This verifies that specific signed-in Harness client path and frozen-reference lookups; it does not verify the consumer DeepSeek chat app, current law, or a marketplace review decision. No customer documents or personal data were used.
+
 ## License
 
 MIT. Copyright (c) 2026 xc-compliance. See LICENSE.
