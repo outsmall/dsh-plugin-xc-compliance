@@ -29,3 +29,5 @@ Send only minimal generic product or hazard terms, or an exact public official U
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
 
 Version 0.2.12 updates the public website links in the plugin manifest. The read-only Kimi Work tool-call acceptance was performed on 0.2.11; this metadata-only source update has not been re-imported in a live Kimi Work client.
+
+On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
