@@ -1,8 +1,14 @@
-# Xiaochu Compliance for DeepSeek Harness
+# Xiaochu Compliance for DeepSeek Harness and Kimi
 
 Read-only EU legal-source and historical product-safety alert research for manufacturers and exporters. Category: Tools & Capabilities. Two read-only tools, search_legal_sources and search_risk_cases, connect to https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
+
+## Choose your client
+
+- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R13 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
+- **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English installation guide](kimi/INSTALL.txt). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
+- **Kimi Code CLI** — Follow the [separate MCP configuration steps](kimi/INSTALL.txt). The Work ZIP is for Kimi Work.
 
 ## Install and enable
 
@@ -63,7 +69,7 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.19 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime upgraded from 0.2.16 to 0.2.17 via the ZIP URL and detected both tools after restart. We tested recall questions in Chinese and English with 0.2.17. In a separate test, the isolated runtime upgraded from 0.2.17 to 0.2.18 using the public ZIP URL and found both tools again after restart. Desktop import and marketplace status remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. In an isolated Kimi Work runtime, we verified a fresh 0.2.19 URL install and an upgrade from 0.2.18. Both tools were available after restart. The earlier Chinese and English recall tests used 0.2.17. Desktop import, model responses for 0.2.19 and marketplace status remain unverified.
 
 ## Optional DSH custom index
 
@@ -111,10 +117,9 @@ This repository is source-installable and is not currently published to npm. It 
 
 Runtime modules match candidate.3 used for signed-in desktop model acceptance on 24 November 2026. Packaging and public-commit installation are checked separately for release. dsh.pub is a community directory with its own publication status.
 
-On 8 December 2026, an isolated DeepSeek Harness 0.2.2-rc.5 headless session using the pinned plugin commit made one model invocation and three actual read-only MCP tool calls. A short legal query (`GPSR Article 5`) correctly returned locator error 10002; the model then queried `Regulation (EU) 2023/988 Article 5` and received one matching official-journal excerpt. The Safety Gate `0988/07` query returned one matching historical notification. Both successful results included official source URLs. The final answer used the plain-text website attribution. This verifies that specific signed-in Harness client path and frozen-reference lookups; it does not verify the consumer DeepSeek chat app, current law, or a marketplace review decision. No customer documents or personal data were used.
+On 8 December 2026, an isolated DeepSeek Harness 0.2.2-rc.5 headless session using the pinned plugin commit made one model invocation and three actual read-only MCP tool calls. A short legal query (`GPSR Article 5`) correctly returned locator error 10002; the model then queried `Regulation (EU) 2023/988 Article 5` and received one matching official-journal excerpt. The Safety Gate `0988/07` query returned one matching historical notification. Both successful results included official source URLs. This verifies that specific signed-in Harness client path and frozen-reference lookups; it does not verify the consumer DeepSeek chat app, current law, or a marketplace review decision. No customer documents or personal data were used.
 
 ## License
 
 MIT. Copyright (c) 2026 xc-compliance. See LICENSE.
 
-Provided by xc-compliance · Website xiaochucompliance.com
