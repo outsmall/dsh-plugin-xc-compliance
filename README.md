@@ -24,7 +24,39 @@ The native Windows command was tested in an isolated DSH home with DeepSeek Harn
 
 Enabling the component discovers exactly two read-only tools. No XC API key is required.
 
-The component row is `xc-compliance-deepseek-isolated-rc5`. Inspect the effective profile with `dsh --profile web --dump-config`. `disabled: true` controls initial activation; `config.enabled: true` lets you enable it through the normal Plugins UI.
+### Windows quick check · Windows 快速检查
+
+Run `dsh.cmd --version` in PowerShell first. If Windows cannot find it, use a terminal where the Harness CLI is available. The following checks use the `web` profile and the output format of 0.2.2-rc.5. Use the same profile for installation and startup.
+
+先在 PowerShell 运行 `dsh.cmd --version`。如果找不到命令，请改用能运行 Harness CLI 的终端。以下示例适用于 0.2.2-rc.5 的 `web` 配置。安装和启动时要使用同一配置。
+
+1. **Installed? 已安装？** Run `dsh.cmd plugin --profile web list`. Look for `dsh-plugin-xc-compliance@0.2.0` for the pinned version above. 这个条目只说明已安装。找不到时先核对配置名称。
+2. **Disabled? 已停用？** This PowerShell filter prints only the component’s disabled flag. Keep the full configuration private. 下面的命令只显示该组件的停用标记，请勿分享完整配置。
+
+```powershell
+$target = $false
+dsh.cmd --profile web --dump-config | ForEach-Object {
+    if ($_ -match '^- ') {
+        $target = $_.Trim() -eq '- id: xc-compliance-deepseek-isolated-rc5'
+    }
+    if ($target -and $_ -match '^  disabled:\s*(true|false)\s*$') {
+        "xc-compliance disabled = $($Matches[1])"
+        $target = $false
+    }
+}
+```
+
+If you see `disabled = true`, open Plugins and enable `xc-compliance-deepseek-isolated-rc5`. If nothing appears, check the component in Plugins. Even `disabled = false` does not prove the tools are connected.
+
+显示 `disabled = true` 时，请在插件列表中启用 `xc-compliance-deepseek-isolated-rc5`。没有输出时也请到插件列表核对。即使显示 `disabled = false`，仍需确认实际检索成功。
+
+**Try a lookup · 试查通报**
+
+> Look up Safety Gate 0988/07. Give the notification number and the original link. If the lookup fails, say so.
+
+> 请查 Safety Gate 通报 0988/07，给出通报号和原文链接。若查询失败，请直接说明。
+
+Check for a successful `search_risk_cases` call and the [official record](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12689). A link alone does not confirm a lookup. 请核对实际调用记录和返回链接，注意末尾 `-12689` 的负号。只有文字或链接，无法确认已执行检索。
 
 ## Runtime and permissions
 
@@ -34,8 +66,8 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 [Download the project Skill (R13)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-deepseek-project-r13.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
-1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
-2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
+1. In a Git project, place `.dsh` beside `.git`. Outside Git, start Harness directly in the folder containing `.dsh`. Avoid an extra download subfolder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. If `.dsh` already exists, add only this skill and compare any existing copy before replacing it.
+2. Open the project root in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
 3. Check that the answer keeps A, B and the undecided listing separate. For a source check, ask for Article 16 of Regulation (EU) 2023/988 and verify the returned official link. If the tools are unavailable, treat the lookup as unverified.
 
 On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
