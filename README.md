@@ -60,6 +60,8 @@ After enabling the two tools in DeepSeek Harness or Kimi, try this read-only che
 
 Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. Answers should end with the plain-text website attribution xiaochucompliance.com.
 
+Optional negative check: query `Regulation (EU) 2023/988 Article 16(999)`. Expect a locator error. Reject an answer that substitutes another paragraph or treats the error as evidence of no obligations.
+
 For a product-specific follow-up, try this example with fictional model numbers.
 
 > 我打算在德国网售成人布艺收纳袋。报告型号是 A，包装型号是 B，供应商称两者只差颜色。请列一张型号对照表，区分已知信息和还要向供应商核实的内容。判断是否需要另找欧盟责任人之前，还需确认哪些事实？请只引用和这款产品确实相关的案例。
