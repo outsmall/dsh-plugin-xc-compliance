@@ -6,7 +6,7 @@ The service uses frozen evidence. Responses identify source URLs and evidence sc
 
 ## Choose your client
 
-- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R13 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
+- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R14 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English installation guide](kimi/INSTALL.txt). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — Follow the [separate MCP configuration steps](kimi/INSTALL.txt). The Work ZIP is for Kimi Work.
 
@@ -64,7 +64,7 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R13)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-deepseek-project-r13.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+[Download the project Skill (R14)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-deepseek-project-r14.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
 1. In a Git project, place `.dsh` beside `.git`. Outside Git, start Harness directly in the folder containing `.dsh`. Avoid an extra download subfolder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. If `.dsh` already exists, add only this skill and compare any existing copy before replacing it.
 2. Open the project root in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
@@ -73,13 +73,15 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
 
     mkdir xc-project
-    tar.exe -xf xc-compliance-deepseek-project-r13.zip -C xc-project
+    tar.exe -xf xc-compliance-deepseek-project-r14.zip -C xc-project
 
 Keep the original report intact. Ask the supplier for a written model mapping and specification comparison. If coverage is unclear, ask the issuing laboratory for written confirmation.
 
-In one isolated Harness CLI test, the Skill loaded from a natural question about a report and a packaging model. The desktop interface has not been tested with this version. To remove the Skill, remove only the file you extracted.
+The isolated Harness skill loader found one copy after an upgrade and a restart. Desktop use and automatic model follow-up with R14 remain unverified. To uninstall, remove only the extracted Skill file.
 
-ZIP SHA-256: `82e8cbf940034811c2c7a53daf4e5d675d84c899d92c0be053705ffdcd4e7ed3`
+If a keyword result lacks hazard details or a source link, the Skill asks the assistant to recheck a single unambiguous notification number and verify the product before quoting a record. A chemical risk category alone cannot identify a substance.
+
+ZIP SHA-256: `4e67bde2029cc74ee99c6a4a2688ad8b615275b9631e7329aa7a856efed63da7`
 
 ## Install the portable Agent Skill
 
@@ -99,9 +101,9 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.19 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. In an isolated Kimi Work runtime, we verified a fresh 0.2.19 URL install and an upgrade from 0.2.18. Both tools were available after restart. The earlier Chinese and English recall tests used 0.2.17. Desktop import, model responses for 0.2.19 and marketplace status remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified.
 
 ## Optional DSH custom index
 
@@ -119,7 +121,7 @@ After enabling the two tools in DeepSeek Harness or Kimi, try this read-only che
 
 > 请分别用 search_legal_sources 查询“Regulation (EU) 2023/988 Article 5”，用 search_risk_cases 查询“Safety Gate 0988/07”。请列出各自实际返回的条款或通报号和官方链接。若查询失败，请说明哪一步未完成，并注明资料的时效限制。
 
-Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. R13 omits unsolicited promotion in answers and full reports. It answers explicit questions about the provider directly.
+Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. R14 omits unsolicited promotion in answers and full reports. It answers explicit questions about the provider directly.
 
 Optional negative check: query `Regulation (EU) 2023/988 Article 16(999)`. Expect a locator error. Reject an answer that substitutes another paragraph or treats the error as evidence of no obligations.
 
@@ -127,7 +129,7 @@ For a product-specific follow-up, try this example with fictional model numbers.
 
 > 请用霄楚合规工具核对以下虚构场景。我打算在德国网售成人布艺收纳袋。报告型号 A，包装型号 B，供应商称只差颜色。请对照报告、包装和网店型号，列出缺失证据。判断是否需要另找欧盟责任人前要核实什么？请只调用两次 search_legal_sources，第一次查询 Regulation (EU) 2023/988 Article 16，第二次查询 Regulation (EU) 2019/1020 Article 4。每次只传上述一个完整定位，不添加关键词。分别附上返回的官方原文链接。请区分各角色的条件，避免把列举次序理解为法定优先级。未提供涉险部件及风险机制，暂不查询案例。
 
-Check for two separate tool results, one for Article 16 and one for Article 4. The online listing model remains unknown. This example was tested in an isolated DeepSeek Harness session. Results can vary by client.
+Check for two separate tool results, one for Article 16 and one for Article 4. The online listing model remains unknown. This example was tested with an earlier Skill in an isolated DeepSeek Harness session. Results can vary by client.
 
 ## Disable and remove
 

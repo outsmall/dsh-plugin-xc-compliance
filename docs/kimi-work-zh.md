@@ -14,16 +14,16 @@
 
 ## 第一次安装
 
-以下两种方式任选一种。已安装 0.2.19 的用户无需重复导入。
+以下两种方式任选一种。已安装 0.2.20 的用户无需重复导入。
 
-**支持网址或文件夹导入时**，复制 [0.2.19 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R13 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
+**支持网址或文件夹导入时**，复制 [0.2.20 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R14 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
 
 **只提供 Plugin Builder 时**，按以下步骤操作。
 
 1. 在 Work 的「插件」中选择「自定义插件」，也可以在会话输入 `/` 选择 **Plugin Builder**。
 2. 复制下面这段话，发给 Plugin Builder。仓库里还有其他平台的文件，只选 `kimi` 子目录。
 
-> 请把 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/14c900ad6dd731cb0190c1b00c1fab92978087da/kimi 中的 Kimi 插件导入我的个人插件。只使用 kimi 子目录，保留 kimi.plugin.json 中的技能和两个只读工具。请列出服务地址和工具名称供我核对。如果无法识别这个子目录，请停止并说明原因，不要导入整个仓库。
+> 请把 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/990dc12a8f30000c30f5d437610af07da11676c7/kimi 中的 Kimi 插件导入我的个人插件。只使用 kimi 子目录，保留 kimi.plugin.json 中的技能和两个只读工具。请列出服务地址和工具名称供我核对。如果无法识别这个子目录，请停止并说明原因，不要导入整个仓库。
 
 3. 核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。两个只读工具分别是查法规的 `search_legal_sources` 和查历史通报的 `search_risk_cases`。地址不符或出现额外权限时，先不要启用。
 4. 登记后打开「插件」→「个人」，找到刚导入的插件，若尚未安装，点「＋」安装。回到会话，试用上面的型号问题。
@@ -40,6 +40,8 @@
 
 确认会话中有成功的工具调用，返回编号为 `0988/07`，链接指向[欧盟委员会通报详情](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12689)。注意链接末尾是 `-12689`，请保留负号。只看到文字或链接时，还不能确认工具已连接。若失败，先核对插件是否启用、服务地址是否正确。
 
-本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。在独立的 Kimi Work 运行环境中，0.2.19 已通过网址全新安装和从 0.2.18 升级测试，重启后仍能识别两项工具。中文和英文通报问答此前在 0.2.17 上实测过。0.2.19 已取消默认署名和推广，桌面导入及模型问答仍待验证。
+本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。在独立的 Kimi Work 运行环境中，0.2.20 已加载并连接两个工具。离线模拟从 0.2.19 升级后重启，插件和工具服务的开关设置均保留。桌面导入和模型自主复查仍待验证。
+
+如果关键词检索只显示风险类别，或缺少原文链接，技能会提示助手按唯一明确的通报号复查，核对产品后再引用。仅凭化学风险类别无法确定具体物质。
 
 [Kimi 官方个人插件说明](https://www.kimi.com/help/plugins-and-skills/create) · [插件中心说明](https://www.kimi.com/help/kimi-work/plugin-center) · [英文安装说明](../kimi/INSTALL.txt)
