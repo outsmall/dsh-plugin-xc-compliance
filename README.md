@@ -26,7 +26,7 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R12)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r12.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+[Download the project Skill (R12)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ccb8f1e19260862e4d87af208a24a5dbe97fac2c/downloads/xc-compliance-deepseek-project-r12.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
 1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
 2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
@@ -41,7 +41,7 @@ Keep the original report intact. Ask the supplier for a written model mapping an
 
 In one isolated Harness CLI test, the Skill loaded from a natural question about a report and a packaging model. The desktop interface has not been tested with this version. To remove the Skill, remove only the file you extracted.
 
-ZIP SHA-256: `1af043d43db24f4d6a14bb9aa720d12ba45c91b35c1ef4a52a6436348256c923`
+ZIP SHA-256: `15243aa67b268cd3a45149f7d6ba8deb510a45f03bd624be6e57395d7ef56ac6`
 
 ## Install the portable Agent Skill
 
@@ -63,7 +63,7 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.18 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ccb8f1e19260862e4d87af208a24a5dbe97fac2c/downloads/xc-compliance-kimi-0.2.18.zip)
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime upgraded from 0.2.16 to 0.2.17 via the ZIP URL and detected both tools after restart. We tested recall questions in Chinese and English with 0.2.17. The isolated runtime upgraded to 0.2.18 from an extracted folder and connected to both tools. Desktop import and marketplace status remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime upgraded from 0.2.16 to 0.2.17 via the ZIP URL and detected both tools after restart. We tested recall questions in Chinese and English with 0.2.17. In a separate test, the isolated runtime upgraded from 0.2.17 to 0.2.18 using the public ZIP URL and found both tools again after restart. Desktop import and marketplace status remain unverified.
 
 ## Optional DSH custom index
 
