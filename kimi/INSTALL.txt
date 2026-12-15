@@ -25,14 +25,14 @@ Kimi Work's official guide documents importing plugin repositories and convertin
 The plugin combines an EU product-compliance reference Skill with two read-only evidence tools. It searches frozen official legal excerpts and historical public safety alerts. It does not perform a live legal check, certify a product, or approve market access.
 
 Example read-only checks:
-- Retrieve GPSR Article 16(1) and its official EUR-Lex source.
-- Retrieve Safety Gate notification 0988/07 and its official detail link.
+- Look up `Regulation (EU) 2023/988 Article 16` and provide the EUR-Lex link.
+- Retrieve Safety Gate notification `0988/07` and its official detail link. Check that the link ends in `/alertDetail/-12689`, including the minus sign.
 
 If the plugin returns no tool result, say the evidence could not be retrieved and do not imply the query succeeded. Do not connect another platform's MCP endpoint as a substitute.
 
 Send only minimal generic product or hazard terms, or an exact public official URL and locator. Do not send customer files, personal details, credentials, or confidential information.
 
-The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
+Version 0.2.19 does not add promotional footers to answers or reports. Check the tool result and its official source link to verify a lookup.
 
 Try this question with version 0.2.19.
 
@@ -40,11 +40,11 @@ Try this question with version 0.2.19.
 
 Check that A stays with the report and B with the packaging. Neither is the online model until you choose it. Ask the supplier for written evidence of any differences. If test coverage remains unclear, request written confirmation from the issuing laboratory. Keep the original report and labels intact.
 
-If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. A footer alone does not confirm that the skill loaded.
+If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. Look for the skill name in the client’s activity log.
 
-Version 0.2.14 was tested with synthetic examples in Kimi Code CLI. In an isolated Kimi Work runtime, we upgraded from 0.2.16 to 0.2.17 via the ZIP URL and verified both tools after restart. Version 0.2.17 answered a recall question in Chinese and compared two recalls in English. The earlier Work desktop tool-call test covered 0.2.11. Version 0.2.19 still needs a desktop session check.
+We tested the 0.2.19 ZIP URL in a clean, isolated Kimi Work runtime. The installed files matched the archive and the runtime found both tools. We also verified an upgrade from 0.2.18 to 0.2.19 and checked the tools after restart. The Chinese and English recall tests used 0.2.17. A desktop import and a model response with 0.2.19 remain unverified.
 
-On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
+On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
 
 ## Optional Kimi Code CLI route (tested with 2.9.1)
 
