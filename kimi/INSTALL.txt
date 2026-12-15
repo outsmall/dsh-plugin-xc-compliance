@@ -28,6 +28,10 @@ Example read-only checks:
 - Look up `Regulation (EU) 2023/988 Article 16` and provide the EUR-Lex link.
 - Retrieve Safety Gate notification `0988/07` and its official detail link. Check that the link ends in `/alertDetail/-12689`, including the minus sign.
 
+If Kimi asks for approval, check the tool and the public query before allowing that call. For the alert example, expect `search_risk_cases` with `0988/07`. For legislation, expect `search_legal_sources`. Stop and check the plugin source if the request asks for a different tool, file access or account permissions.
+
+A cancelled or denied call means the lookup did not run. To try again, repeat the question and check the approval prompt. Only a successful search with zero results means the collection had no match for that query.
+
 If the plugin returns no tool result, say the evidence could not be retrieved and do not imply the query succeeded. Do not connect another platform's MCP endpoint as a substitute.
 
 Send only minimal generic product or hazard terms, or an exact public official URL and locator. Do not send customer files, personal details, credentials, or confidential information.
