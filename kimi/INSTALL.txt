@@ -2,7 +2,7 @@ xc-compliance · Kimi Work personal plugin v0.2.16
 
 ## Download the plugin
 
-[Download the 0.2.16 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-kimi-0.2.16.zip) · SHA-256 `3d68b0290fd79e9d668ff9ccd233edeba3564703fda12062253aea5698d8146a`
+[Download the 0.2.16 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ace5fb52eb80a25655c8d7f6e07e7cee4f8eb814/downloads/xc-compliance-kimi-0.2.16.zip) · SHA-256 `3d68b0290fd79e9d668ff9ccd233edeba3564703fda12062253aea5698d8146a`
 
 If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. If your client only offers Plugin Builder, use the repository steps below.
 
@@ -12,7 +12,7 @@ This is the Kimi Work personal-plugin import path. It does not publish the plugi
 
 1. Open the latest Kimi Work desktop app.
 2. Open Plugin Builder by entering `/` in a conversation or choose **Plugins → Custom plugin** in Plugin Center.
-3. Give Plugin Builder only this Kimi subdirectory: https://github.com/outsmall/dsh-plugin-xc-compliance/tree/main/kimi
+3. Give Plugin Builder only this Kimi subdirectory: https://github.com/outsmall/dsh-plugin-xc-compliance/tree/ace5fb52eb80a25655c8d7f6e07e7cee4f8eb814/kimi
 4. Ask it to convert the native `kimi.plugin.json` into a personal plugin. Do not import the repository root, which contains other platform packages.
 5. Before registering the converted plugin, confirm that its MCP URL is exactly `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi` and that it exposes only `search_legal_sources` and `search_risk_cases`.
 6. Open **Plugins → Personal**, install the converted plugin, and check that its MCP connection is available.
