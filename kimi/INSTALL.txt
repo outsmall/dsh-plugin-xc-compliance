@@ -34,7 +34,13 @@ Send only minimal generic product or hazard terms, or an exact public official U
 
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
 
-Version 0.2.14 keeps report, packaging and sales model numbers separate. To try it, ask “What should I check if my report says A, my packaging says B, and I have not chosen a sales model?” Then ask for just the three values. The sales model should remain undecided.
+Try this question with version 0.2.14.
+
+“Use the XC Compliance skill. Reply only in English, including table labels. EU fabric bag: report model A, packaging model B, online model undecided. Keep them separate. What two questions should I ask my supplier? Who can confirm test coverage?”
+
+Check that A stays with the report and B with the packaging. Neither is the online model until you choose it. Ask the supplier for written evidence of any differences. If test coverage remains unclear, request written confirmation from the issuing laboratory. Keep the original report and labels intact.
+
+If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. A footer alone does not confirm that the skill loaded.
 
 This version was tested with synthetic examples in Kimi Code CLI. The isolated Work runtime loaded the plugin and connected both tools. The earlier Work desktop tool-call test covered 0.2.11. Version 0.2.14 still needs a desktop session check.
 
