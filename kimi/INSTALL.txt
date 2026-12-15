@@ -1,4 +1,4 @@
-xc-compliance · Kimi Work personal plugin v0.2.12
+xc-compliance · Kimi Work personal plugin v0.2.14
 
 ## Import into your personal plugins
 
@@ -28,7 +28,9 @@ Send only minimal generic product or hazard terms, or an exact public official U
 
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
 
-Version 0.2.12 updates the public website links in the plugin manifest. The read-only Kimi Work tool-call acceptance was performed on 0.2.11; this metadata-only source update has not been re-imported in a live Kimi Work client.
+Version 0.2.14 keeps report, packaging and sales model numbers separate. To try it, ask “What should I check if my report says A, my packaging says B, and I have not chosen a sales model?” Then ask for just the three values. The sales model should remain undecided.
+
+This version was tested with synthetic examples in Kimi Code CLI. The isolated Work runtime loaded the plugin and connected both tools. The earlier Work desktop tool-call test covered 0.2.11. Version 0.2.14 still needs a desktop session check.
 
 On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
 
@@ -52,6 +54,6 @@ This is a separate route for Kimi Code CLI users; it does not install the Kimi W
 }
 ```
 
-Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work import of 0.2.12, and public marketplace approval are separate checks. Send no customer documents or private details.
+Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.14, and public marketplace approval are separate checks. Send no customer documents or private details.
 
 Configuration reference: https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp

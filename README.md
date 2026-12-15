@@ -32,6 +32,8 @@ Install only the Skill with the open Agent Skills CLI:
 
     npx skills add outsmall/dsh-plugin-xc-compliance --skill xc-eu-compliance
 
+For a first check, try “My report lists A, my packaging lists B, and my online model is undecided. What should I ask the supplier?” The Skill should keep all three values separate and explain what evidence would establish coverage. You can start without sending a full report.
+
 Browse the public skills.sh listing: https://skills.sh/outsmall/dsh-plugin-xc-compliance/xc-eu-compliance.
 
 The Skill is instruction text; it does not connect tools by itself. Connect the XC Compliance MCP server in your client to enable source retrieval. Frozen evidence does not verify current law, certify products or approve market access.
@@ -40,7 +42,7 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. The Kimi Code CLI test made actual read-only tool calls; native Work import of the latest 0.2.12 metadata and public marketplace approval remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. Version 0.2.14 was tested in Kimi Code CLI and in an isolated Work plugin runtime. The desktop interface and public marketplace listing for this version remain unverified.
 
 ## Optional DSH custom index
 
