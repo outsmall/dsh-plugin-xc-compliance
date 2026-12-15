@@ -1,4 +1,4 @@
-xc-compliance · Kimi Work personal plugin v0.2.12
+xc-compliance · Kimi Work personal plugin v0.2.13 (R7 preview)
 
 ## Import into your personal plugins
 
@@ -6,7 +6,7 @@ This is the Kimi Work personal-plugin import path. It does not publish the plugi
 
 1. Open the latest Kimi Work desktop app.
 2. Open Plugin Builder by entering `/` in a conversation or choose **Plugins → Custom plugin** in Plugin Center.
-3. Give Plugin Builder only this Kimi subdirectory: https://github.com/outsmall/dsh-plugin-xc-compliance/tree/main/kimi
+3. Give Plugin Builder only this Kimi subdirectory: https://github.com/outsmall/dsh-plugin-xc-compliance/tree/kimi-0.2.13-r7-preview/kimi
 4. Ask it to convert the native `kimi.plugin.json` into a personal plugin. Do not import the repository root, which contains other platform packages.
 5. Before registering the converted plugin, confirm that its MCP URL is exactly `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi` and that it exposes only `search_legal_sources` and `search_risk_cases`.
 6. Open **Plugins → Personal**, install the converted plugin, and check that its MCP connection is available.
@@ -28,7 +28,12 @@ Send only minimal generic product or hazard terms, or an exact public official U
 
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
 
-Version 0.2.12 updates the public website links in the plugin manifest. The read-only Kimi Work tool-call acceptance was performed on 0.2.11; this metadata-only source update has not been re-imported in a live Kimi Work client.
+This preview separates report, packaging and online listing identifiers. It checks the conditions for each economic operator and skips unsupported product analogies. On 15 December 2026, an isolated Kimi Code CLI 2.9.1 session with a manually registered plugin loaded the Skill by its Chinese display name and made two separate legal searches. Kimi Work desktop import is still pending for this build. Earlier desktop tests covered 0.2.11.
+
+Try this fictional example without uploading documents:
+请用霄楚合规 AI 助手。我打算在德国网售成人布艺收纳袋。报告型号是 A，包装型号是 B，供应商称两者只差颜色。请列出型号对照表和待核事实。判断是否需要另找欧盟责任人前还要确认什么？只引用直接相关的案例。
+
+Check the tool results for GPSR Article 16 and Regulation (EU) 2019/1020 Article 4 separately. The online listing model is unknown. A supplier statement alone does not establish report coverage.
 
 On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
 
