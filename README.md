@@ -24,6 +24,18 @@ The component row is `xc-compliance-deepseek-isolated-rc5`. Inspect the effectiv
 
 This package contains executable JavaScript in `lib/index.js` and `lib/contract.js`; it is not a configuration-only bundle. The package defines no install lifecycle scripts. When enabled, its `apply(ctx)` entry uses the official `@deepseek-ai/dsh-mcp-client` to probe the fixed DeepSeek MCP endpoint, verify that it exposes exactly `search_legal_sources` and `search_risk_cases`, and then connect through that client. It fails closed if the endpoint or tool catalog differs. The plugin does not call an upstream model and exposes only the two read-only search tools.
 
+## Optional project Skill for DeepSeek Harness
+
+[Download the project Skill (R5)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r5.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+
+1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
+2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
+3. Check that the answer keeps A, B and the undecided listing separate. For a source check, ask for Article 16 of Regulation (EU) 2023/988 and verify the returned official link. If the tools are unavailable, treat the lookup as unverified.
+
+Tested with explicit Skill invocation in an isolated Harness CLI project. Automatic activation and the consumer chat interface have not been verified. To remove the Skill, remove only the file you extracted.
+
+ZIP SHA-256: `d07f6fd6ca254b5ff68f0da3e9051f436c83de283c2ff75165d15379baed3599`
+
 ## Install the portable Agent Skill
 
 The repository also includes a portable workflow Skill for compatible coding agents. The Node.js and DeepSeek Harness requirements above apply to the plugin; the standalone Skill has no Harness dependency. The Agent Skills CLI has its own runtime requirements.
