@@ -14,6 +14,12 @@
 
 ## 第一次安装
 
+以下两种方式任选一种。已安装 0.2.19 的用户无需重复导入。
+
+**支持网址或文件夹导入时**，复制 [0.2.19 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R13 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
+
+**只提供 Plugin Builder 时**，按以下步骤操作。
+
 1. 在 Work 的「插件」中选择「自定义插件」，也可以在会话输入 `/` 选择 **Plugin Builder**。
 2. 复制下面这段话，发给 Plugin Builder。仓库里还有其他平台的文件，只选 `kimi` 子目录。
 
@@ -22,16 +28,14 @@
 3. 核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。两个只读工具分别是查法规的 `search_legal_sources` 和查历史通报的 `search_risk_cases`。地址不符或出现额外权限时，先不要启用。
 4. 登记后打开「插件」→「个人」，找到刚导入的插件，若尚未安装，点「＋」安装。回到会话，试用上面的型号问题。
 
-如果客户端提供 ZIP 导入，也可以使用 [0.2.19 固定版下载](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)。两种方式选一种即可。已安装 0.2.19 的用户无需重复导入。
-
 ## 确认检索工具是否工作
 
 在启用插件的会话中单独发送下面的问题。
 
 > 请用霄楚合规 AI 助手查询 Safety Gate 通报 0988/07，只给编号、产品类别和官方原文链接。若无法检索，请直接说明。
 
-确认会话中有成功的工具调用，返回编号为 `0988/07`，链接指向[欧盟委员会通报详情](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12689)。只看到文字或链接时，还不能确认工具已连接。若失败，先核对插件是否启用、服务地址是否正确。
+确认会话中有成功的工具调用，返回编号为 `0988/07`，链接指向[欧盟委员会通报详情](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-12689)。注意链接末尾是 `-12689`，请保留负号。只看到文字或链接时，还不能确认工具已连接。若失败，先核对插件是否启用、服务地址是否正确。
 
-本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。已在独立的 Kimi Work 运行环境中通过 ZIP 网址从 0.2.16 升级到 0.2.17，重启后仍可识别两项工具。0.2.17 已实测中文召回查询和英文案例比较。隔离内核从解压目录升级到 0.2.18 后识别了两项工具。0.2.19 不再主动署名或推广，仅在用户问及服务等信息时据实回答。桌面界面的导入流程尚待实测。
+本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。在独立的 Kimi Work 运行环境中，0.2.19 已通过网址全新安装和从 0.2.18 升级测试，重启后仍能识别两项工具。中文和英文通报问答此前在 0.2.17 上实测过。0.2.19 已取消默认署名和推广，桌面导入及模型问答仍待验证。
 
 [Kimi 官方个人插件说明](https://www.kimi.com/help/plugins-and-skills/create) · [插件中心说明](https://www.kimi.com/help/kimi-work/plugin-center) · [英文安装说明](../kimi/INSTALL.txt)
