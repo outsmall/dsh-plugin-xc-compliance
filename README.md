@@ -26,15 +26,22 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R5)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r5.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+[Download the project Skill (R10)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r10.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
 1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
 2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
 3. Check that the answer keeps A, B and the undecided listing separate. For a source check, ask for Article 16 of Regulation (EU) 2023/988 and verify the returned official link. If the tools are unavailable, treat the lookup as unverified.
 
-Tested with explicit Skill invocation in an isolated Harness CLI project. Automatic activation and the consumer chat interface have not been verified. To remove the Skill, remove only the file you extracted.
+On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
 
-ZIP SHA-256: `d07f6fd6ca254b5ff68f0da3e9051f436c83de283c2ff75165d15379baed3599`
+    mkdir xc-project
+    tar.exe -xf xc-compliance-deepseek-project-r10.zip -C xc-project
+
+Keep the original report intact. Ask the supplier for a written model mapping and specification comparison. If coverage is unclear, ask the issuing laboratory for written confirmation.
+
+In one isolated Harness CLI test, the Skill loaded from a natural question about a report and a packaging model. The desktop interface has not been tested with this version. To remove the Skill, remove only the file you extracted.
+
+ZIP SHA-256: `1af043d43db24f4d6a14bb9aa720d12ba45c91b35c1ef4a52a6436348256c923`
 
 ## Install the portable Agent Skill
 
