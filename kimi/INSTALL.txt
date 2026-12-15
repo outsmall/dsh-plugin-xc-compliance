@@ -4,7 +4,7 @@ xc-compliance · Kimi Work personal plugin v0.2.20
 
 [Download the 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip) · SHA-256 `9ee1495525141cd249f5f3a0dfb71651e2b6073b565b9e3f2b9c0e4cdf2ca1ef`
 
-If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. If your client only offers Plugin Builder, use the repository steps below.
+If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. For GitHub import, use [this Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118) without adding `/kimi`. We verified installation and restart with this link in an isolated Kimi Work runtime. If only Plugin Builder is available, follow the steps below. Desktop conversion remains unverified.
 
 ## Import into your personal plugins
 
@@ -12,8 +12,8 @@ This is the Kimi Work personal-plugin import path. It does not publish the plugi
 
 1. Open the latest Kimi Work desktop app.
 2. Open Plugin Builder by entering `/` in a conversation or choose **Plugins → Custom plugin** in Plugin Center.
-3. Give Plugin Builder only this Kimi subdirectory: https://github.com/outsmall/dsh-plugin-xc-compliance/tree/990dc12a8f30000c30f5d437610af07da11676c7/kimi
-4. Ask it to convert the native `kimi.plugin.json` into a personal plugin. Do not import the repository root, which contains other platform packages.
+3. Give Plugin Builder the full Kimi-only URL https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118
+4. Ask it to convert the native `kimi.plugin.json` into a personal plugin. The manifest is at the root of this snapshot. Keep the commit ID in the link. Do not switch to the default branch.
 5. Before registering the converted plugin, confirm that its MCP URL is exactly `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi` and that it exposes only `search_legal_sources` and `search_risk_cases`.
 6. Open **Plugins → Personal**, install the converted plugin, and check that its MCP connection is available.
 7. In a conversation, invoke the plugin with `/` and run a read-only legal-source query and a historical-alert query. Confirm that the tool results appear before relying on the answer.

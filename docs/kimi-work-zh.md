@@ -18,12 +18,14 @@
 
 **支持网址或文件夹导入时**，复制 [0.2.20 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R14 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
 
-**只提供 Plugin Builder 时**，按以下步骤操作。
+**支持 GitHub 导入时**，使用 [Kimi 专用版本](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118)。此链接已在独立的 Kimi Work 运行环境中通过安装和重启测试。不要在链接后加 `/kimi`。
+
+**只提供 Plugin Builder 时**，按以下步骤操作。桌面端转换流程尚未实测。
 
 1. 在 Work 的「插件」中选择「自定义插件」，也可以在会话输入 `/` 选择 **Plugin Builder**。
-2. 复制下面这段话，发给 Plugin Builder。仓库里还有其他平台的文件，只选 `kimi` 子目录。
+2. 复制下面这段话，发给 Plugin Builder。请保留链接末尾的版本标识，避免导入包含其他平台文件的默认分支。
 
-> 请把 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/990dc12a8f30000c30f5d437610af07da11676c7/kimi 中的 Kimi 插件导入我的个人插件。只使用 kimi 子目录，保留 kimi.plugin.json 中的技能和两个只读工具。请列出服务地址和工具名称供我核对。如果无法识别这个子目录，请停止并说明原因，不要导入整个仓库。
+> 请从 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118 导入我的 Kimi 个人插件。请读取根目录的 kimi.plugin.json，保留技能和两个只读工具。安装前列出服务地址和工具名称供我核对。如果找不到插件清单，请停止，不要换成默认分支。
 
 3. 核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。两个只读工具分别是查法规的 `search_legal_sources` 和查历史通报的 `search_risk_cases`。地址不符或出现额外权限时，先不要启用。
 4. 登记后打开「插件」→「个人」，找到刚导入的插件，若尚未安装，点「＋」安装。回到会话，试用上面的型号问题。
