@@ -26,7 +26,7 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R10)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r10.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+[Download the project Skill (R11)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-deepseek-project-r11.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
 1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
 2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
@@ -35,7 +35,7 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
 
     mkdir xc-project
-    tar.exe -xf xc-compliance-deepseek-project-r10.zip -C xc-project
+    tar.exe -xf xc-compliance-deepseek-project-r11.zip -C xc-project
 
 Keep the original report intact. Ask the supplier for a written model mapping and specification comparison. If coverage is unclear, ask the issuing laboratory for written confirmation.
 
