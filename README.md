@@ -1,3 +1,13 @@
+## 霄楚合规 · Kimi 0.2.13 试用版
+
+[下载 Kimi 专用 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/a95d734a6e18a9626b83cf116bde41c9f247a337/preview/xc-compliance-kimi-0.2.13-r7.zip) · [安装说明](kimi/INSTALL.txt) · [免费咨询产品问题](https://xiaochucompliance.com/consult?lang=zh)
+
+支持插件网址的客户端可复制上方 ZIP 链接。需要本地目录时，请先解压，再选择包含 `kimi.plugin.json` 的文件夹。两种方式任选其一。已在隔离的 Kimi Work 内核验证网址安装和工具连接，桌面界面和商店上架尚未确认。
+
+试问「请查 Safety Gate 0988/07，给出原始通报链接」。请核对工具返回的编号。历史记录仅供参考，无需上传客户文件。
+
+---
+
 # Xiaochu Compliance for DeepSeek Harness
 
 Read-only EU legal-source and historical product-safety alert research for manufacturers and exporters. Category: Tools & Capabilities. Two read-only tools, search_legal_sources and search_risk_cases, connect to https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek.
