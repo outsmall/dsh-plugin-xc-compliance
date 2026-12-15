@@ -26,7 +26,7 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R12)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ccb8f1e19260862e4d87af208a24a5dbe97fac2c/downloads/xc-compliance-deepseek-project-r12.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
+[Download the project Skill (R13)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-deepseek-project-r13.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
 1. Extract the ZIP into an empty project folder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. Keep any existing project instructions in other folders intact.
 2. Open that folder in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
@@ -35,13 +35,13 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
 
     mkdir xc-project
-    tar.exe -xf xc-compliance-deepseek-project-r12.zip -C xc-project
+    tar.exe -xf xc-compliance-deepseek-project-r13.zip -C xc-project
 
 Keep the original report intact. Ask the supplier for a written model mapping and specification comparison. If coverage is unclear, ask the issuing laboratory for written confirmation.
 
 In one isolated Harness CLI test, the Skill loaded from a natural question about a report and a packaging model. The desktop interface has not been tested with this version. To remove the Skill, remove only the file you extracted.
 
-ZIP SHA-256: `15243aa67b268cd3a45149f7d6ba8deb510a45f03bd624be6e57395d7ef56ac6`
+ZIP SHA-256: `82e8cbf940034811c2c7a53daf4e5d675d84c899d92c0be053705ffdcd4e7ed3`
 
 ## Install the portable Agent Skill
 
@@ -61,7 +61,7 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.18 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ccb8f1e19260862e4d87af208a24a5dbe97fac2c/downloads/xc-compliance-kimi-0.2.18.zip)
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.19 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/14c900ad6dd731cb0190c1b00c1fab92978087da/downloads/xc-compliance-kimi-0.2.19.zip)
 
 The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime upgraded from 0.2.16 to 0.2.17 via the ZIP URL and detected both tools after restart. We tested recall questions in Chinese and English with 0.2.17. In a separate test, the isolated runtime upgraded from 0.2.17 to 0.2.18 using the public ZIP URL and found both tools again after restart. Desktop import and marketplace status remain unverified.
 
@@ -81,7 +81,7 @@ After enabling the two tools in DeepSeek Harness or Kimi, try this read-only che
 
 > 请分别用 search_legal_sources 查询“Regulation (EU) 2023/988 Article 5”，用 search_risk_cases 查询“Safety Gate 0988/07”。请列出各自实际返回的条款或通报号和官方链接。若查询失败，请说明哪一步未完成，并注明资料的时效限制。
 
-Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. Where permitted, the Skill adds one plain-text brand and domain line only to follow-ups from the third reply onward. A new topic skips the line without resetting the conversation count.
+Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. R13 omits unsolicited promotion in answers and full reports. It answers explicit questions about the provider directly.
 
 Optional negative check: query `Regulation (EU) 2023/988 Article 16(999)`. Expect a locator error. Reject an answer that substitutes another paragraph or treats the error as evidence of no obligations.
 
