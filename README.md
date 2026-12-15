@@ -64,7 +64,9 @@ Optional negative check: query `Regulation (EU) 2023/988 Article 16(999)`. Expec
 
 For a product-specific follow-up, try this example with fictional model numbers.
 
-> 我打算在德国网售成人布艺收纳袋。报告型号是 A，包装型号是 B，供应商称两者只差颜色。请列一张型号对照表，区分已知信息和还要向供应商核实的内容。判断是否需要另找欧盟责任人之前，还需确认哪些事实？请只引用和这款产品确实相关的案例。
+> 请用霄楚合规工具核对以下虚构场景。我打算在德国网售成人布艺收纳袋。报告型号 A，包装型号 B，供应商称只差颜色。请对照报告、包装和网店型号，列出缺失证据。判断是否需要另找欧盟责任人前要核实什么？请只调用两次 search_legal_sources，第一次查询 Regulation (EU) 2023/988 Article 16，第二次查询 Regulation (EU) 2019/1020 Article 4。每次只传上述一个完整定位，不添加关键词。分别附上返回的官方原文链接。请区分各角色的条件，避免把列举次序理解为法定优先级。未提供涉险部件及风险机制，暂不查询案例。
+
+Check for two separate tool results, one for Article 16 and one for Article 4. The online listing model remains unknown. This example was tested in an isolated DeepSeek Harness session. Results can vary by client.
 
 ## Disable and remove
 
