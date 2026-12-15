@@ -62,6 +62,14 @@ Check for a successful `search_risk_cases` call and the [official record](https:
 
 This package contains executable JavaScript in `lib/index.js` and `lib/contract.js`; it is not a configuration-only bundle. The package defines no install lifecycle scripts. When enabled, its `apply(ctx)` entry uses the official `@deepseek-ai/dsh-mcp-client` to probe the fixed DeepSeek MCP endpoint, verify that it exposes exactly `search_legal_sources` and `search_risk_cases`, and then connect through that client. It fails closed if the endpoint or tool catalog differs. The plugin does not call an upstream model and exposes only the two read-only search tools.
 
+### Tools appear but a new session fails · 工具可见但新会话失败
+
+In an isolated Windows test with Harness 0.2.2-rc.5, a copy of the installed web profile with hoisted plugin dependencies returned `agent-preset/invalid` and `deployment:persona-prefix` even when the component was disabled. The plugin could list both tools while the Standard preset still failed to load. If you see that error, stop reinstalling in the same profile. Keep your existing configuration and use a separate clean environment for troubleshooting.
+
+We verified that a clean Harness home loading the pinned plugin entry from outside the profile could discover both tools and the R14 project Skill together in Standard, PTC and Cordis. Minimal exposed the tools without the project Skill. This check did not run a model. Use Standard for the project Skill and check for a successful tool call before relying on an answer.
+
+在 Windows 隔离测试中，Harness 0.2.2-rc.5 的 Web 配置副本将插件依赖装在同一层，启用和停用插件时都出现了上述错误。即使工具列表正常，新会话也可能无法加载。遇到该错误时请保留原配置，避免反复重装。我们在独立配置目录中加载外部插件入口后，Standard、PTC 和 Cordis 均可识别 R14 项目技能及两个工具。Minimal 只识别工具。使用项目技能时建议选择 Standard，并核对实际调用记录。本次未测试模型回答。
+
 ## Optional project Skill for DeepSeek Harness
 
 [Download the project Skill (R14)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-deepseek-project-r14.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
