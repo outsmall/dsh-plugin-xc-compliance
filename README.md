@@ -105,6 +105,10 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118). Its root contains `kimi.plugin.json`. Do not import the default branch. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified.
 
+**Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
+
+**Kimi 升级后能看到技能，却查不到资料？** 插件和检索服务可以分别关闭。升级会保留原来的服务设置。请先核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。如果此前已关闭该服务，且现在需要查询，请在客户端允许的情况下重新启用它，再打开新会话。确认有 `search_legal_sources` 和 `search_risk_cases` 两个工具，并检查实际调用记录。没有调用记录时，无法确认检索已执行，无需重复安装。
+
 ## Optional DSH custom index
 
 To opt in to discovery, enable the experimental Custom Plugin Index bundle under Plugins > Experimental plugins. Then open Discover > Manage index sources > Add index source and paste this URL:

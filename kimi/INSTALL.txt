@@ -22,6 +22,8 @@ Kimi Work's official guide documents importing plugin repositories and convertin
 
 ## What it does
 
+**Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
+
 The plugin combines an EU product-compliance reference Skill with two read-only evidence tools. It searches frozen official legal excerpts and historical public safety alerts. It does not perform a live legal check, certify a product, or approve market access.
 
 Example read-only checks:
