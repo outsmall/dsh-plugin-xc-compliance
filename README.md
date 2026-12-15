@@ -54,6 +54,8 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.14 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/488147dac73363ae35086ff0402d5680407ea085/downloads/xc-compliance-kimi-0.2.14.zip)
+
 The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. Version 0.2.14 was tested in Kimi Code CLI and in an isolated Work plugin runtime. The desktop interface and public marketplace listing for this version remain unverified.
 
 ## Optional DSH custom index
