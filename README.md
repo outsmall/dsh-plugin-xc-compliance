@@ -61,9 +61,9 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.16 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/ace5fb52eb80a25655c8d7f6e07e7cee4f8eb814/downloads/xc-compliance-kimi-0.2.16.zip)
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.17 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/16ff597eba3295d6a0c2e02d11c8da200b56d85a/downloads/xc-compliance-kimi-0.2.17.zip)
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded the 0.2.16 Skill and answered a product model comparison question in six languages. The desktop interface and public marketplace listing for this version remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. Import only the `kimi/` subdirectory for Kimi Work. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime upgraded from 0.2.16 to 0.2.17 via the ZIP URL and detected both tools after restart. We tested recall questions in Chinese and English with 0.2.17. The desktop interface and public marketplace listing for this version remain unverified.
 
 ## Optional DSH custom index
 
