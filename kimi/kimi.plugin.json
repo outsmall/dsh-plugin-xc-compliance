@@ -1,6 +1,6 @@
 {
   "name": "xc-compliance",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "description": "EU product compliance reference for manufacturers and exporters, with official legal excerpts and historical safety alerts.",
   "skills": "./skills/",
   "homepage": "https://xiaochucompliance.com/agent-hub?lang=zh",
