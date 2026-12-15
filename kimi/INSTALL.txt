@@ -1,8 +1,8 @@
-xc-compliance · Kimi Work personal plugin v0.2.14
+xc-compliance · Kimi Work personal plugin v0.2.16
 
 ## Download the plugin
 
-[Download the 0.2.14 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-kimi-0.2.14.zip) · SHA-256 `88d64a7017dcdda816b66878eb07bce526dc42114101fea414d691279d43c9ed`
+[Download the 0.2.16 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-kimi-0.2.16.zip) · SHA-256 `3d68b0290fd79e9d668ff9ccd233edeba3564703fda12062253aea5698d8146a`
 
 If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. If your client only offers Plugin Builder, use the repository steps below.
 
@@ -34,7 +34,7 @@ Send only minimal generic product or hazard terms, or an exact public official U
 
 The Chinese and English answer footer is plain text and contains the website domain, not a clickable link.
 
-Try this question with version 0.2.14.
+Try this question with version 0.2.16.
 
 “Use the XC Compliance skill. Reply only in English, including table labels. EU fabric bag: report model A, packaging model B, online model undecided. Keep them separate. What two questions should I ask my supplier? Who can confirm test coverage?”
 
@@ -42,7 +42,7 @@ Check that A stays with the report and B with the packaging. Neither is the onli
 
 If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. A footer alone does not confirm that the skill loaded.
 
-This version was tested with synthetic examples in Kimi Code CLI. The isolated Work runtime loaded the plugin and connected both tools. The earlier Work desktop tool-call test covered 0.2.11. Version 0.2.14 still needs a desktop session check.
+Version 0.2.14 was tested with synthetic examples in Kimi Code CLI. In an isolated Kimi Work runtime, version 0.2.16 loaded the Skill and answered a model comparison question in six languages. The earlier Work desktop tool-call test covered 0.2.11. Version 0.2.16 still needs a desktop session check.
 
 On 9 December 2026, a separate isolated Kimi Code CLI 2.9.1 test using the Kimi Work provider configuration loaded the two read-only MCP tools through deferred `select_tools` and made one actual call to each. GPSR Article 5 and Safety Gate 0988/07 each returned one matching frozen official-source record, and the answer ended with the plain-text website domain. The test did not import 0.2.12 into native Kimi Work, alter the installed personal plugin, or establish public marketplace approval. Inline tool discovery alone did not expose the MCP tools to the model in that CLI test.
 
@@ -66,6 +66,6 @@ This is a separate route for Kimi Code CLI users; it does not install the Kimi W
 }
 ```
 
-Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.14, and public marketplace approval are separate checks. Send no customer documents or private details.
+Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.16, and public marketplace approval are separate checks. Send no customer documents or private details.
 
 Configuration reference: https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp
