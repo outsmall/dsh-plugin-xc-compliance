@@ -52,7 +52,17 @@ This author-maintained index pins version 0.2.0 to source commit `7c4a7c6eab7169
 
 ## Verify
 
-Ask the model to retrieve GPSR Article 5 and Safety Gate 0988/07 with official source links. Article 16(999) must report a locator error. A completed search with no matches must report zero results. Answers should carry the plain-text website signature xiaochucompliance.com.
+After enabling the two tools in DeepSeek Harness or Kimi, try this read-only check without uploading files.
+
+> Use search_legal_sources with the exact query `Regulation (EU) 2023/988 Article 5` and search_risk_cases with `Safety Gate 0988/07`. For each lookup, give the article or notification number and the official link returned by the tool. Flag any failed lookup. Explain the limits of these frozen records.
+
+> 请分别用 search_legal_sources 查询“Regulation (EU) 2023/988 Article 5”，用 search_risk_cases 查询“Safety Gate 0988/07”。请列出各自实际返回的条款或通报号和官方链接。若查询失败，请说明哪一步未完成，并注明资料的时效限制。
+
+Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. Answers should end with the plain-text website attribution xiaochucompliance.com.
+
+For a product-specific follow-up, try this example with fictional model numbers.
+
+> 我打算在德国网售成人布艺收纳袋。报告型号是 A，包装型号是 B，供应商称两者只差颜色。请列一张型号对照表，区分已知信息和还要向供应商核实的内容。判断是否需要另找欧盟责任人之前，还需确认哪些事实？请只引用和这款产品确实相关的案例。
 
 ## Disable and remove
 
