@@ -70,6 +70,16 @@ We verified that a clean Harness home loading the pinned plugin entry from outsi
 
 在 Windows 隔离测试中，Harness 0.2.2-rc.5 的 Web 配置副本将插件依赖装在同一层，启用和停用插件时都出现了上述错误。即使工具列表正常，新会话也可能无法加载。遇到该错误时请保留原配置，避免反复重装。我们在独立配置目录中加载外部插件入口后，Standard、PTC 和 Cordis 均可识别 R14 项目技能及两个工具。Minimal 只识别工具。使用项目技能时建议选择 Standard，并核对实际调用记录。本次未测试模型回答。
 
+**Windows fallback for an existing 0.2.0 install** · **已安装 0.2.0 的 Windows 用户备用方案**
+
+[Download the isolated launcher and R14 project](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/6c7485938eb7769fcaa8d4ca83cfd64cc73f66e9/downloads/xc-compliance-deepseek-windows-r14-1.zip) · [中英文步骤 / Instructions](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/6c7485938eb7769fcaa8d4ca83cfd64cc73f66e9/windows/r14/README.md) · [PowerShell source](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/6c7485938eb7769fcaa8d4ca83cfd64cc73f66e9/windows/r14/Start-XcR14.ps1)
+
+Use this only if the web preset fails. Review the script first. The default check does not start the web server. The optional `-Start` uses a separate Harness home and binds to localhost. The bundle does not install dependencies or include credentials.
+
+仅在 Web 配置出现上述错误时使用。解压后先阅读说明并检查脚本。默认仅预检，加入 `-Start` 才会在独立配置目录启动本机服务。请勿将这个备用包当作插件安装包导入。
+
+SHA-256 `ae2d9bb3516c64bc8480da0325926413d3e6fcbf7bb13ccf2e13a5a82290a465`
+
 ## Optional project Skill for DeepSeek Harness
 
 [Download the project Skill (R14)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-deepseek-project-r14.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
