@@ -1,5 +1,11 @@
 xc-compliance · Kimi Work personal plugin v0.2.14
 
+## Download the plugin
+
+[Download the 0.2.14 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/downloads/xc-compliance-kimi-0.2.14.zip) · SHA-256 `88d64a7017dcdda816b66878eb07bce526dc42114101fea414d691279d43c9ed`
+
+If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. If your client only offers Plugin Builder, use the repository steps below.
+
 ## Import into your personal plugins
 
 This is the Kimi Work personal-plugin import path. It does not publish the plugin to Kimi's public marketplace.
