@@ -1,6 +1,18 @@
 xc-compliance · Kimi Work personal plugin v0.2.13 (R7 preview)
 
-## Import into your personal plugins
+## Direct ZIP for clients that accept a plugin URL
+
+https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/a95d734a6e18a9626b83cf116bde41c9f247a337/preview/xc-compliance-kimi-0.2.13-r7.zip
+
+SHA-256 c7f56b2942f071ebda569c7d3e68250cfb7daf47915a52f0b0d787b42e5fa4e8
+
+Use one installation method. The Kimi Work engine in a clean test profile installed this HTTPS URL and discovered the Skill and both MCP tools. The desktop import screen has not been tested with a ZIP URL. If your client requires a local directory, extract the ZIP and select the folder containing kimi.plugin.json. A local ZIP filename and a GitHub subdirectory link are not interchangeable with the HTTPS ZIP URL in the engine.
+
+## Try a public example
+
+Ask “Find Safety Gate 0988/07 and show the official notification link.” Check that the tool result contains the same number. Avoid sending private documents or personal data. For a product-specific question you can also visit https://xiaochucompliance.com/consult?lang=en without installing a plugin.
+
+## Alternative via Plugin Builder
 
 This is the Kimi Work personal-plugin import path. It does not publish the plugin to Kimi's public marketplace.
 
