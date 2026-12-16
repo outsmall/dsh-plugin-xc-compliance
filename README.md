@@ -4,6 +4,22 @@ Read-only EU legal-source and historical product-safety alert research for manuf
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
 
+## EU GPSR checks without installing a plugin
+
+**Which details are missing from my EU listing? Does a similar product appear in Safety Gate?** If your AI client supports remote MCP, connect only the service you need. Both endpoints use **Streamable HTTP** with **no API key or account**. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
+
+| Customer question | Server URL | Tool to select |
+| --- | --- | --- |
+| What should I prepare before listing a product in the EU? | `https://xiaochucompliance.com/mcp` | `get_document_checklist` for a checklist, or `assess_product_intake` for a preliminary gap check |
+| Which GPSR article covers online offers or the EU responsible person? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_legal_sources` for official excerpts and links |
+| Have similar products been recalled for the same hazard? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_risk_cases` for historical alerts by product and hazard |
+
+**For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Cite the original notice and explain any differences. A similar alert cannot establish that the customer's product is unsafe.
+
+Use public product descriptions only. Keep personal details, private files and credentials out of queries. Legal excerpts and alerts are saved snapshots. The checklist and preliminary checks do not submit an application or issue an approval.
+
+**中文**：支持远程 MCP 的客户端可直接连接上表地址，无需安装本仓库插件。准备欧盟上架资料、初查缺项用第一个地址。查 GPSR 条文、欧盟责任人义务或同类产品召回记录用第二个地址。请只提供公开产品信息。
+
 ## Choose your client
 
 - **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R14 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
