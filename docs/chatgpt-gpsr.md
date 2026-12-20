@@ -1,89 +1,153 @@
-# 亚马逊要我填欧盟责任人，包装上有厂家地址，能直接填吗？
+# XC Compliance – GPSR
 
-**先看这个地址属于谁。** 如果厂家在中国，包装上只有中国厂家的地址，您还需要确认谁在欧盟为这款商品承担责任。如果已有欧盟进口商，可以先向对方核实它的角色和负责的型号，再决定是否需要另找欧代。
+GPSR: EU Product Safety Checks
 
-[用 ChatGPT 核对我的商品](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [咨询霄楚合规](https://xiaochucompliance.com/consult?lang=zh) · [English](#english)
+[中文试用指南](#cn-guide) · [English](#english) · [Customer guide](#en-guide)
 
-## 插件能帮我找出什么问题？
+### 商品要出口欧洲，发货前还缺什么？
 
-假设您准备在德国卖一款购物袋。厂家说资料齐了，平台却要求补充 GPSR（欧盟《通用产品安全法规》）信息。您可以把下面这段话发给 **XC Compliance – GPSR**。
+如果您有商品准备销往欧盟，包装上该写什么？已有进口商，还需要找欧代吗？工厂给的检测报告，能覆盖您实际销售的型号吗？
 
-> 我在德国亚马逊卖棉布购物袋。包装上只有中国厂家的名称和地址，商品页没写欧盟责任人。报告写的是 A100，实物是 A100-B。上架前我先补什么？请帮我列出要问厂家的问题。
+无论您是制造商、品牌商、出口商，还是通过 Amazon、Temu、SHEIN、AliExpress、eBay、Etsy、TikTok Shop、Walmart、Shopify 独立站或线下渠道销售，都可以从一款商品开始。
 
-第一次使用时，打开上面的 ChatGPT 链接，查看权限后选择“连接”。您只需描述情况，不用先上传完整报告或提供店铺账号。
+**告诉助手您卖什么、怎么用、销往哪里。**  不用先上传完整报告。
 
-## 拿到答案后，怎么改？
+- **查缺项。** 对照商品页和包装文字，找出缺少的联系信息、型号和安全提示。
+- **找依据。** 查欧盟 GPSR 法规及同类产品的历史安全通报，附官方链接。
+- **知道下一步怎么做。** 拿到整改清单和可以直接发给供应商的问题。收到回复后，再核对哪些问题还没解决。
 
-| 您发现的情况 | 下一步怎么做 |
-| --- | --- |
-| 包装上只有中国厂家的地址 | 问厂家这款商品在欧盟由谁负责，核对名称、邮寄地址、电子地址和覆盖型号。 |
-| 商品页没有欧盟责任人信息 | 确认责任人后，补齐商品页上的联系信息，再对照包装或随附材料，检查是否一致。 |
-| 报告与实物型号差了一个字母 | 请厂家说明两个型号的差别，并提供报告覆盖 A100-B 的依据。仅凭型号相似，无法确认报告适用。 |
+### 霄楚欧代服务 · 五年标准套餐
 
-**可以直接把这段话发给厂家：**
+**平均每天约 0.22 美元**
 
-> 请帮我确认 A100-B 在欧盟的责任人是谁，并提供联系方式和覆盖该型号的资料。检测报告上写的是 A100，两个型号有什么区别？能否提供报告也适用于 A100-B 的书面依据？
+包含 3 个产品系列。同系列的颜色、尺码、型号和条码不另收费，跨平台销售不重复计费。
 
-收到回复后，把隐去个人信息的内容发回同一对话，继续问：“哪些问题已经解决？还有哪些缺少证据？”
+按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
 
-## 怎么知道依据是什么？
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
 
-插件可以查法规原文和同类商品的历史安全通报。比如，想知道商品页该写什么，可以问“请对照 GPSR 第 19 条逐项检查我的商品页”。想了解风险，可以问“类似购物袋曾因什么问题被通报？和我的产品有什么不同？”
+助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
-回答中的官方链接方便您回查。[查看 GPSR 第 16、19 条](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) · [查看安全通报示例](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527)。插件使用已收录的资料，请核对最新官方文本。同类案例不能直接判定您的商品是否合规。
+---
 
-## 还没有欧盟责任人，霄楚能帮我做什么？
+<a id="cn-guide"></a>
 
-**还不确定是否需要欧代？** [咨询这款商品](https://xiaochucompliance.com/consult?lang=zh)。告诉我们商品用途、销售国家和现有进口商安排，霄楚可以帮您核对还缺哪些资料。
+## 商品出口欧洲，怎么知道还缺哪些合规资料？
 
-**需要办理欧代？** [查看 30 天免费体验](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。在官网工作台提交厂家、型号和产品资料，由专人核对。书面委托生效后，再按确认的范围把欧代信息用于商品和商品页。仅在 ChatGPT 中咨询不会产生授权。
+如果您有商品要出口欧洲，霄楚合规 AI 助手可以帮您核对欧盟 GPSR 要求、包装标签、检测报告和欧盟责任人信息，也能查找同类产品的安全通报。您会得到一份检查清单，知道先改什么、还要向厂家索取哪些资料。
 
-### 同款有 15 个 SKU，费用怎么算？
+### 1. 打开助手
 
-同款购物袋有 3 种颜色、5 个尺码，共 15 个 SKU。**经确认属于同一产品系列，标准年费参考价为 880 元。** 同时在亚马逊、Temu 和 SHEIN 销售也只收一份。每个 SKU 的识别码仍需登记。
+[在 ChatGPT 开始试用](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-每增加一个系列，参考年费增加 268 元。两个系列合计 1,148 元/年。最终范围及报价由专人确认。[查看欧代服务价格](https://xiaochucompliance.com/plans?lang=zh)
+如果看到“连接”，请先查看权限，同意后再连接。
+
+### 2. 复制这句话，把括号里的内容换成您的情况
+
+> 我的产品是【产品名称】，主要用于【用途】，准备销往【国家】。发货前最该检查哪三件事？请列出我还需要准备的资料，并附欧盟官方依据。
+
+只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
+
+> 我准备在德国卖成人棉布购物袋。包装上只有中国厂家的名称和地址，商品页没有欧盟责任人。检测报告写的是 A100，实物是 A100-B。我先补什么？请列出依据，并帮我写一段话问厂家。
+
+### 3. 对照回答，逐项解决问题
+
+- **确认谁负责。** 问清欧盟责任人的名称、邮寄地址、电子地址，以及是否覆盖 A100-B。
+- **核对报告。** 请厂家说明两个型号差在哪里，并提供报告适用于 A100-B 的书面依据。
+- **再改商品页。** 把确认过的信息与包装逐项核对，请霄楚合规AI助手检查还缺什么。
+
+### 如果还没有欧代，怎么办？
+
+带着整理好的问题到官网咨询。需要委托霄楚时，在官网工作台提交厂家和产品资料，由专人核对。书面委托生效后，再按确认的范围使用欧代信息。
+
+### 同一款购物袋有 15 个 SKU，要交 15 份钱吗？
+
+不用。3 种颜色、5 个尺码共 15 个 SKU，经确认属于同一系列，就只占一个系列名额。即使在三个平台销售也不重复收费。每个 SKU 的条码或识别码仍需登记。
+
+### 霄楚欧代服务 · 五年标准套餐
+
+**平均每天约 0.22 美元**
+
+包含 3 个产品系列。同系列的颜色、尺码、型号和条码不另收费，跨平台销售不重复计费。
+
+按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
+
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
+
+助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
 ---
 
 ## English
 
-### Amazon asks for an EU responsible person. Can I use the address on the bag?
+### Planning to export products to Europe?
 
-**Check whose address it is.** If the label only lists your manufacturer in China, you still need to identify who is responsible for this product in the EU. If you already have an EU importer, check its role and which models it covers before appointing a representative.
+If you sell in the EU, what needs to go on your label? Do you still need an EU representative if you have an importer? Does the supplier’s test report cover the model you sell?
 
-[Check my product in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask Xiaochu about my product](https://xiaochucompliance.com/consult?lang=en)
+Start with one product, whether you manufacture it, export it or sell it through Amazon, Temu, SHEIN, AliExpress, eBay, Etsy, TikTok Shop, Walmart, a Shopify store or a retail shop.
 
-### What can the plugin help me fix?
+**Describe your product, how it’s used and where you sell it.**  You can start without uploading a full report.
 
-Open **XC Compliance – GPSR** and review the permissions before connecting. Try this example without uploading a report or sharing store credentials.
+- **Find gaps.**  Compare listing and packaging text for missing contact details, identifiers and warnings.
+- **Check the evidence.**  Look up EU GPSR provisions and past Safety Gate alerts for similar products, with official links.
+- **Get a checklist and a message for your supplier.**  Bring the reply back to see which questions are still open.
 
-> I sell cotton bags on Amazon Germany. The label only shows the Chinese manufacturer’s name and address. My listing has no EU responsible person. The test report says A100, but the bag says A100-B. What should I fix first? What should I ask my supplier?
+### Xiaochu EU representation · Five-year standard plan
 
-| What you found | What to do next |
-| --- | --- |
-| Only the Chinese manufacturer appears on the label | Ask who is responsible in the EU. Check the name, postal and electronic addresses, and models covered. |
-| The listing omits the EU responsible person | Once confirmed, add the contact details and compare them with the packaging or accompanying documents. |
-| The report names a different model | Ask what changed and request evidence that the report covers A100-B. Similar names alone cannot establish coverage. |
+**About $0.22 a day**
 
-**A message you can send your supplier**
+Includes three product families. Colours, sizes, models and barcodes within a confirmed family cost no extra, even across marketplaces.
 
-> Who is the EU responsible person for A100-B? Please send their contact details and evidence that this model is covered. How does A100-B differ from A100, and what written evidence shows that the A100 report applies to both?
+Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
 
-Bring the redacted reply back to the same chat and ask what is still unverified.
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 
-### How can I check the answer?
+Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
 
-Ask the plugin to compare your listing with Article 19 or find past alerts involving similar bags. Follow the links to [GPSR Articles 16 and 19](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) or [an example Safety Gate notice](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527). Check the latest official text. The plugin uses saved sources, and an alert about a similar product cannot establish whether yours complies.
+---
+
+<a id="en-guide"></a>
+
+## Exporting to Europe? What’s missing from your product documentation?
+
+XC Compliance helps you check EU GPSR requirements, labels, test reports and EU responsible person details. You can also look up past safety alerts and get a checklist of what to fix and what to request from your supplier.
+
+### 1. Open the assistant
+
+[Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
+
+If you see Connect, review the permissions before connecting.
+
+### 2. Copy this question and fill in the blanks
+
+> I sell [product] for [intended use] in [country]. What are the first three things I should check before shipping? List the documents I still need and link to the official EU sources.
+
+A short description is enough to start. If you already have a specific concern, try a question like this.
+
+> I sell cotton shopping bags for adults in Germany. The packaging shows only the Chinese manufacturer’s name and address. The listing has no EU responsible person. The test report says A100, but the bag says A100-B. What should I fix first? Cite the rules and draft a message to my supplier.
+
+### 3. Use the answer to fix the gaps
+
+- **Who is responsible?**  Confirm the EU operator’s name, postal and electronic addresses and whether A100-B is covered.
+- **Does the report apply?**  Ask what changed between the models and request written evidence that the report covers A100-B.
+- **What needs updating?**  Compare the verified details with the packaging. Ask XC Compliance to check what’s still missing.
 
 ### What if I need an EU representative?
 
-[Ask Xiaochu to review your situation](https://xiaochucompliance.com/consult?lang=en). Describe the product, target market and any importer arrangements. We can help identify missing documents.
-
-If you need representation, [see the 30-day free trial](https://xiaochucompliance.com/plans?lang=en&selected=intro). Submit manufacturer and product details through the website for human review. Use the representative’s details only once the written mandate takes effect and only for covered products. A chat does not appoint a representative.
+Discuss the open questions with Xiaochu. If you decide to proceed, submit manufacturer and product details through the website for review. Only use the representative’s details for covered products once the written mandate takes effect.
 
 ### Do I pay 15 times for 15 SKUs?
 
-**One confirmed product family incurs one fee.** A bag in three colours and five sizes has 15 SKUs. Selling them on Amazon, Temu and SHEIN does not multiply the fee. Each SKU still needs its identifier on record.
+No. A bag in three colours and five sizes counts as one family if confirmed, even when sold on three marketplaces. Keep an identifier on record for each SKU.
 
-The standard annual estimate is **129 US Dollar** for one family plus **39 US Dollar** per additional family. Two families total 168 US Dollar per year. A specialist confirms the scope and final quote. [View service prices](https://xiaochucompliance.com/plans?lang=en)
+### Xiaochu EU representation · Five-year standard plan
+
+**About $0.22 a day**
+
+Includes three product families. Colours, sizes, models and barcodes within a confirmed family cost no extra, even across marketplaces.
+
+Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
+
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
+
+Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
