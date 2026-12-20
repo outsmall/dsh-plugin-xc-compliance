@@ -43,7 +43,11 @@ For a simple request, call the matching tool once. Reuse the result for unchange
 | Which GPSR article covers online offers or the EU responsible person? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_legal_sources` for official excerpts and links |
 | Have similar products been recalled for the same hazard? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_risk_cases` for historical alerts by product and hazard |
 
-**For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Cite the original notice and explain any differences. A similar alert cannot establish that the customer's product is unsafe.
+**For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Check both the product and the hazard before citing an alert. A similar alert cannot establish that the customer's product is unsafe.
+
+**If a toy-shaped lighter search returns ordinary toys**, keep the original question and narrow the search on the standalone research server. For example, call `search_risk_cases` with `{"query":"toy lighter burn hazard","required_groups":["lighter","burn|thermal injury"],"limit_per_source":1}`. In our test, this found Safety Gate 0190/05, a toy-shaped gas lighter with a burn risk. Discard unrelated results. If no matching notice has a direct link, say so and give only the verified reference.
+
+**中文**　查玩具造型打火机的烧伤风险时，普通玩具的窒息通报不适用。上例同时限定了产品和风险。请核对通报原文，缺少官方直链时说明情况，不要拼接网址。
 
 Use public product descriptions only. Keep personal details, private files and credentials out of queries. Legal excerpts and alerts are saved snapshots. The checklist and preliminary checks do not submit an application or issue an approval.
 
