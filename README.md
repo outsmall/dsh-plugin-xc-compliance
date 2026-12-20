@@ -4,6 +4,8 @@ Read-only EU legal-source and historical product-safety alert research for manuf
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
 
+[Test both lookups · 试查两条公开记录](#verify) · [Give feedback · 反馈问题](#feedback)
+
 ## EU GPSR checks without installing a plugin
 
 **Which details are missing from my EU listing? Does a similar product appear in Safety Gate?** If your AI client supports remote MCP, connect only the service you need. Both endpoints use **Streamable HTTP** with **no API key or account**. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
@@ -184,6 +186,18 @@ For a product-specific follow-up, try this example with fictional model numbers.
 > 请用霄楚合规工具核对以下虚构场景。我打算在德国网售成人布艺收纳袋。报告型号 A，包装型号 B，供应商称只差颜色。请对照报告、包装和网店型号，列出缺失证据。判断是否需要另找欧盟责任人前要核实什么？请只调用两次 search_legal_sources，第一次查询 Regulation (EU) 2023/988 Article 16，第二次查询 Regulation (EU) 2019/1020 Article 4。每次只传上述一个完整定位，不添加关键词。分别附上返回的官方原文链接。请区分各角色的条件，避免把列举次序理解为法定优先级。未提供涉险部件及风险机制，暂不查询案例。
 
 Check for two separate tool results, one for Article 16 and one for Article 4. The online listing model remains unknown. This example was tested with an earlier Skill in an isolated DeepSeek Harness session. Results can vary by client.
+
+## Feedback
+
+**[DeepSeek Harness](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BDeepSeek%5D%20&body=Public%20%2F%20%E5%85%AC%E5%BC%80%EF%BC%9A%E8%AF%B7%E5%8B%BF%E9%99%84%E7%A7%81%E5%AF%86%E6%95%B0%E6%8D%AE%E3%80%81%E6%96%87%E4%BB%B6%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82No%20private%20data%2C%20files%20or%20logs.%0A%0AVersion%20%2F%20%E7%89%88%E6%9C%AC%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%205%2C%200988%2F07)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(not%20called%2C%20failed%2C%20completed%2C%20unclear)%0A%0AExpected%20vs%20actual%20%2F%20%E9%A2%84%E6%9C%9F%E4%B8%8E%E5%AE%9E%E9%99%85%0A) · [Kimi Work or Kimi Code](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BKimi%5D%20&body=Public%20%2F%20%E5%85%AC%E5%BC%80%EF%BC%9A%E8%AF%B7%E5%8B%BF%E9%99%84%E7%A7%81%E5%AF%86%E6%95%B0%E6%8D%AE%E3%80%81%E6%96%87%E4%BB%B6%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82No%20private%20data%2C%20files%20or%20logs.%0A%0AVersion%20%2F%20%E7%89%88%E6%9C%AC%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%205%2C%200988%2F07)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(not%20called%2C%20failed%2C%20completed%2C%20unclear)%0A%0AExpected%20vs%20actual%20%2F%20%E9%A2%84%E6%9C%9F%E4%B8%8E%E5%AE%9E%E9%99%85%0A)**
+
+Choose your client above to open a public GitHub issue draft. Add a short title and the client version. Use the Article 5 or 0988/07 example above. Tell us whether the tool ran and which result was missing, incorrect or hard to understand. If the client hides tool activity, choose “unclear”. A fluent answer alone cannot confirm a lookup.
+
+点击上方对应的客户端，打开公开反馈草稿。填写简短标题和版本号，用上面的公开示例说明问题，例如“查 0988/07 时，工具已运行，但回答没有给出官方链接”。如果看不到调用记录，请写“不确定”。检查内容后再自行提交。
+
+**Public reports only · 反馈内容公开**
+
+Leave out screenshots, logs, credentials, personal details and real product or customer files. 请勿附上截图、日志、密钥、个人信息或真实商品和客户资料。
 
 ## Disable and remove
 
