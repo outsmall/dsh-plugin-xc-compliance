@@ -73,6 +73,20 @@ Check the tool activity separately from the citations. [Share a public result or
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English installation guide](kimi/INSTALL.txt). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — [Research setup](kimi/INSTALL.txt) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
+### GitHub Copilot in VS Code
+
+**Which documents do I need for EU representation?** [Read the checklist](https://xiaochucompliance.com/guides/documents?lang=en) or ask Copilot. If the directory has no GPSR result, use [Microsoft’s direct setup](https://code.visualstudio.com/docs/agent-customization/mcp-servers). Reuse an existing connection, or run `MCP: Add Server` in the Command Palette, select HTTP and enter `https://xiaochucompliance.com/mcp?lang=en`. Review the endpoint and permissions before enabling it.
+
+> Which documents and file formats should I prepare for EU representation? Look up the checklist without submitting an application.
+
+**申请欧代要准备什么？** [直接查看资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。如要在 Copilot 里查询，先看是否已有连接。没有时，在 VS Code 命令面板运行 `MCP: Add Server`，选择 HTTP，粘贴 `https://xiaochucompliance.com/mcp?lang=zh`。核对地址和权限后再启用。
+
+> 请查一下申请欧代需要准备哪些资料、支持哪些文件格式。只查清单，不提交申请。
+
+Check tool activity for a successful `get_document_checklist` result. No uploads or service API key are needed. Copilot usage limits may apply. Both language URLs were tested through the Copilot CLI SDK with explicit tool selection. VS Code UI and automatic discovery remain unverified.
+
+展开工具记录，确认 `get_document_checklist` 返回了资料和格式。无需上传文件或提供霄楚密钥，使用 Copilot 可能消耗额度。中英文连接均已通过 Copilot CLI SDK 指定工具实测，尚未验证 VS Code 界面及自动发现。
+
 ## Install and enable
 
 Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. Install the [dsh.pub catalog plugin](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) with the following command. We verified this pinned installation in an isolated Windows web profile.
