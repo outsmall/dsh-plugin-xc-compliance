@@ -57,7 +57,7 @@ npx -y gpsr-mcp@0.3.2 --demo
 
 ## Choose your client
 
-- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R14 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
+- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R14 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English installation guide](kimi/INSTALL.txt). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — [Research setup](kimi/INSTALL.txt) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
@@ -179,6 +179,42 @@ The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-
 **Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
 
 **Kimi 升级后能看到技能，却查不到资料？** 插件和检索服务可以分别关闭。升级会保留原来的服务设置。请先核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。如果此前已关闭该服务，且现在需要查询，请在客户端允许的情况下重新启用它，再打开新会话。确认有 `search_legal_sources` 和 `search_risk_cases` 两个工具，并检查实际调用记录。没有调用记录时，无法确认检索已执行，无需重复安装。
+
+## DeepSeek Harness precheck
+
+**Only need a product check?** The research plugin is optional. Save the following JSON (valid YAML) as `xc-zh.yml` in a new test folder. With DeepSeek Harness 0.2.2-rc.5, add `--patch ./xc-zh.yml` to your launch command for that session. Skip this if you already have an `xc-gpsr` connection. The example uses Chinese results.
+
+**只做资料初筛，无需安装研究插件。** 在空目录中保存以下内容为 `xc-zh.yml`，从该目录启动时追加 `--patch ./xc-zh.yml`。已有 `xc-gpsr` 连接时无需重复添加。
+
+```json
+[
+  {
+    "insert": [
+      {
+        "id": "xc-screen",
+        "name": "@deepseek-ai/dsh-mcp-client",
+        "config": {
+          "serverName": "xc-gpsr",
+          "transport": "streamable-http",
+          "url": "https://xiaochucompliance.com/mcp?lang=zh"
+        }
+      }
+    ]
+  }
+]
+```
+
+Try “成人棉布购物袋卖到德国，不直接接触食品，还缺哪些资料？” Check the tool history for `assess_product_intake`. Use only public product details.
+
+For tool callers, pass confirmed answers under each product. In this example the seller explicitly ruled out direct food contact. Leaving that answer only in the description led to a repeat question. Keep unanswered fields unknown.
+
+客户已说明不直接接触食品时，把该信息同时填入对应字段，避免重复提问。未说明的事项留空或标为未知。以下为工具参数，勿粘贴进配置文件。
+
+```json
+{"products":[{"name":"成人棉布购物袋","materials":"棉布","intended_use":"成人在德国日常购物使用，不直接接触食品","intake_answers":{"food_contact":"no"}}],"response_mode":"compact"}
+```
+
+An isolated SDK session listed five tools and returned a question about power use after the explicit answer. This was a direct tool call. It did not test automatic model selection or submit an application.
 
 ## Kimi Code CLI precheck
 
