@@ -145,6 +145,9 @@ SHA-256 `ae2d9bb3516c64bc8480da0325926413d3e6fcbf7bb13ccf2e13a5a82290a465`
 
 [Download the project Skill (R14)](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-deepseek-project-r14.zip) after enabling the two tools above. This ZIP contains one text file and does not install or enable the plugin.
 
+[Alternative DeepSeek R14 download · 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r14-kimi-0.2.20/xc-compliance-deepseek-project-r14.zip) — Same file. Choose one download. 两个入口文件相同，任选一个即可。  
+SHA-256 `4e67bde2029cc74ee99c6a4a2688ad8b615275b9631e7329aa7a856efed63da7`
+
 1. In a Git project, place `.dsh` beside `.git`. Outside Git, start Harness directly in the folder containing `.dsh`. Avoid an extra download subfolder. Check that `.dsh/skills/xc-eu-compliance/SKILL.md` exists, including the leading dot in `.dsh`. If `.dsh` already exists, add only this skill and compare any existing copy before replacing it.
 2. Open the project root in DeepSeek Harness with the plugin enabled. Ask it to use `xc-eu-compliance` for a specific question. For example, "My test report says A, my packaging says B, and my online model is undecided. What should I ask the supplier?"
 3. Check that the answer keeps A, B and the undecided listing separate. For a source check, ask for Article 16 of Regulation (EU) 2023/988 and verify the returned official link. If the tools are unavailable, treat the lookup as unverified.
@@ -181,6 +184,9 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 ## Kimi package in this repository
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)
+
+[Alternative Kimi Work 0.2.20 download · 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r14-kimi-0.2.20/xc-compliance-kimi-0.2.20.zip) — Same file. Choose one download. 两个入口文件相同，任选一个即可。  
+SHA-256 `9ee1495525141cd249f5f3a0dfb71651e2b6073b565b9e3f2b9c0e4cdf2ca1ef`
 
 The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118). Its root contains `kimi.plugin.json`. Do not import the default branch. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified.
 
