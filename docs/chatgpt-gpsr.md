@@ -21,7 +21,7 @@ GPSR: EU Product Safety Checks
 
 **平均每天约 0.22 美元**
 
-包含 3 个产品系列。同系列的颜色、尺码、型号和条码不另收费，跨平台销售不重复计费。
+包含 3 个产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
 
@@ -69,13 +69,15 @@ GPSR: EU Product Safety Checks
 
 ### 同一款购物袋有 15 个 SKU，要交 15 份钱吗？
 
-不用。3 种颜色、5 个尺码共 15 个 SKU，经确认属于同一系列，就只占一个系列名额。即使在三个平台销售也不重复收费。每个 SKU 的条码或识别码仍需登记。
+不用。同一家企业销售的购物袋有 3 种颜色、5 个尺码，共 15 个 SKU。如果属于同一系列，即使在三个平台销售，也只占一个系列名额。
+
+提交初审前，在私有工作台为每个 SKU 登记一个唯一编号。可用条形码、能区分该款式的平台商品编号，或店内可核对的唯一 SKU 编号。批号不能代替商品编号。
 
 ### 霄楚欧代服务 · 五年标准套餐
 
 **平均每天约 0.22 美元**
 
-包含 3 个产品系列。同系列的颜色、尺码、型号和条码不另收费，跨平台销售不重复计费。
+包含 3 个产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
 
@@ -104,7 +106,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 
 **About $0.22 a day**
 
-Includes three product families. Colours, sizes, models and barcodes within a confirmed family cost no extra, even across marketplaces.
+Includes three product families. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
 
@@ -152,13 +154,15 @@ Discuss the open questions with Xiaochu. If you decide to proceed, submit manufa
 
 ### Do I pay 15 times for 15 SKUs?
 
-No. A bag in three colours and five sizes counts as one family if confirmed, even when sold on three marketplaces. Keep an identifier on record for each SKU.
+No. If one business sells a bag in three colours and five sizes, the 15 SKUs count once across all three marketplaces when they belong to the same product family.
+
+Before submitting for review, enter a unique identifier for each SKU in the private workspace. Use a barcode, a marketplace ID that identifies the exact variant, or a verifiable SKU unique to your store. A batch number won’t work.
 
 ### Xiaochu EU representation · Five-year standard plan
 
 **About $0.22 a day**
 
-Includes three product families. Colours, sizes, models and barcodes within a confirmed family cost no extra, even across marketplaces.
+Includes three product families. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
 
