@@ -57,11 +57,11 @@ npx -y gpsr-mcp@0.3.2 --demo
 
 ## Choose your client
 
-**[ChatGPT · XC Compliance – GPSR](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** — Amazon wants an EU responsible person. What goes on the listing? Get a checklist and questions for your supplier. [Try a sample question and see how fees work](docs/chatgpt-gpsr.md#english).
+**[ChatGPT · XC Compliance – GPSR](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** — Planning to export products to Europe? Check listing and label gaps, test report coverage and past safety alerts. [Try the English guide](docs/chatgpt-gpsr.md#english).
 
-**15 个 SKU 要付 15 份欧代费吗？** 同款 3 色、5 个尺码，经确认属于同一产品系列只计一份，跨平台不重复收费。霄楚欧代服务标准套餐参考价 880 元/年，每新增一个系列 268 元/年。[查看中文试用指南与计费示例](docs/chatgpt-gpsr.md)
+**商品出口欧洲，发货前还缺什么？** [请霄楚合规AI助手帮您核对](docs/chatgpt-gpsr.md#cn-guide)。霄楚欧代五年标准套餐包含 3 个产品系列，平均每天约 0.22 美元。同系列跨平台不重复收费。
 
-Xiaochu’s estimated annual EU representative fee is 129 US Dollar for one confirmed product family and 39 US Dollar per additional family. Colours, sizes and marketplaces within the same family do not multiply the fee. Final scope and pricing require review.
+Xiaochu’s five-year EU representation plan covers three product families for about $0.22 a day. The daily figure is an average, not a daily charge. [View pricing](https://xiaochucompliance.com/plans?lang=en).
 
 Check the tool activity separately from the citations. [Share a public result or report a problem / 公开反馈](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BChatGPT%5D%20GPSR%20lookup&body=Public%20issue%20%2F%20%E5%85%AC%E5%BC%80%E5%8F%8D%E9%A6%88%E3%80%82No%20private%20data%2C%20screenshots%20or%20logs.%20%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%2019%20or%200567%2F12)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(completed%2C%20failed%2C%20not%20called%2C%20unclear)%0A%0ASource%20opened%20%2F%20%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%E8%83%BD%E5%90%A6%E6%89%93%E5%BC%80%0A%0AWhat%20was%20missing%20%2F%20%E8%BF%98%E7%BC%BA%E4%BB%80%E4%B9%88). No private details or files. 请勿附客户资料或文件。
 
