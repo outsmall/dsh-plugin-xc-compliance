@@ -73,6 +73,12 @@ GPSR: EU Product Safety Checks
 
 提交初审前，在私有工作台为每个 SKU 登记一个唯一编号。可用条形码、能区分该款式的平台商品编号，或店内可核对的唯一 SKU 编号。批号不能代替商品编号。
 
+### 这 15 个 SKU，哪些还缺资料？
+
+想一次查完，可以在电脑上单独使用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp)。按[两行 CSV 样例](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)标记每项资料是否齐全，每批最多 100 条。无需把商品表上传到 ChatGPT。
+
+先看样例结果。杯子缺少欧盟责任人的三项联系信息，购物袋还需确认厂家所在地。前者要补资料，后者要先核实。
+
 ### 霄楚欧代服务 · 五年标准套餐
 
 **平均每天约 0.22 美元**
@@ -157,6 +163,12 @@ Discuss the open questions with Xiaochu. If you decide to proceed, submit manufa
 No. If one business sells a bag in three colours and five sizes, the 15 SKUs count once across all three marketplaces when they belong to the same product family.
 
 Before submitting for review, enter a unique identifier for each SKU in the private workspace. Use a barcode, a marketplace ID that identifies the exact variant, or a verifiable SKU unique to your store. A batch number won’t work.
+
+### Which of the 15 SKUs need attention?
+
+Use [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) separately on your computer to check up to 100 listings at a time. Follow the [two-row CSV example](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally) to mark which fields are present. Your spreadsheet stays on your computer.
+
+In the sample, the mug is missing three EU responsible person contact fields. For the bag, you need to confirm where the manufacturer is based. Fill in the missing details for the mug and verify the location for the bag.
 
 ### Xiaochu EU representation · Five-year standard plan
 
