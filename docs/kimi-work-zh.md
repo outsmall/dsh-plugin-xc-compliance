@@ -48,7 +48,7 @@
 
 > 我准备把一款虚构的插电灯串卖到德国。网页写室外可用，包装写仅限室内。网页和包装型号是 LC-01B，报告摘要写 LC-01A。结合 GPSR 第 19 条和 Safety Gate 通报 0567/12，给出官方来源，再列出要向供应商核实的材料。
 
-在工具活动中分别查看法规和召回两次调用。法规应指向 [EUR-Lex 第 19 条](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19)，通报应指向 [Safety Gate 0567/12](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527)。确认答复把室内外用途冲突与型号覆盖待核分开。任何一路未成功时，可先单独重试该项。示例只需上述文字，无需上传产品或客户资料。
+在工具活动中分别查看法规和召回两次调用。法规应指向 [EUR-Lex 第 19 条](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19)，通报应指向 [Safety Gate 0567/12](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527)。确认答复把室内外用途冲突与型号覆盖待核分开。任何一路未成功时，可先单独重试该项。示例只需上述文字，无需上传产品或客户资料。 可以打开[英文 SKU 证据缺口报告](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md)，对照页面、包装和检测报告的差异，以及应向供应商索取的材料。
 
 0.2.20 的隔离内核验收中，两次真实 MCP 请求均成功返回；工具选择由测试脚本控制。
 
