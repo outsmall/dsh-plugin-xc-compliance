@@ -1,5 +1,9 @@
 # Xiaochu Compliance for DeepSeek Harness and Kimi
 
+**No installation needed** · [Check a product](https://xiaochucompliance.com/agent-check?lang=en) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+
+**无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
+
 Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. Category: Tools & Capabilities.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
@@ -14,7 +18,7 @@ Both services allow anonymous queries without an API key. Your client may requir
 
 - English — `https://xiaochucompliance.com/mcp?lang=en`
 - 中文 — `https://xiaochucompliance.com/mcp?lang=zh`
-- [Official GPSR service record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) · [Browser examples](https://xiaochucompliance.com/agent-check?lang=en) · [免安装示例](https://xiaochucompliance.com/agent-check?lang=zh)
+- [Official GPSR service record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
 
 **中文**　查条文或历史通报，直接使用已连接的研究插件。若要核对具体商品、查资料清单、年费或试用入口，在支持远程 MCP 的客户端另加上面的中文连接。用 `tools/list` 确认所需工具已出现。只看到两个检索工具时，重新安装研究插件不会增加业务工具。
 
