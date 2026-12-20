@@ -4,6 +4,10 @@
 
 **无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
 
+**Already using DeepSeek CLI?** [Set up the standalone GPSR precheck (R7)](https://xiaochucompliance.com/agent-hub?lang=en#dshCliR4Title). Try “I only have photos of an adult backpack I want to sell in Spain. What safety information is missing?” Use a public description only. Your model provider may charge for usage.
+
+**已在用 DeepSeek CLI？** [下载 GPSR 独立初筛配置（R7）](https://xiaochucompliance.com/agent-hub?lang=zh#dshCliR4Title)。配置后试问“成人背包准备卖到西班牙，我只有照片，还缺哪些安全资料？”只需提供可公开的商品描述。模型用量可能产生费用。
+
 Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. Category: Tools & Capabilities.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
