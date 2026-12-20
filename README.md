@@ -205,7 +205,7 @@ The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006
 
 > 样例：德国站的灯串页面称可在室外使用，包装只写室内使用。网页和包装型号为 LC-01B，检测报告型号为 LC-01A。请查 GPSR 第 19 条和 Safety Gate 历史通报 0567/12，分别给出官方来源，并列出仍需供应商核实的事项。
 
-Check the [EUR-Lex regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19) and the [historical Safety Gate alert](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527). The SKU and model references in this example are fictional.
+Check the [EUR-Lex regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19) and the [historical Safety Gate alert](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527). The SKU and model references in this example are fictional. See the [worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for a supplier follow-up checklist and the evidence still needed before making a listing decision.
 
 ## Validation and distribution
 
