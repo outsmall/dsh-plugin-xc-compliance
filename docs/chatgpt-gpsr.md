@@ -51,6 +51,8 @@ GPSR: EU Product Safety Checks
 
 想先了解办理条件，直接问“申请欧代要准备哪些文件？”或“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”这两项查询都不需要发送商品资料。
 
+如果聊天里只能查法规和通报，可直接查看[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代费用](https://xiaochucompliance.com/plans?lang=zh)。
+
 只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
 
 > 我准备在德国卖成人棉布购物袋。包装上只有中国厂家的名称和地址，商品页没有欧盟责任人。检测报告写的是 A100，实物是 A100-B。我先补什么？请列出依据，并帮我写一段话问厂家。
@@ -131,6 +133,8 @@ If you see Connect, review the permissions before connecting. If the link opens 
 To start in chat, ask “I sell cotton painting aprons for adults in France. Based only on this description, what information is missing and what should I check first?” Leave out names, contact details, product codes and original files.
 
 To plan an application, ask “Which documents do I need for EU representation?” or “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” Neither lookup needs your product details.
+
+If your chat only offers legal sources and safety alerts, open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [EU representative fees](https://xiaochucompliance.com/plans?lang=en).
 
 A short description is enough to start. If you already have a specific concern, try a question like this.
 
