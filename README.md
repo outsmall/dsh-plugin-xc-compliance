@@ -199,6 +199,14 @@ Send generic product or risk keywords and public URLs. Keep credentials, custome
 
 This repository is source-installable and is not currently published to npm. It is publicly listed in the [dsh.pub community catalog](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) through GitHub topic auto-discovery. The separate intake PR was closed without merge; the catalog listing does not establish maintainer approval or a successful model call. Users may also opt in to the author-maintained custom index above.
 
+### Try the Coze Skill on Xiaping
+
+The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006-1f409c066892) is available in Xiaping's public trial area. To look up regulations and alerts, add `https://agent.xiaochucompliance.com/agent-tools/mcp/coze` in an MCP-capable workspace and enable `search_legal_sources` and `search_risk_cases`. The public endpoint accepts read-only requests without an API key.
+
+> 样例：德国站的灯串页面称可在室外使用，包装只写室内使用。网页和包装型号为 LC-01B，检测报告型号为 LC-01A。请查 GPSR 第 19 条和 Safety Gate 历史通报 0567/12，分别给出官方来源，并列出仍需供应商核实的事项。
+
+Check the [EUR-Lex regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19) and the [historical Safety Gate alert](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527). The SKU and model references in this example are fictional.
+
 ## Validation and distribution
 
 Runtime modules match candidate.3 used for signed-in desktop model acceptance on 24 November 2026. Packaging and public-commit installation are checked separately for release. dsh.pub is a community directory with its own publication status.
