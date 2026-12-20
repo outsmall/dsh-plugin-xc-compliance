@@ -59,7 +59,7 @@ npx -y gpsr-mcp@0.3.2 --demo
 
 - **DeepSeek Harness** — [Install the plugin](#install-and-enable) for the two tools. The optional [R14 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English installation guide](kimi/INSTALL.txt). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
-- **Kimi Code CLI** — Follow the [separate MCP configuration steps](kimi/INSTALL.txt). The Work ZIP is for Kimi Work.
+- **Kimi Code CLI** — [Research setup](kimi/INSTALL.txt) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
 ## Install and enable
 
@@ -179,6 +179,37 @@ The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-
 **Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
 
 **Kimi 升级后能看到技能，却查不到资料？** 插件和检索服务可以分别关闭。升级会保留原来的服务设置。请先核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。如果此前已关闭该服务，且现在需要查询，请在客户端允许的情况下重新启用它，再打开新会话。确认有 `search_legal_sources` 和 `search_risk_cases` 两个工具，并检查实际调用记录。没有调用记录时，无法确认检索已执行，无需重复安装。
+
+## Kimi Code CLI precheck
+
+**What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. This example returns Chinese service results.
+
+**卖到德国还缺哪些资料？** 可单独接入下方中文初筛。查法规和安全通报时，保留原有的 `xc-compliance`。这是 Kimi Code CLI 的配置，Kimi Work 用户请用[桌面版指南](docs/kimi-work-zh.md)。
+
+Back up `~/.kimi-code/mcp.json` or `$KIMI_CODE_HOME/mcp.json` if set. Merge only `xc-gpsr` under the existing `mcpServers` key. If the name exists, check the URL before editing. Leave the research URL and other entries intact.
+
+先备份用户配置。已有文件时，只在 `mcpServers` 内加入缺少的 `xc-gpsr` 项。同名时先核对地址。仅新建文件时使用完整示例。
+
+```json
+{
+  "mcpServers": {
+    "xc-gpsr": {
+      "url": "https://xiaochucompliance.com/mcp?lang=zh",
+      "enabledTools": [
+        "get_service_info",
+        "get_document_checklist",
+        "get_annual_budget",
+        "get_product_categories",
+        "assess_product_intake"
+      ]
+    }
+  }
+}
+```
+
+Start a new session and check `/mcp`. 新会话中用 `/mcp` 查看连接。试问“成人棉布购物袋卖到德国，只有照片，还缺什么？” Check the tool history for `assess_product_intake` and its result. Use public product details only. 请只提供公开产品描述，初筛结果不代表审批通过。
+
+Kimi Code CLI 2.9.1 listed both research tools and all five service tools together in an isolated connection check. Automatic tool selection was not tested in that check. 本次验证了两条连接和工具列表，未验证模型自主选择。
 
 ## Optional DSH custom index
 
