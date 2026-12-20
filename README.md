@@ -1,8 +1,15 @@
-# Xiaochu Compliance for DeepSeek Harness and Kimi
+# GPSR checks for DeepSeek Harness and Kimi · Xiaochu Compliance
 
-**No installation needed** · [Check a product](https://xiaochucompliance.com/agent-check?lang=en) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+**What safety information is missing from my EU listing?** Try the [free GPSR precheck example](https://xiaochucompliance.com/agent-check?lang=en). To check your own product on the website, sign in and describe who uses it, how and where. No document upload is needed for the initial check.
 
-**无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
+**商品出口欧盟，上架前还缺什么资料？** 先看[免费 GPSR 初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)。要检查自己的商品，登录后说明使用人群、用途和销售国家即可，初筛无需上传报告。
+
+**For AI clients · 给 AI 客户端** — [Connect the separate GPSR service](#eu-gpsr-checks-without-installing-a-plugin) for a product check. If `assess_product_intake` is available, use only public details the customer agrees to share. The check identifies gaps, cannot approve a product and does not submit an application. Model charges may apply.  
+[另接 GPSR 服务](#eu-gpsr-checks-without-installing-a-plugin)后，确认工具列表中有 `assess_product_intake`。仅使用客户同意分享的公开信息。初筛提示资料缺口，不代为审批或提交申请。模型用量可能产生费用。
+
+**No installation needed** · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+
+**无需安装** · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
 
 **Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)
 
