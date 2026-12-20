@@ -224,6 +224,47 @@ For tool callers, pass confirmed answers under each product. In this example the
 
 An isolated SDK session listed five tools and returned a question about power use after the explicit answer. This was a direct tool call. It did not test automatic model selection or submit an application.
 
+### Try both connections for one session
+
+**Want both product checks and official sources?** Use this only if you installed the pinned research plugin 0.2.0 in the `web` profile, trust both services and have no existing `xc-gpsr` connection. This temporarily enables the installed research component and adds the Chinese precheck connection. Only share public product details.
+
+**想同时查商品资料缺口、法规和安全通报？** 仅适用于已按上文在 `web` 配置安装 0.2.0 研究插件、信任这两项服务且尚未添加 `xc-gpsr` 的用户。以下配置仅在本次启动时启用研究组件并接入中文初筛。请只提供公开商品信息。
+
+Save the following as `xc-both.yml` in a new folder. Run the command there instead of loading `xc-zh.yml` too.  
+在新文件夹中保存为 `xc-both.yml`，从该目录执行下方命令。不要同时加载 `xc-zh.yml`。
+
+```json
+[
+  {
+    "id": "xc-compliance-deepseek-isolated-rc5",
+    "disabled": false
+  },
+  {
+    "insert": [
+      {
+        "id": "xc-screen",
+        "name": "@deepseek-ai/dsh-mcp-client",
+        "config": {
+          "serverName": "xc-gpsr",
+          "transport": "streamable-http",
+          "url": "https://xiaochucompliance.com/mcp?lang=zh"
+        }
+      }
+    ]
+  }
+]
+```
+
+```powershell
+dsh.cmd --profile web --patch ./xc-both.yml
+```
+
+To return to your previous settings, exit and restart without `--patch ./xc-both.yml`.  
+退出后，下次启动时省略 `--patch ./xc-both.yml` 即可沿用原配置。
+
+Harness 0.2.2-rc.5 applied and removed the override in a web profile configuration check. An isolated SDK session using the installed module listed two research tools and five service tools. This checks discovery only.  
+在 0.2.2-rc.5 中已核对临时配置及恢复结果。隔离 SDK 会话识别到 2 个研究工具和 5 个服务工具。模型是否主动调用仍需看实际对话记录。
+
 ## Kimi Code CLI precheck
 
 **What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. This example returns Chinese service results.
