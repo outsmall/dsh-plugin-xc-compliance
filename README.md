@@ -176,6 +176,28 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 **If a new chat fails with `deployment:persona-prefix` or `agent-preset/invalid`**, stop reinstalling in the same profile. We reproduced the conflict with the pinned Windows installation above. The tools appeared, but all four presets failed to load.
 
+**Windows shortcut for an explicit `DSH_HOME` · 已指定安装目录的 Windows 用户**
+
+If your original `web` profile is under `DSH_HOME`, open a separate PowerShell window with that variable pointing to the original Harness home. Run this block once. It finds the installed entry, creates an empty test directory and switches only this shell to it. Replace the **entire** `name:` line in the YAML below with the printed line, keeping six leading spaces. Keep this shell open for the test. If the command stops, check the original path before continuing. Do not share the printed local path.
+
+如果安装时已设置 `DSH_HOME`，在新 PowerShell 窗口中确认它仍指向原配置根目录，再运行一次下面的命令。它会找到已装插件，并将当前窗口切到新建的空目录。用输出替换下方 YAML 中的整行 `name:`，行首保留六个空格。继续在同一窗口测试。报错时请先核对原路径。输出含本机路径，请勿公开。
+
+```powershell
+& {
+    if (-not $env:DSH_HOME) { throw 'Set DSH_HOME to the existing Harness home first.' }
+    $entry = Join-Path $env:DSH_HOME 'profiles/web/node_modules/dsh-plugin-xc-compliance/index.js'
+    if (-not (Test-Path -LiteralPath $entry -PathType Leaf)) { throw 'Check the web profile and DSH_HOME.' }
+    $modulePath = (Get-Item -LiteralPath $entry).FullName.Replace('\','/').Replace("'","''")
+    $fresh = Join-Path $env:LOCALAPPDATA ('xc-harness-' + [guid]::NewGuid().ToString('N'))
+    $env:DSH_HOME = (New-Item -ItemType Directory -Path $fresh -ErrorAction Stop).FullName
+    "name: '$modulePath'"
+}
+```
+
+Closing the test shell leaves the original environment unchanged. The test folder stays on disk. 关闭测试窗口后，原环境不变，测试目录保留。
+
+**Manual setup · 手动设置** If you already used the shortcut, skip the directory setup and use the YAML below. 已运行上方命令的用户直接使用下方 YAML，无需再次切换目录。
+
 For a separate test, keep the installed files in place. Start a new shell with `DSH_HOME` set to a new, empty directory. Load the existing trusted module by absolute path via a temporary `--patch` file like this one. Replace the placeholder with the path to your installed module. Do not copy `node_modules` into the new profile.
 
 ```yaml
