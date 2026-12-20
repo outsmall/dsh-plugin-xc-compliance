@@ -97,6 +97,10 @@ Check tool activity for a successful `get_document_checklist` result. No uploads
 
 ## Install and enable
 
+**Windows users:** Try the standalone research URL above first if your client supports remote MCP. For Harness 0.2.2-rc.5, install in a disposable test profile before using your regular environment. The two tools can appear even when a new chat fails to start.
+
+**Windows 用户**　如果客户端支持远程 MCP，建议先用上方独立研究地址。使用 Harness 0.2.2-rc.5 时，请先在独立测试环境安装。看到两个工具后，还要确认能打开新会话。
+
 Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. Install the [dsh.pub catalog plugin](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) with the following command. We verified this pinned installation in an isolated Windows web profile.
 
     npx dshpub@0.1.2 add outsmall/dsh-plugin-xc-compliance --ref 23d43bd55ee06b27ea86299817eb1f3d1e842848 --profile web
@@ -151,7 +155,22 @@ This package contains executable JavaScript in `lib/index.js` and `lib/contract.
 
 ### Tools appear but a new session fails · 工具可见但新会话失败
 
-In an isolated Windows test with Harness 0.2.2-rc.5, a copy of the installed web profile with hoisted plugin dependencies returned `agent-preset/invalid` and `deployment:persona-prefix` even when the component was disabled. The plugin could list both tools while the Standard preset still failed to load. If you see that error, stop reinstalling in the same profile. Keep your existing configuration and use a separate clean environment for troubleshooting.
+**If a new chat fails with `deployment:persona-prefix` or `agent-preset/invalid`**, stop reinstalling in the same profile. We reproduced the conflict with the pinned Windows installation above. The tools appeared, but all four presets failed to load.
+
+For a separate test, keep the installed files in place. Start a new shell with `DSH_HOME` set to a new, empty directory. Load the existing trusted module by absolute path via a temporary `--patch` file like this one. Replace the placeholder with the path to your installed module. Do not copy `node_modules` into the new profile.
+
+```yaml
+- insert:
+    - id: xc-compliance-deepseek-isolated-rc5
+      name: 'C:/REPLACE-WITH-YOUR-PATH/node_modules/dsh-plugin-xc-compliance/index.js'
+      config:
+        enabled: true
+        endpoint: https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek
+```
+
+Save as `xc-research.yml` and run `dsh.cmd --profile web --patch ./xc-research.yml` in that shell. Our isolated check loaded Standard, PTC, Minimal and Cordis with both tools in each. It did not test model replies.
+
+**新会话报错怎么办？** 如果提示上述重复注册错误，请保留原配置，避免反复安装。在新开的 PowerShell 窗口里，将 `$env:DSH_HOME` 指向一个新的空目录。把上例的 `name` 换成已安装且可信的插件入口绝对路径，保存为 `xc-research.yml`，在文件所在目录运行上面的命令。不要复制整个依赖目录。隔离实测四种预设均能加载两个工具，尚未验证模型回答。
 
 We verified that a clean Harness home loading the pinned plugin entry from outside the profile could discover both tools and the R14 project Skill together in Standard, PTC and Cordis. Minimal exposed the tools without the project Skill. This check did not run a model. Use Standard for the project Skill and check for a successful tool call before relying on an answer.
 
