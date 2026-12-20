@@ -175,7 +175,7 @@ Install only the Skill with the open Agent Skills CLI:
 
 For a first check, try “My report lists A, my packaging lists B, and my online model is undecided. What should I ask the supplier?” The Skill should keep all three values separate and explain what evidence would establish coverage. You can start without sending a full report.
 
-Browse the public skills.sh listing: https://skills.sh/outsmall/dsh-plugin-xc-compliance/xc-eu-compliance.
+[Read the Skill before installing](skills/xc-eu-compliance/SKILL.md) · [安装前查看技能说明](skills/xc-eu-compliance/SKILL.md). The command above installs from GitHub. You can use it without opening a directory listing.
 
 The Skill is instruction text; it does not connect tools by itself. Connect the XC Compliance MCP server in your client to enable source retrieval. Frozen evidence does not verify current law, certify products or approve market access.
 
