@@ -13,6 +13,7 @@ GPSR: EU Product Safety Checks
 **告诉助手您卖什么、怎么用、销往哪里。**  不用先上传完整报告。
 
 - **查缺项。** 对照商品页和包装文字，找出缺少的联系信息、型号和安全提示。
+- **查办理资料和费用。** 查看申请欧代需要哪些文件，了解一年费用，以及同款不同颜色、尺码和条码怎么计费。
 - **找依据。** 查欧盟 GPSR 法规及同类产品的历史安全通报，附官方链接。
 - **知道下一步怎么做。** 拿到整改清单和可以直接发给供应商的问题。收到回复后，再核对哪些问题还没解决。
 
@@ -40,11 +41,15 @@ GPSR: EU Product Safety Checks
 
 [在 ChatGPT 开始试用](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-如果看到“连接”，请先查看权限，同意后再连接。
+如果看到“连接”，请先查看权限，同意后再连接。 如果链接只打开了 ChatGPT 首页，可在[插件目录搜索 GPSR](https://chatgpt.com/plugins?search=GPSR)，选择 **XC Compliance – GPSR**。
 
 ### 2. 复制这句话，把括号里的内容换成您的情况
 
 > 我的产品是【产品名称】，主要用于【用途】，准备销往【国家】。发货前最该检查哪三件事？请列出我还需要准备的资料，并附欧盟官方依据。
+
+想先自己核对，可以问“我卖的是成人绘画用棉围裙，准备销往法国。请只根据这段描述，列出还缺哪些资料，先核对哪一项。”无需提供姓名、联系方式、商品编号或原始文件。
+
+想先了解办理条件，直接问“申请欧代要准备哪些文件？”或“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”这两项查询都不需要发送商品资料。
 
 只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
 
@@ -89,6 +94,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 **Describe your product, how it’s used and where you sell it.**  You can start without uploading a full report.
 
 - **Find gaps.**  Compare listing and packaging text for missing contact details, identifiers and warnings.
+- **Plan your application.** Check which documents you need, get an annual estimate and see how colours, sizes and barcodes count towards the fee.
 - **Check the evidence.**  Look up EU GPSR provisions and past Safety Gate alerts for similar products, with official links.
 - **Get a checklist and a message for your supplier.**  Bring the reply back to see which questions are still open.
 
@@ -116,11 +122,15 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-If you see Connect, review the permissions before connecting.
+If you see Connect, review the permissions before connecting. If the link opens the ChatGPT home page, [search the plugin directory for GPSR](https://chatgpt.com/plugins?search=GPSR) and select **XC Compliance – GPSR**.
 
 ### 2. Copy this question and fill in the blanks
 
 > I sell [product] for [intended use] in [country]. What are the first three things I should check before shipping? List the documents I still need and link to the official EU sources.
+
+To start in chat, ask “I sell cotton painting aprons for adults in France. Based only on this description, what information is missing and what should I check first?” Leave out names, contact details, product codes and original files.
+
+To plan an application, ask “Which documents do I need for EU representation?” or “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” Neither lookup needs your product details.
 
 A short description is enough to start. If you already have a specific concern, try a question like this.
 
@@ -151,3 +161,4 @@ Based on 365 days a year. The daily figure is for comparison only. [View pricing
 [Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 
 Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
+
