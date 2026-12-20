@@ -43,13 +43,17 @@ GPSR: EU Product Safety Checks
 
 如果看到“连接”，请先查看权限，同意后再连接。 如果链接只打开了 ChatGPT 首页，可在[插件目录搜索 GPSR](https://chatgpt.com/plugins?search=GPSR)，选择 **XC Compliance – GPSR**。
 
-### 2. 复制这句话，把括号里的内容换成您的情况
+### 2. 先试一句，不用上传文件
+
+> 请霄楚合规AI助手（XC Compliance – GPSR）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
+
+**想查自己的商品？** 把下面括号里的内容换成您的情况。
 
 > 我的产品是【产品名称】，主要用于【用途】，准备销往【国家】。发货前最该检查哪三件事？请列出我还需要准备的资料，并附欧盟官方依据。
 
 想先自己核对，可以问“我卖的是成人绘画用棉围裙，准备销往法国。请只根据这段描述，列出还缺哪些资料，先核对哪一项。”无需提供姓名、联系方式、商品编号或原始文件。
 
-想先了解办理条件，直接问“申请欧代要准备哪些文件？”或“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”这两项查询都不需要发送商品资料。
+想估算费用，可以问“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”查询清单和估算费用都不用提供商品编号或原始文件。
 
 如果聊天里只能查法规和通报，可直接查看[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代费用](https://xiaochucompliance.com/plans?lang=zh)。
 
@@ -134,13 +138,17 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 If you see Connect, review the permissions before connecting. If the link opens the ChatGPT home page, [search the plugin directory for GPSR](https://chatgpt.com/plugins?search=GPSR) and select **XC Compliance – GPSR**.
 
-### 2. Copy this question and fill in the blanks
+### 2. Try one question without uploading a file
+
+> Please use XC Compliance – GPSR to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
+
+**Checking your own product?** Fill in the blanks below.
 
 > I sell [product] for [intended use] in [country]. What are the first three things I should check before shipping? List the documents I still need and link to the official EU sources.
 
 To start in chat, ask “I sell cotton painting aprons for adults in France. Based only on this description, what information is missing and what should I check first?” Leave out names, contact details, product codes and original files.
 
-To plan an application, ask “Which documents do I need for EU representation?” or “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” Neither lookup needs your product details.
+For a fee estimate, ask “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” You can get the checklist and estimate without sharing product codes or original documents.
 
 If your chat only offers legal sources and safety alerts, open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [EU representative fees](https://xiaochucompliance.com/plans?lang=en).
 
