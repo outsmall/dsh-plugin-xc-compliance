@@ -1,6 +1,6 @@
 # Xiaochu Compliance for DeepSeek Harness and Kimi
 
-Read-only EU legal-source and historical product-safety alert research for manufacturers and exporters. Category: Tools & Capabilities. Two read-only tools, search_legal_sources and search_risk_cases, connect to https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek.
+Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. Category: Tools & Capabilities.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
 
@@ -8,11 +8,30 @@ The service uses frozen evidence. Responses identify source URLs and evidence sc
 
 ## EU GPSR checks without installing a plugin
 
-**Which details are missing from my EU listing? Does a similar product appear in Safety Gate?** If your AI client supports remote MCP, connect only the service you need. Both endpoints use **Streamable HTTP** with **no API key or account**. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
+Both services allow anonymous queries without an API key. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
+
+**Need a checklist, a product precheck or a fee estimate?** The DeepSeek and Kimi research plugins each expose two research tools. For the five optional service tools, add a separate Streamable HTTP connection in a client that supports it. Keep the plugin’s own server unchanged. Choose one language for service results and links.
+
+- English — `https://xiaochucompliance.com/mcp?lang=en`
+- 中文 — `https://xiaochucompliance.com/mcp?lang=zh`
+- [Official GPSR service record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) · [Browser examples](https://xiaochucompliance.com/agent-check?lang=en) · [免安装示例](https://xiaochucompliance.com/agent-check?lang=zh)
+
+**中文**　查条文或历史通报，直接使用已连接的研究插件。若要核对具体商品、查资料清单、年费或试用入口，在支持远程 MCP 的客户端另加上面的中文连接。用 `tools/list` 确认所需工具已出现。只看到两个检索工具时，重新安装研究插件不会增加业务工具。
+
+| Customer request · 客户要解决的问题 | Tool · 工具 | How to use the result · 使用方式 |
+| --- | --- | --- |
+| “What is my cotton bag missing for Germany?” · 具体商品还缺什么？ | `assess_product_intake` | Send a generic description in `products`. Use `"response_mode": "compact"`. Leave unknown facts open. 未确认的用途不要填“否”。 |
+| “What files should I prepare?” · 通用资料清单 | `get_document_checklist` | Use `{}`. Read `documents` and `formats`. 无需上传文件。 |
+| “What is the annual cost?” · 年费大约多少？ | `get_annual_budget` | Use `{}`. Quote `display_price` as an estimate without guessing exclusions or adding links. 仅报返回的参考价，不推断套餐排除项，不附试用链接。 |
+| “Just send the trial link.” · 只要试用入口 | `get_service_info` | Use `{}` and return only `urls.trial_information`. 按原样提供入口，由用户自行填写。 |
+| “Which category should I select on this form?” · 填表选哪类？ | `get_product_categories` | Use `{}` for form options only. 仅供填表。 |
+
+For a simple request, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or trial links only when asked. If a tool is unavailable, say what could not be checked.
+
+**Research only · 法规与历史通报** — If you already use the plugin, keep its dedicated endpoint. For a standalone research connection, use the address below.
 
 | Customer question | Server URL | Tool to select |
 | --- | --- | --- |
-| What should I prepare before listing a product in the EU? | `https://xiaochucompliance.com/mcp` | `get_document_checklist` for a checklist, or `assess_product_intake` for a preliminary gap check |
 | Which GPSR article covers online offers or the EU responsible person? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_legal_sources` for official excerpts and links |
 | Have similar products been recalled for the same hazard? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_risk_cases` for historical alerts by product and hazard |
 
@@ -20,7 +39,7 @@ The service uses frozen evidence. Responses identify source URLs and evidence sc
 
 Use public product descriptions only. Keep personal details, private files and credentials out of queries. Legal excerpts and alerts are saved snapshots. The checklist and preliminary checks do not submit an application or issue an approval.
 
-**中文**：支持远程 MCP 的客户端可直接连接上表地址，无需安装本仓库插件。准备欧盟上架资料、初查缺项用第一个地址。查 GPSR 条文、欧盟责任人义务或同类产品召回记录用第二个地址。请只提供公开产品信息。
+**中文**　仅使用公开信息检索。请核对原始出处、时间及商品差异。相似通报不能单独证明您的产品有问题。
 
 ## Batch GPSR listing audit, barcode checks and next steps
 
