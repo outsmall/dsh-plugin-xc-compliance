@@ -13,7 +13,7 @@ GPSR: EU Product Safety Checks
 **告诉助手您卖什么、怎么用、销往哪里。**  不用先上传完整报告。
 
 - **查缺项。** 对照商品页和包装文字，找出缺少的联系信息、型号和安全提示。
-- **查办理资料和费用。** 查看申请欧代需要哪些文件，了解一年费用，以及同款不同颜色、尺码和条码怎么计费。
+- **查办理资料和费用。** 打开[欧代资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)和[报价页](https://xiaochucompliance.com/plans?lang=zh)，了解要准备哪些文件、每年多少钱，以及同款不同颜色、尺码和条码怎么计费。
 - **找依据。** 查欧盟 GPSR 条文，看看同类产品曾因什么风险被通报。请核对产品和风险是否都相符。有官方链接时，可打开原文查看。
 - **知道下一步怎么做。** 拿到整改清单和可以直接发给供应商的问题。收到回复后，再核对哪些问题还没解决。
 
@@ -98,7 +98,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 **Describe your product, how it’s used and where you sell it.**  You can start without uploading a full report.
 
 - **Find gaps.**  Compare listing and packaging text for missing contact details, identifiers and warnings.
-- **Plan your application.** Check which documents you need, get an annual estimate and see how colours, sizes and barcodes count towards the fee.
+- **Plan your application.** Open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) and [pricing page](https://xiaochucompliance.com/plans?lang=en) to see what to prepare, how much a year costs and how colours, sizes and barcodes affect the fee.
 - **Check the evidence.** Look up EU GPSR provisions and past Safety Gate alerts. Check that both the product and the hazard match. Follow the official link when available.
 - **Get a checklist and a message for your supplier.**  Bring the reply back to see which questions are still open.
 
