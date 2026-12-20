@@ -277,6 +277,19 @@ An isolated SDK session listed five tools and returned a question about power us
 
 ### Try both connections for one session
 
+**Using the separate Windows profile?** Keep the same shell and empty-profile setup from the Windows troubleshooting steps. Save `xc-research.yml` and `xc-zh.yml` in the same folder. If you trust both services and have no existing `xc-gpsr` connection, run this command there. Skip the `xc-both.yml` instructions below.
+
+**已用独立配置解决 Windows 启动冲突？** 保持上面的独立 `DSH_HOME` 设置，把两个文件放在同一目录。确认信任两项服务且未添加过 `xc-gpsr` 后，在该目录运行下面的命令。请跳过后面的 `xc-both.yml`。
+
+```powershell
+dsh.cmd --profile web --patch ./xc-research.yml --patch ./xc-zh.yml
+```
+
+We verified seven tools in Standard and directly retrieved the Chinese document checklist and GPSR Article 19. This did not test automatic model selection.  
+实测标准模式识别七个工具，直接调用可查中文资料清单和 GPSR 第 19 条。尚未验证模型自主选择。
+
+#### Existing working web profile · 原有配置能正常启动时
+
 **Want both product checks and official sources?** Use this only if you installed the pinned research plugin 0.2.0 in the `web` profile, trust both services and have no existing `xc-gpsr` connection. This temporarily enables the installed research component and adds the Chinese precheck connection. Only share public product details.
 
 **想同时查商品资料缺口、法规和安全通报？** 仅适用于已按上文在 `web` 配置安装 0.2.0 研究插件、信任这两项服务且尚未添加 `xc-gpsr` 的用户。以下配置仅在本次启动时启用研究组件并接入中文初筛。请只提供公开商品信息。
