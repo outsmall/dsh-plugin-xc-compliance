@@ -6,7 +6,7 @@
 
 **Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)
 
-**批量上架前，哪些商品还缺资料？** 用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) 在本地检查，每批最多 100 条，商品表无需上传。先用虚构的陶瓷杯试查，再按模板整理自己的数据。
+**批量上架前，哪些商品还缺资料？** 用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) 在本地检查，每批最多 100 条，商品表无需上传。先用虚构的陶瓷杯试查，再看[中文表格操作示例](#csv-zh)。
 
 Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
 
@@ -69,7 +69,22 @@ Use public product descriptions only. Keep personal details, private files and c
 - **Checking a barcode against a recall?** Use the official alert URL when available. Otherwise search by product and hazard, then compare the full GTIN as text, including leading zeros, against the source. A bare number can be mistaken for a record ID. If the source lacks a matching code, report the match as unverified. Never infer safety from a failed lookup.
 - **Only when the seller asks about costs or applying**, use `get_annual_budget` or `get_service_info` on the public intake server above. Confirm scope before quoting. An estimate or checklist does not appoint a representative.
 
-**批量检查**：在本地把商品表格转换成匿名行号和字段有无标记，每批最多 100 行。查召回时，先按产品和风险检索，再逐位核对通报原文中的条码。查不到不能判定产品安全。仅当客户主动问费用或办理时，再查询服务范围或预算。
+<a id="csv-zh"></a>
+
+### 批量检查商品页，先试两行样例
+
+1. 把 [example.csv](https://raw.githubusercontent.com/outsmall/gpsr-mcp/v0.3.4/plugins/gpsr/skills/check-gpsr-sheet/example.csv) 和 [convert.mjs](https://raw.githubusercontent.com/outsmall/gpsr-mcp/v0.3.4/plugins/gpsr/skills/check-gpsr-sheet/convert.mjs) 原样保存到同一文件夹。先查看脚本内容。需安装 Node.js 22 或更高版本及 npm，首次运行可能下载工具。
+2. 在该文件夹打开 PowerShell，运行下面的命令。macOS 和 Linux 用户可用[对应命令](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)。
+
+~~~powershell
+Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.4 --stdin
+~~~
+
+3. 先看 `missing`，再看 `review`。杯子 `mug-01` 缺欧盟责任人的名称、邮政地址和电子联系方式。购物袋 `bag-02` 的缺项列表为空，仍要核实厂家所在地。两款都要复核安全提示。缺项为空不代表合规通过。
+
+**换成自己的商品**。保留两个原文件，复制表格为 `my-listings.csv`，把命令中的输入文件名改成新文件名。每批最多 100 行。保留表头，用匿名编号区分商品，勿直接导入店铺原表。字段已提供填 `1`，确认缺失填 `0`。厂家是否在欧盟以外（`manufacturerOutsideEU`）和是否需要安全信息（`safetyInfo`）不确定时填 `unknown`。其他字段不确定时先留出该行，核实后再查。
+
+**核对历史通报**。查召回时，先按产品和风险检索，再逐位核对通报原文中的条码。查不到不能判定产品安全。仅当客户主动问费用或办理时，再查询服务范围或预算。
 
 ## Choose your client
 
