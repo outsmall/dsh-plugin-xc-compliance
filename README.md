@@ -269,6 +269,10 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
+**Kimi Work 0.2.20** includes two searches for EU rules and historical safety alerts. For other questions, use the [product check example](https://xiaochucompliance.com/agent-check?lang=en), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). The example is public. Sign in to check your own product on the website.
+
+**Kimi Work 0.2.20** 提供法规和历史安全通报两项检索。其他需求可直接看[商品初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。示例无需注册，在线检查自己的商品需登录。
+
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)
 
 [Alternative Kimi Work 0.2.20 download · 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r14-kimi-0.2.20/xc-compliance-kimi-0.2.20.zip) — Same file. Choose one download. 两个入口文件相同，任选一个即可。  
@@ -397,7 +401,25 @@ Back up `~/.kimi-code/mcp.json` or `$KIMI_CODE_HOME/mcp.json` if set. Merge only
 }
 ```
 
-Start a new session and check `/mcp`. 新会话中用 `/mcp` 查看连接。试问“成人棉布购物袋卖到德国，只有照片，还缺什么？” Check the tool history for `assess_product_intake` and its result. Use public product details only. 请只提供公开产品描述，初筛结果不代表审批通过。
+Start a new session and check `/mcp`. 在新会话中用 `/mcp` 查看已连接的服务。
+
+### Which tool should I see? · 怎么确认 Kimi Code 查到了？
+
+Ask one question at a time. Check the tool name, inputs and returned result in the activity log. The first five rows require `xc-gpsr`. The last two use `xc-compliance`.  
+每次选一个问题试用。查看调用记录里的工具名称、参数和结果。前五项需要初筛连接，后两项需要法规检索连接。
+
+| Try asking | 试着问 | Expected tool · 预期工具 |
+|---|---|---|
+| What do I need to apply for EU representation? | 申请欧代要准备什么资料？ | `get_document_checklist` |
+| What is the estimated annual fee for one bag in six colours? | 同一款包有六种颜色，欧代年费大约多少？ | `get_annual_budget` |
+| Is there a trial? | 可以先试用吗？ | `get_service_info` |
+| Which product categories can I choose from? | 有哪些产品类别可选？ | `get_product_categories` |
+| Check what’s missing for an adult cotton tote sold in Germany. I only have photos. | 请帮我初筛成人棉布购物袋，销往德国，目前只有照片，还缺什么？ | `assess_product_intake` |
+| Where can I read GPSR Article 16? | 请查 GPSR 第 16 条的原文出处。 | `search_legal_sources` |
+| Find a Safety Gate alert for a backpack and link the notice. | 请查一条背包安全通报，给出编号和官方链接。 | `search_risk_cases` |
+
+Use only public product details. A precheck cannot approve a product. A text answer without a tool result leaves the lookup unverified.  
+初筛只用公开商品描述，结果不代表审批通过。只有文字回答、看不到工具返回结果时，无法确认已完成查询。
 
 Kimi Code CLI 2.9.1 listed both research tools and all five service tools together in an isolated connection check. Automatic tool selection was not tested in that check. 本次验证了两条连接和工具列表，未验证模型自主选择。
 
