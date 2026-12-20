@@ -42,15 +42,17 @@ npx -y gpsr-mcp@0.3.2 --demo
 
 ## Install and enable
 
-Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. The [dsh.pub catalog page](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) pins this bundle to commit `b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610`:
+Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. Install the [dsh.pub catalog plugin](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) with the following command. We verified this pinned installation in an isolated Windows web profile.
 
-    npx dshpub add outsmall/dsh-plugin-xc-compliance --ref b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610
+    npx dshpub@0.1.2 add outsmall/dsh-plugin-xc-compliance --ref 23d43bd55ee06b27ea86299817eb1f3d1e842848 --profile web
 
-On Windows, `dshpub` 0.1.1 can fail with `spawn dsh ENOENT` after validating the bundle ([upstream issue](https://github.com/dsh-pub/dsh-pub/issues/233)). Use the native CLI shim instead:
+Windows 用户可直接在 PowerShell 中运行上面的命令。安装后，在「插件」中启用组件。已安装 0.2.0 的用户可直接看下方的快速检查。
+
+If you see [`spawn dsh ENOENT` with dshpub 0.1.1](https://github.com/dsh-pub/dsh-pub/issues/233), use the command above. Alternatively, the native Windows CLI can install the same plugin runtime from this earlier commit:
 
     dsh.cmd plugin --profile web add "https://github.com/outsmall/dsh-plugin-xc-compliance.git#b7791a0f7cb8cb4ab01e5fa1af2837d8472e0610"
 
-The native Windows command was tested in an isolated DSH home with DeepSeek Harness 0.2.2-rc.5. Both commands target the public GitHub source and the web profile. To use another profile, replace `web` with that profile name. Then open Plugins and enable the component; installation leaves it disabled by default.
+Choose one method. Both commands target the web profile. To use another profile, replace `web` with its name. Open Plugins and enable the component after installation. Installation leaves it disabled by default.
 
 Enabling the component discovers exactly two read-only tools. No XC API key is required.
 
