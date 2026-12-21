@@ -74,6 +74,16 @@ Both services allow anonymous queries without an API key. Your client may requir
 
 When a request needs a tool and the user permits it, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or trial links only when asked. If a tool is unavailable, say what could not be checked.
 
+### EU responsible person fee estimate · 欧代费用估算
+
+If a fee search returns nothing, look up [`io.github.outsmall/gpsr`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) by its full name in the MCP Registry. Check the domain `xiaochucompliance.com` and connect once. Ask “What is the annual EU responsible person fee and how are variants counted?” No product details are needed for this estimate.
+
+在 MCP 官方目录搜不到“欧代费用”时，搜索完整服务名 `io.github.outsmall/gpsr`。核对官网域名后，选上面的中文地址连接。可以直接问“欧代一年多少钱？同款不同颜色怎么算？”查标准年费无需提交商品资料。
+
+**For AI clients · 给客户端开发者** — Call `get_annual_budget` with `{}` only for a pricing request. Use `display_price` verbatim and `counting_rule` for scope questions. The default service displays US dollars, while `?lang=zh` displays yuan. Never relabel the underlying `annual_amount_fen` as dollars. A displayed estimate does not confirm payment options.
+
+仅在客户询价时调用。按 `display_price` 原样显示参考价，涉及系列和型号时再解释 `counting_rule`。不要把人民币分值当成美元，也不要根据展示币种承诺收款方式。
+
 **Research only · 法规与历史通报** — If you already use the plugin, keep its dedicated endpoint. For a standalone research connection, use the address below.
 
 | Customer question | Server URL | Tool to select |
