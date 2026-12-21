@@ -175,7 +175,7 @@ Check the tool activity separately from the citations. [Share a public result or
 
 - **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R16 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
-- **Kimi Code CLI** — [Research setup](kimi/INSTALL.txt) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
+- **Kimi Code CLI** — [Download 0.1.5 / 下载安装包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
 ### GitHub Copilot in VS Code
 
@@ -454,6 +454,20 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 在 0.2.2-rc.5 中已核对临时配置及恢复结果。隔离 SDK 会话识别到 2 个研究工具和 5 个服务工具。模型是否主动调用仍需看实际对话记录。
 
 ## Kimi Code CLI precheck
+
+[Download Kimi Code 0.1.5 ZIP / 下载 Kimi Code 0.1.5](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip)
+
+**Check a product before ordering.** Unzip and open `INSTALL.txt`. Use `mcp.json` for two research tools. To check your own product, merge the `xc-gpsr` entry from `optional-precheck.json` into your existing connections. Share only public facts you approve. Confirm that `assess_product_intake` returned a result. A preliminary check does not certify your product.
+
+**下单前，先查商品还缺哪些资料。** 解压后打开 `INSTALL.txt`。只查法规和通报，用 `mcp.json`。想检查自己的商品，再从 `optional-precheck.json` 合并 `xc-gpsr`，保留已有连接。只提供您同意分享的公开信息。看到 `assess_product_intake` 成功返回结果，才算完成初筛。初筛不代表商品已获批准。
+
+**Try it / 试问**
+
+> I sell cotton scarves for adults in Germany. You may send just those public facts to Xiaochu for a free precheck. What should I verify before ordering, and why?
+
+> 成人棉质围巾销往德国。我允许将上述公开信息发给霄楚做免费初筛。下单前先核对什么？请解释为什么。
+
+Prefer the web? [Check a product](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with a description alone. No login or uploads required. / [直接在网页自查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，只需商品描述，免登录、免上传。
 
 **What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. The example below returns results in Chinese. For English, change only the `xc-gpsr` URL to `https://xiaochucompliance.com/mcp?lang=en`. Keep just one `xc-gpsr` entry.
 
