@@ -87,6 +87,8 @@ When a request needs a tool and the user permits it, call the matching tool once
 
 **查同类安全通报**　先用品名和常见同义词。没有指定风险时，不预设风险。上例查到的是[爱尔兰 CCPC 的一款台灯通报](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/product-safety-information-notice-on-an-elinkume-spiral-led-table-lamp-sold-on-amazon)，不能据此判定其他型号存在同样问题。若客户指定欧盟 Safety Gate，需单独核实该来源。
 
+[Worked examples: magnetic puzzles and light-up blocks · 磁性拼图与发光积木检索实例](docs/safety-notice-search.md)
+
 **For AI clients · 给 AI 客户端**　When supported, keep the product and any specified hazard in separate `required_groups`. Use short alternatives within a group. Check the source, product and risk on the same record before citing it. 来源名称、地区和“官方通报”等字样用于核对结果，不放入产品或风险的必含词组。没有可靠匹配时直接说明，不转查费用或办理服务。
 
 **If a toy-shaped lighter search returns ordinary toys**, keep the original question and narrow the search on the standalone research server. For example, call `search_risk_cases` with `{"query":"toy lighter burn hazard","required_groups":["lighter","burn|thermal injury"],"limit_per_source":1}`. In our test, this found Safety Gate 0190/05, a toy-shaped gas lighter with a burn risk. Discard unrelated results. If no matching notice has a direct link, say so and give only the verified reference.
