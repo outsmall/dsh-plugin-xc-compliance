@@ -389,7 +389,7 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 
 ## Kimi Code CLI precheck
 
-**What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. This example returns Chinese service results.
+**What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. The example below returns results in Chinese. For English, change only the `xc-gpsr` URL to `https://xiaochucompliance.com/mcp?lang=en`. Keep just one `xc-gpsr` entry.
 
 **卖到德国还缺哪些资料？** 可单独接入下方中文初筛。查法规和安全通报时，保留原有的 `xc-compliance`。这是 Kimi Code CLI 的配置，Kimi Work 用户请用[桌面版指南](docs/kimi-work-zh.md)。
 
@@ -414,7 +414,9 @@ Back up `~/.kimi-code/mcp.json` or `$KIMI_CODE_HOME/mcp.json` if set. Merge only
 }
 ```
 
-Start a new session and check `/mcp`. 在新会话中用 `/mcp` 查看已连接的服务。
+Start a new session and check `/mcp`. With `xc-gpsr` alone, expect the first five tools below. If you see only the two research tools, check that `xc-gpsr` is connected before asking for a product check.
+
+在新会话中输入 `/mcp`。只接入 `xc-gpsr` 时，应能看到下表前五项。如果只看到两项法规和通报工具，请先检查 `xc-gpsr` 是否已连接。需要英文结果时，只把 `xc-gpsr` 的网址末尾改为 `?lang=en`，无需重复添加。
 
 ### Which tool should I see? · 怎么确认 Kimi Code 查到了？
 
