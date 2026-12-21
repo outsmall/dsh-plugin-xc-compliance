@@ -1,4 +1,14 @@
-# 在 Kimi Work 使用霄楚合规 AI 助手
+# 免费欧盟产品合规检查
+
+**霄楚合规 · Xiaochu Compliance**
+
+**选品前先查风险，研发时少走弯路。** 输入商品名称、材质和用途，了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+
+官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
+
+---
+
+## 在 Kimi Work 使用霄楚合规 AI 助手
 
 想先核对报告、包装和网店的型号？可以用下面的示例试一次，不用上传报告、客户信息或账号凭据。
 
