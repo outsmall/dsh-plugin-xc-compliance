@@ -78,3 +78,26 @@ Use this only when the user specifies electric shock. For a general safety searc
   "limit_per_source": 2
 }
 ```
+
+### USB wall charger recalls · USB 墙充召回
+
+“Have any USB wall chargers been recalled for electric shock?” Keep both **USB** and **recall** in the search. A phone sold with a charger is only a lead unless the notice identifies the charger and confirms the action.
+
+“有没有 USB 墙充因触电风险被召回？”检索时保留 **USB** 和**召回**两个条件。如果通报只提到手机附带充电器，先核对充电器类型和处置措施，再决定能否引用。
+
+```json
+{
+  "query": "USB charger electric shock recall",
+  "required_groups": [
+    "USB",
+    "charger|adapter|adaptor",
+    "electric shock|electrocution",
+    "recall|recalled"
+  ],
+  "limit_per_source": 2
+}
+```
+
+Check the measures in the original notice. [EU Safety Gate A11/00162/24](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092413) identifies the EZRA HC57 USB wall charger. Inadequate insulation could expose users to electric shock. The record lists both withdrawal from the market and recall from consumers. Withdrawal alone does not establish a recall. Cite an Irish CCPC notice under its own name.
+
+打开原通报核对处置措施。上面的欧盟 Safety Gate 通报涉及 EZRA HC57 USB 墙充，绝缘不足可能导致触电。通报同时列出撤市和从消费者手中召回。只查到撤市时，不能据此认定已召回。引用爱尔兰 CCPC 公告时，请标明实际来源。
