@@ -25,6 +25,8 @@ npx -y gpsr-mcp@0.3.4 --demo
 
 **已在用 DeepSeek CLI？** [下载 GPSR 独立初筛配置（R7）](https://xiaochucompliance.com/agent-hub?lang=zh#dshCliR4Title)。配置后试问“成人背包准备卖到西班牙，我只有照片，还缺哪些安全资料？”只需提供可公开的商品描述。模型用量可能产生费用。
 
+[Check your R7 setup with the backpack example · 用背包示例验证初筛](#r7-check)
+
 Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. Category: Tools & Capabilities.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
@@ -457,6 +459,16 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
 This author-maintained index pins version 0.2.0 to source commit `7c4a7c6eab71698f177006e743ecc3fa65e17d39`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic and pins a later docs/index commit; the plugin runtime files did not change between those commits. Directory inclusion is not a DSH endorsement.
+
+## R7 check
+
+**Did the precheck run?** Ask the backpack question above, then say “It has no power supply or batteries. Can I list it now?” Look for a completed `assess_product_intake` call in the activity log. If you see only the two research tools, check that you opened the extracted R7 folder with its hidden `.dsh` directory and loaded one language configuration.
+
+In a Chinese test with a fictional backpack, the assistant asked about power, then food contact. It still needed the materials, intended use and marketing claims. Photos alone did not establish readiness to list. Only when asked for a trial link did it use `get_service_info`. It submitted nothing.
+
+**初筛生效了吗？** 先问上面的背包问题，再追问“这款背包不用电，也没有电池。现在能直接上架吗？”在调用记录里找已完成的 `assess_product_intake`。如果只看到法规和通报检索，请确认从解压后的 R7 目录启动，保留隐藏的 `.dsh` 文件夹，并且只加载一种语言配置。
+
+用虚构背包实测时，助手先问是否用电，再问是否直接接触食品。仅凭照片还无法判断能否上架，还需核对材料、用途和宣传用语。主动询问试用入口后，助手才调用 `get_service_info`，没有代为提交申请。
 
 ## Verify
 
