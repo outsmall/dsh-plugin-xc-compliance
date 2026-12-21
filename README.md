@@ -4,6 +4,8 @@
 
 **Check before you buy stock or commit to a design.** Describe your product, materials and intended use to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
 
+**Using an AI assistant?** [Connect once for seven tools](docs/one-mcp.md) to check product details, look up EU rules and find historical Safety Gate alerts.
+
 [Can I sell this insulated bottle in Germany? What if the report shows a different model?](docs/selling-insulated-bottles-in-germany.md)
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
@@ -11,6 +13,8 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 **免费欧盟产品合规检查 · 霄楚合规**
 
 **选品前先查风险，研发时少走弯路。** 输入商品名称、材质和用途，了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+
+**想在自己的 AI 里查？** [只需一个连接](docs/one-mcp.md#zh)，就能初筛商品、查欧盟法规和历史通报等，共七项工具。
 
 [我想在德国卖保温杯，报告上的型号和实物不一样，怎么办？](docs/selling-insulated-bottles-in-germany.md#zh)
 

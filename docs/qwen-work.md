@@ -2,6 +2,23 @@
 
 想先查一件商品？[直接填写商品描述](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，免登录、免上传。需要在千问办公中反复使用时，再按下列步骤设置。
 
+## 新项目只需一个连接
+
+如果项目没有 MCP 配置，可将以下内容保存为项目根目录的 `.mcp.json`，重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
+
+```json
+{
+  "mcpServers": {
+    "xc-combined": {
+      "type": "streamable-http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=zh"
+    }
+  }
+}
+```
+
+已有霄楚连接的项目可继续沿用，不要再叠加新连接。已有其他服务时，请保留原文件，只将 `xc-combined` 合入 `mcpServers`。只需要研究查询时，按下方方法保留两项研究工具即可。
+
 ## 1. 按需求下载
 
 - [千问办公技能 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。
@@ -15,7 +32,7 @@
 | --- | --- |
 | 只查法规和历史通报 | 保留研究连接 `xiaochu-eu-compliance`。新建时可只取 `both.json` 中这一项。 |
 | 已有研究连接，还要初筛 | 仅把 `add.json` 中的 `xc-gpsr` 合入现有 `mcpServers`。 |
-| 新项目需要同时使用两项服务 | 确认项目没有现有配置后，可将 `both.json` 的内容保存为项目根目录的 `.mcp.json`。 |
+| 需要分别管理两条连接 | 确认项目没有现有配置后，可将 `both.json` 的内容保存为项目根目录的 `.mcp.json`。 |
 
 已有配置请保留其他服务，同一地址无需重复添加。切换项目后再检查所需连接是否可用。
 
@@ -28,7 +45,7 @@
 <details>
 <summary>查看这道题的实际传参和下一问</summary>
 
-`assess_product_intake` · `https://xiaochucompliance.com/mcp?lang=zh`
+`assess_product_intake` · `https://xiaochucompliance.com/mcp/combined?lang=zh`
 
 ```json
 {
@@ -60,13 +77,28 @@
 
 For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
 
-**Choose your setup.** The [downloadable examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) use Chinese for the precheck. For English, use the settings below.
+**New project with no MCP configuration?** Save this as `.mcp.json` in the project folder. Reopen the project and check that `xc-combined` is connected. This single connection offers seven tools, including product checks, legal sources and Safety Gate alerts.
+
+```json
+{
+  "mcpServers": {
+    "xc-combined": {
+      "type": "streamable-http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=en"
+    }
+  }
+}
+```
+
+If other services are configured, merge only the `xc-combined` entry into `mcpServers`. Keep working Xiaochu connections as they are. Choose one setup to avoid duplicate tools.
+
+**Separate connections.** The [downloadable examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) use Chinese for the precheck. For English, use the settings below.
 
 - **Already connected for research?** Keep your existing entries. Add only the `xc-gpsr` entry inside `mcpServers`. If it already exists, check its URL instead of adding a duplicate.
-- **New project with no configuration?** Save the full example as `.mcp.json` in the project folder. It includes research and the English precheck.
+- **Prefer two separate connections in an empty project?** Save the following example as `.mcp.json` in the project folder. It includes research and the English precheck.
 
 <details>
-<summary>Show the English configuration</summary>
+<summary>Show the two-connection English configuration</summary>
 
 ```json
 {
@@ -96,7 +128,7 @@ The bag is for adults, carries clothing only and needs no power. If the assistan
 <details>
 <summary>See the tested request and next question</summary>
 
-`assess_product_intake` · `https://xiaochucompliance.com/mcp?lang=en`
+`assess_product_intake` · `https://xiaochucompliance.com/mcp/combined?lang=en`
 
 ```json
 {
@@ -120,4 +152,4 @@ The next question in this example asks about medical claims on the label or in a
 
 Look for a successful `assess_product_intake` result. Research results alone do not establish that a precheck ran. This Skill cannot submit an application or certify a product.
 
-Windows 2.3.4 隔离项目已验证技能升级与双连接。未验证模型自主选择或其他版本的界面路径。 / Tested in an isolated Windows 2.3.4 project for Skill upgrade and connectivity. Automatic model selection remains unverified.
+Windows 2.3.4 隔离项目已验证技能升级、单连接与双连接。未验证模型自主选择或其他版本的界面路径。 / Tested in an isolated Windows 2.3.4 project for Skill upgrade and both connection options. Automatic model selection remains unverified.
