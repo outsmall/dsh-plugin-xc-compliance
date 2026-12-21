@@ -93,6 +93,10 @@ Use public product descriptions only. Keep personal details, private files and c
 
 ### Electrical product and adapter
 
+**Gemini CLI** · [Connect the free precheck](https://github.com/outsmall/xc-compliance-gemini-cli/blob/840dfe5377425501475019c47925230463f2e409/README.md#connect-a-remote-server) and try the two messages below. Already connected? Check for `xc-gpsr` before adding anything. The research extension provides the two evidence searches separately.
+
+**Gemini CLI 用户** · [接入免费初筛](https://github.com/outsmall/xc-compliance-gemini-cli/blob/840dfe5377425501475019c47925230463f2e409/README.md#connect-a-remote-server) 后，试试下面的两轮提问。已有 `xc-gpsr` 就不用重复添加。只安装法规检索扩展的用户还需单独接入初筛。
+
 **Which voltage belongs to which part?** With [DeepSeek Harness](#deepseek-harness-precheck) or [Kimi Code CLI](#kimi-code-cli-precheck), check that `assess_product_intake` is available. The research plugin alone cannot run this check. You can also [fill in the free form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
 
 > I’m selling a plastic indoor air quality monitor for adults in the EU. It’s for home use, with no medical purpose. The monitor runs on 5 V DC. The separate mains adapter has no radio function. I don’t know the adapter input voltage, whether the monitor uses radio or whether it has a battery. You may send these public details for a preliminary check. Please assess the two parts separately. What should I check next?
@@ -108,6 +112,10 @@ Use public product descriptions only. Keep personal details, private files and c
 **Check the result · 核对结果** — In a scripted DeepSeek Harness test, the monitor’s radio equipment (RED) result and the adapter’s low voltage (LVD) result both changed from “needs information” to “potentially applies”. Battery status stayed unknown. This is a preliminary check. Automatic tool selection remains unverified.
 
 DeepSeek Harness 实测中，主机的无线电设备（RED）和适配器的低电压（LVD）两项都从“信息不足”变为“可能适用”。电池仍为“不确定”。测试明确调用了工具，模型自主选用尚未验证。初筛结果不能证明商品已合规。
+
+**What if the supplier has no EMC information?** Choose “unknown” for the adapter. Ask the supplier for evidence about interference for that adapter model. Keep the monitor’s battery status separate. In a scripted Gemini CLI 0.71.1 test, all ten checks per round matched the DeepSeek Harness results. The test called the tool explicitly.
+
+**如果供应商没提供电磁兼容资料怎么办？** 适配器这一项选“不确定”，再向供应商索取对应型号的电磁兼容资料。主机电池情况仍单独记录。Gemini CLI 0.71.1 按指定步骤调用初筛，两轮各 10 项结果均与 DeepSeek Harness 一致。
 
 <details>
 <summary>For AI clients · 工具传参</summary>
