@@ -418,6 +418,10 @@ Start a new session and check `/mcp`. With `xc-gpsr` alone, expect the first fiv
 
 在新会话中输入 `/mcp`。只接入 `xc-gpsr` 时，应能看到下表前五项。如果只看到两项法规和通报工具，请先检查 `xc-gpsr` 是否已连接。需要英文结果时，只把 `xc-gpsr` 的网址末尾改为 `?lang=en`，无需重复添加。
 
+**First prompt missing tools in Kimi Code CLI 2.9.1?** In a new PowerShell window, run `$env:KIMI_MCP_STARTUP_WAIT_MS = '16000'` before starting Kimi. This gives connections up to 16 seconds to start. Close that window to discard the setting. In an isolated test, the first request then included all five service tools. The model still decides which tools to use.
+
+**Kimi Code CLI 2.9.1 第一次提问时找不到工具？** 新开一个 PowerShell 窗口，先运行 `$env:KIMI_MCP_STARTUP_WAIT_MS = '16000'`，再从这个窗口启动 Kimi。这样会给连接最多 16 秒的启动时间，关闭窗口后设置即失效。隔离测试中，首轮请求已包含五项服务工具，实际选用由模型决定。
+
 ### Which tool should I see? · 怎么确认 Kimi Code 查到了？
 
 Ask one question at a time. Check the tool name, inputs and returned result in the activity log. The first five rows require `xc-gpsr`. The last two use `xc-compliance`.  
