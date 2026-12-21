@@ -41,7 +41,9 @@ GPSR: EU Product Safety Checks
 
 [在 ChatGPT 开始试用](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-如果看到“连接”，请先查看权限，同意后再连接。 如果链接只打开了 ChatGPT 首页，可在[插件目录搜索 GPSR](https://chatgpt.com/plugins?search=GPSR)，选择 **XC Compliance – GPSR**。
+如果看到“连接”，请先查看权限，同意后再连接。如果链接只打开了 ChatGPT 首页，可在[插件目录搜索 GPSR](https://chatgpt.com/plugins?search=GPSR)，选择 **XC Compliance – GPSR**。
+
+连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **XC Compliance – GPSR** 标签。发送前确认标签还在。
 
 ### 2. 先试一句，不用上传文件
 
@@ -73,7 +75,7 @@ GPSR: EU Product Safety Checks
 
 ### 同一款购物袋有 15 个 SKU，要交 15 份钱吗？
 
-不用。同一家企业销售的购物袋有 3 种颜色、5 个尺码，共 15 个 SKU。如果属于同一系列，即使在三个平台销售，也只占一个系列名额。
+不用。同一家企业销售的购物袋有 3 种颜色、5 个尺码，共 15 个 SKU。如果属于同一系列，在两个平台销售也只占一个系列名额。
 
 提交初审前，在私有工作台为每个 SKU 登记一个唯一编号。可用条形码、能区分该款式的平台商品编号，或店内可核对的唯一 SKU 编号。批号不能代替商品编号。
 
@@ -138,6 +140,8 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 If you see Connect, review the permissions before connecting. If the link opens the ChatGPT home page, [search the plugin directory for GPSR](https://chatgpt.com/plugins?search=GPSR) and select **XC Compliance – GPSR**.
 
+Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **XC Compliance – GPSR** label is still in the message box before you send.
+
 ### 2. Try one question without uploading a file
 
 > Please use XC Compliance – GPSR to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
@@ -168,7 +172,7 @@ Discuss the open questions with Xiaochu. If you decide to proceed, submit manufa
 
 ### Do I pay 15 times for 15 SKUs?
 
-No. If one business sells a bag in three colours and five sizes, the 15 SKUs count once across all three marketplaces when they belong to the same product family.
+No. If one business sells a bag in three colours and five sizes, the 15 SKUs count once across both marketplaces when they belong to the same product family.
 
 Before submitting for review, enter a unique identifier for each SKU in the private workspace. Use a barcode, a marketplace ID that identifies the exact variant, or a verifiable SKU unique to your store. A batch number won’t work.
 
