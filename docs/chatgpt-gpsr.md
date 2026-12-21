@@ -109,6 +109,13 @@ GPSR: EU Product Safety Checks
 2. **看费用，再决定是否试用。** [查看报价和 30 天免费体验条件](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。体验期间不限产品系列数量，不自动续费。
 3. **正式委托。** 如需委托霄楚，请在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交厂家和产品资料，由专人核对。初筛和试用都不会自动授予欧代资格。书面委托生效后，再按确认的范围使用欧代信息。
 
+### 检测报告超过 20 MB，怎么办？
+
+免费初筛不用上传报告。正式申请时，客户工作台的单个文件上限为 20 MB（20,971,520 字节）。请保留原件，不要把报告发到聊天里。
+
+- **有数字签名**，请检测机构另发一份符合大小限制、可验证签名的完整报告。不要自行压缩或拆分签名文件。
+- **没有数字签名**，可以在本机压缩副本。提交前逐页检查型号、结论、印章和附件是否完整清晰。仍超限时，先联系支持人员确认提交方式，不要删页。
+
 ### 同一款购物袋有 15 个 SKU，要交 15 份钱吗？
 
 不用。同一家企业销售的购物袋有 3 种颜色、5 个尺码，共 15 个 SKU。如果属于同一系列，在两个平台销售也只占一个系列名额。
@@ -225,6 +232,13 @@ Already have an EU importer? Ask whether they take responsibility for this produ
 1. **Check for gaps.** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name, material and intended use to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 2. **Review the cost and trial terms.** [See pricing and the 30-day free trial](https://xiaochucompliance.com/plans?lang=en&selected=intro). The trial covers unlimited product families and doesn’t renew automatically.
 3. **Submit your documents for review.** To appoint Xiaochu, submit manufacturer and product details in the [customer workspace](https://xiaochucompliance.com/app?lang=en). Neither a precheck nor a trial automatically appoints a representative. Use the representative’s details only for covered products once the written mandate takes effect.
+
+### What if my test report is over 20 MB?
+
+The free check needs no upload. For a formal application, the customer workspace accepts up to 20 MB (20,971,520 bytes) per file. Keep the original and leave private reports out of chat.
+
+- **Digitally signed PDF?** Ask the lab for a smaller, complete copy with a verifiable signature. Avoid compressing or splitting the signed file yourself.
+- **Unsigned PDF?** Compress a copy locally. Check every page, including model numbers, findings, stamps and annexes, for completeness and legibility. If it is still too large, ask support how to submit it without removing pages.
 
 ### Do I pay 15 times for 15 SKUs?
 
