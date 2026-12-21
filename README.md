@@ -75,6 +75,33 @@ Use public product descriptions only. Keep personal details, private files and c
 
 **中文**　仅使用公开信息检索。请核对原始出处、时间及商品差异。相似通报不能单独证明您的产品有问题。
 
+### Electrical product and adapter
+
+**Which voltage belongs to which part?** With [DeepSeek Harness](#deepseek-harness-precheck) or [Kimi Code CLI](#kimi-code-cli-precheck), check that `assess_product_intake` is available. The research plugin alone cannot run this check. You can also [fill in the free form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
+
+> I’m selling a plastic indoor air quality monitor for adults in the EU. It’s for home use, with no medical purpose. The monitor runs on 5 V DC. The separate mains adapter has no radio function. I don’t know the adapter input voltage, whether the monitor uses radio or whether it has a battery. You may send these public details for a preliminary check. Please assess the two parts separately. What should I check next?
+
+> I’ve confirmed the monitor uses Wi-Fi and the adapter label says 100–240 V AC input. Please recheck with those public details. What changed? The battery is still unknown.
+
+**主机和电源的电压怎么填？** 已接入初筛工具的用户可分两次提问，也可以[自己免费填写](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。
+
+> 我要把一款塑料外壳的室内空气质量监测仪卖到欧盟，供成人居家使用，没有医疗用途。主机用 5 V 直流电，另配的电源适配器没有无线功能。适配器输入电压、主机是否有无线功能、是否带电池都不确定。可以把这些公开信息发给初筛服务。请分开检查主机和适配器，我还要核实什么？
+
+> 已确认主机有 Wi-Fi，适配器铭牌标注输入为交流 100–240 V。请用这两条公开信息再查一次。哪些判断变了？电池仍不确定。
+
+**Check the result · 核对结果** — In a scripted DeepSeek Harness test, the monitor’s radio equipment (RED) result and the adapter’s low voltage (LVD) result both changed from “needs information” to “potentially applies”. Battery status stayed unknown. This is a preliminary check. Automatic tool selection remains unverified.
+
+DeepSeek Harness 实测中，主机的无线电设备（RED）和适配器的低电压（LVD）两项都从“信息不足”变为“可能适用”。电池仍为“不确定”。测试明确调用了工具，模型自主选用尚未验证。初筛结果不能证明商品已合规。
+
+<details>
+<summary>For AI clients · 工具传参</summary>
+
+Keep one product in `products`. In its `eu_electrical_objects`, give the monitor the role `product` and the supply the role `adapter`. Use `unknown` for unconfirmed radio functionality and an empty `ratings` array for the unknown adapter input. On the second call, retain both objects and the original facts. Update only the monitor’s `intended_radio_function` to `yes` and the adapter’s `ratings` to `[{"current":"ac","minimum":100,"maximum":240}]`. Keep `intake_answers.battery` as `unknown`.
+
+同一商品下分别记录主机和适配器。首次保留未知项，适配器电压未确认时不填数值。第二次保留原有事实，仅更新主机无线功能和适配器输入电压。主机仍为直流 5 V。
+
+</details>
+
 ## Batch GPSR listing audit, barcode checks and next steps
 
 - **CSV or spreadsheet with many SKUs?** For an offline EU product listing audit, use [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) separately. Map columns locally to anonymous references and field-presence flags. Call `review_listing_fields` with 1–100 rows at a time. Keep the original row map locally and report missing fields separately from unresolved questions. [Sample report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json)
