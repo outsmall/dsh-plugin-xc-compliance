@@ -83,6 +83,12 @@ When a request needs a tool and the user permits it, call the matching tool once
 
 **For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Check both the product and the hazard before citing an alert. A similar alert cannot establish that the customer's product is unsafe.
 
+**Looking for a similar safety notice?** Start with the product type. If no hazard was specified, do not guess one. On the standalone research server, we used `search_risk_cases` with `{"query":"table lamp","required_groups":["table lamp|desk lamp"],"limit_per_source":2}` and verified an [Irish CCPC notice about an ELINKUME LED table lamp](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/product-safety-information-notice-on-an-elinkume-spiral-led-table-lamp-sold-on-amazon). It concerns a specific model, not every table lamp. If you need an EU Safety Gate notification, identify the source explicitly. A national notice alone does not establish a Safety Gate match.
+
+**查同类安全通报**　先用品名和常见同义词。没有指定风险时，不预设风险。上例查到的是[爱尔兰 CCPC 的一款台灯通报](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/product-safety-information-notice-on-an-elinkume-spiral-led-table-lamp-sold-on-amazon)，不能据此判定其他型号存在同样问题。若客户指定欧盟 Safety Gate，需单独核实该来源。
+
+**For AI clients · 给 AI 客户端**　When supported, keep the product and any specified hazard in separate `required_groups`. Use short alternatives within a group. Check the source, product and risk on the same record before citing it. 来源名称、地区和“官方通报”等字样用于核对结果，不放入产品或风险的必含词组。没有可靠匹配时直接说明，不转查费用或办理服务。
+
 **If a toy-shaped lighter search returns ordinary toys**, keep the original question and narrow the search on the standalone research server. For example, call `search_risk_cases` with `{"query":"toy lighter burn hazard","required_groups":["lighter","burn|thermal injury"],"limit_per_source":1}`. In our test, this found Safety Gate 0190/05, a toy-shaped gas lighter with a burn risk. Discard unrelated results. If no matching notice has a direct link, say so and give only the verified reference.
 
 **中文**　查玩具造型打火机的烧伤风险时，普通玩具的窒息通报不适用。上例同时限定了产品和风险。请核对通报原文，缺少官方直链时说明情况，不要拼接网址。
