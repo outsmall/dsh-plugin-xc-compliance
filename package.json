@@ -44,7 +44,7 @@
     }
   },
   "license": "MIT",
-  "description": "Read-only EU legal-source and historical product-safety alert research.",
+  "description": "Free EU Product Compliance Check by Xiaochu Compliance. Search GPSR rules on product listings and EU Responsible Person duties. Find historical Safety Gate product safety alerts. Read-only EU legal-source and historical product-safety alert research.",
   "homepage": "https://xiaochucompliance.com/agent-hub",
   "repository": {
     "type": "git",
