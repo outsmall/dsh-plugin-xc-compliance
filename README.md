@@ -95,11 +95,19 @@ Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.4 
 
 ## Choose your client
 
-**[ChatGPT · XC Compliance – GPSR](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** — Planning to export products to Europe? Check listing and label gaps, test report coverage and past safety alerts. [Try the English guide](docs/chatgpt-gpsr.md#english).
+**[Open XC Compliance – GPSR in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide)
 
-**商品出口欧洲，发货前还缺什么？** [请霄楚合规AI助手帮您核对](docs/chatgpt-gpsr.md#cn-guide)。
+Check product labels, test reports and past safety alerts. Once connected, start a chat from the plugin page. Keep the **XC Compliance – GPSR** label in the message box and try asking:
 
-**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh)包含 3 个产品系列，平均每天约 0.22 美元。
+> I sell the same bag in three colours on two marketplaces. What documents do I need for EU representation? Will I pay separately for each colour or marketplace?
+
+**[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide)
+
+连接后点「在聊天中试用」，保留输入框里的 **XC Compliance – GPSR** 标签。可以直接问：
+
+> 同一款包有三种颜色，在两个平台销售。申请欧代要准备哪些资料？不同颜色和平台会重复收费吗？
+
+**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh)包含 3 个产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en)折算，平均每天约 0.22 美元。
 
 **能先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，可做基础分析，不限产品系列数，不收增项费，不自动续费或扣款。体验不含 CE 相关文件出具。正式欧代委任须另行审核并由双方确认。
 
