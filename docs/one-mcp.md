@@ -44,6 +44,22 @@ Use only public product facts with permission. Never send private documents or i
 
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
 
+## Does the alert describe the risk you asked about?
+
+> Have USB chargers been recalled for electric shock? Show me what failed and link to the notice.
+
+Use `search_risk_cases` with both the product and the hazard. If the results lack a relevant source link and the search is not restricted to one country or register, try the English terms once, such as `Ladegerät Stromschlag` → `charger electric shock`. Keep any country, model and date filters. Answer in the customer's language.
+
+Check that **one notice** identifies both the product and the hazard. For example, [Ireland’s CCPC](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/ikea-recalls-askstorm-40w-usb-charger) describes cable damage and electric shock risk for an ÅSKSTORM charger. [France’s RappelConso](https://rappel.conso.gouv.fr/fiche-rappel/13475/interne) also covers the ÅSKSTORM 40 W charger. Two notices alone do not establish two distinct incidents.
+
+## 怎么判断通报是否真的回答了问题？
+
+> 婴儿摇铃有没有造成窒息风险的案例？具体是什么部位出了问题？请给原始通报。
+
+用 `search_risk_cases` 同时查商品和风险。若缺少匹配的原始链接，且未限定国家或数据库，可保留型号、日期等条件，用英文补查一次，例如 `baby rattle choking`。按客户使用的语言回答。
+
+核对**同一份通报**里的商品和风险。[爱尔兰 CCPC 的摇铃通报](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/product-safety-information-notice-on-abirdon-baby-shake-rattle-toy-sold-on-amazon)指出了突出部件带来的窒息风险。只提到化学风险的玩具通报不能用来回答这个问题。查不到时，说明缺少哪项证据，不要拼接不同通报或断言商品安全。
+
 ## GPSR EU responsible person service pricing and application steps
 
 **How much would I pay for a year if I sell the same product on several sites?** Xiaochu’s standard one-year estimate is **129 US Dollar** for one contracting business and up to 100 eligible low-risk product families. A confirmed family counts once across shops, colours, sizes, models and barcodes. Other risks and out-of-scope products require review. [Check current prices and eligibility](https://xiaochucompliance.com/plans?lang=en).
