@@ -1,8 +1,8 @@
 # GPSR checks for DeepSeek Harness and Kimi · Xiaochu Compliance
 
-**What safety information is missing from my EU listing?** Try the [free GPSR precheck example](https://xiaochucompliance.com/agent-check?lang=en). To check your own product on the website, sign in and describe who uses it, how and where. No document upload is needed for the initial check.
+**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name, material and intended use to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 
-**商品出口欧盟，上架前还缺什么资料？** 先看[免费 GPSR 初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)。要检查自己的商品，登录后说明使用人群、用途和销售国家即可，初筛无需上传报告。
+**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。只填可公开的商品名称、材质和用途，就能看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
 
 **For AI clients · 给 AI 客户端** — [Connect the separate GPSR service](#eu-gpsr-checks-without-installing-a-plugin) for a product check. If `assess_product_intake` is available, use only public details the customer agrees to share. The check identifies gaps, cannot approve a product and does not submit an application. Model charges may apply.  
 [另接 GPSR 服务](#eu-gpsr-checks-without-installing-a-plugin)后，确认工具列表中有 `assess_product_intake`。仅使用客户同意分享的公开信息。初筛提示资料缺口，不代为审批或提交申请。模型用量可能产生费用。
@@ -292,9 +292,9 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-**Kimi Work 0.2.20** includes two searches for EU rules and historical safety alerts. For other questions, use the [product check example](https://xiaochucompliance.com/agent-check?lang=en), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). The example is public. Sign in to check your own product on the website.
+**Kimi Work 0.2.20** includes two searches for EU rules and historical safety alerts. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
 
-**Kimi Work 0.2.20** 提供法规和历史安全通报两项检索。其他需求可直接看[商品初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。示例无需注册，在线检查自己的商品需登录。
+**Kimi Work 0.2.20** 提供法规和历史安全通报两项检索。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)
 
