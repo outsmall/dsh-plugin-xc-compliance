@@ -5,7 +5,7 @@
 ## 您想先解决什么问题？
 
 - **核对型号、查法规或找同类产品的安全通报**，按下方步骤使用 Kimi Work。0.2.20 插件提供法规和通报两项检索。型号差异由助手根据您给出的信息整理。
-- **想知道发货前还缺哪些资料**，可先[查看免费初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)，无需安装插件或注册。要在网页检查自己的商品，请登录后填写。
+- **想知道发货前还缺哪些资料**，可直接[免费检查自己的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。填写可公开的商品名称、用途和材质，查看待核对的信息。无需登录、安装插件或上传文件。
 - **申请欧代要准备什么？一年多少钱？** 直接看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代服务报价](https://xiaochucompliance.com/plans?lang=zh)，无需安装其他插件。同一经营主体的同一产品系列，不因颜色、尺码、条码或跨平台销售重复收费。每个 SKU 仍需单独登记。
 - **已经在用 Kimi Code 命令行？** 可按[初筛服务连接步骤](../README.md#kimi-code-cli-precheck)接入五项服务工具。只使用 Kimi Work 桌面插件的用户可跳过这一步。
 
