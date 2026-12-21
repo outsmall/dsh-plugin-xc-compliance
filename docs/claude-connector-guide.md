@@ -1,4 +1,14 @@
-# Use Xiaochu EU Compliance with Claude
+# FREE EU Product Compliance Check
+
+**by Xiaochu Compliance**
+
+Before you order stock, finalise a design or publish a listing, check which EU product safety questions still need evidence. Use Claude for GPSR source research and Safety Gate alerts. To screen your own product, [open the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Start with a short description. No account, document upload or plugin installation is needed for the web check.
+
+**Try this in Claude with the research connector enabled**
+
+> I want to sell a desk lamp in Germany. Find a historical Safety Gate alert involving a similar lamp and electric shock. Show the official link, explain what matches and what differs, and list the first two things I should verify with the supplier. If you need a detail, ask one question and explain how the answer changes the check.
+
+## Use Xiaochu EU Compliance with Claude
 
 Xiaochu EU Compliance provides read-only searches over a centrally hosted, bounded library of official EU product legislation and guidance excerpts and historical public product-safety alerts.
 
