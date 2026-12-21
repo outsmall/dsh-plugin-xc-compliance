@@ -73,7 +73,7 @@ GPSR: EU Product Safety Checks
 
 已有欧盟进口商？先问清对方是否负责这款商品、覆盖哪些型号，再决定是否另找欧代。
 
-1. **查缺项。** [免费试查示例商品](https://xiaochucompliance.com/agent-check?lang=zh)。检查自己的商品时，请登录后说明谁会用、怎么用、卖到哪里。初筛无需上传完整报告。
+1. **查缺项。** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。只填可公开的商品名称、材质和用途，就能看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
 2. **看费用，再决定是否试用。** [查看报价和 30 天免费体验条件](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。体验期间不限产品系列数量，不自动续费。
 3. **正式委托。** 如需委托霄楚，请在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交厂家和产品资料，由专人核对。初筛和试用都不会自动授予欧代资格。书面委托生效后，再按确认的范围使用欧代信息。
 
@@ -174,7 +174,7 @@ A short description is enough to start. If you already have a specific concern, 
 
 Already have an EU importer? Ask whether they take responsibility for this product and which models they cover before deciding whether to appoint a separate representative.
 
-1. **Check for gaps.** [Try a free example](https://xiaochucompliance.com/agent-check?lang=en). To check your own product, sign in and describe who uses it, how and where you sell it. You don’t need to upload a full test report for this first check.
+1. **Check for gaps.** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name, material and intended use to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 2. **Review the cost and trial terms.** [See pricing and the 30-day free trial](https://xiaochucompliance.com/plans?lang=en&selected=intro). The trial covers unlimited product families and doesn’t renew automatically.
 3. **Submit your documents for review.** To appoint Xiaochu, submit manufacturer and product details in the [customer workspace](https://xiaochucompliance.com/app?lang=en). Neither a precheck nor a trial automatically appoints a representative. Use the representative’s details only for covered products once the written mandate takes effect.
 
