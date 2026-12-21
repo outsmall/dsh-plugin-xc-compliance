@@ -426,6 +426,18 @@ For tool callers, pass confirmed answers under each product. In this example the
 
 An isolated SDK session listed five tools and returned a question about power use after the explicit answer. This was a direct tool call. It did not test automatic model selection or submit an application.
 
+### Check two products without mixing up the answers · 两件商品分开核对
+
+> I have a non-electric canvas storage bag and a wooden display stand. I don't know whether the stand has lights. Check them separately. Tell me which item each question concerns and why it matters.
+
+> 帆布收纳袋不用电，木质展示架是否带灯还不清楚。请分开检查，每次追问都说明问的是哪件商品，为什么要问。
+
+With the online precheck connected, keep both items in the same order on each call. Put confirmed answers in each product’s own `intake_answers`. A `next_question.product_index` of 2 refers to the stand. Never copy the bag’s power answer to the stand.
+
+接入在线初筛后，每次补充资料都保留两件商品和原顺序，只更新对应商品的已知信息。我们用模拟商品在 Harness 里直接调用了四次。补齐收纳袋的相关答案后，工具转而询问展示架是否用电，并解释供电方式会影响哪些检查。两件商品都还需要核对资料。
+
+Tested with four direct tool calls on synthetic products in Harness. The power question moved to the stand after the bag’s answers were supplied. This test did not measure automatic model selection.
+
 ### Try both connections for one session
 
 **Using the separate Windows profile?** Keep the same shell and empty-profile setup from the Windows troubleshooting steps. Save `xc-research.yml` and `xc-zh.yml` in the same folder. If you trust both services and have no existing `xc-gpsr` connection, run this command there. Skip the `xc-both.yml` instructions below.
