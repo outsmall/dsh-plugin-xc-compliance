@@ -14,7 +14,7 @@
 
 ## 您想先解决什么问题？
 
-- **核对型号、查法规或找同类产品的安全通报**，按下方步骤使用 Kimi Work。0.2.20 插件提供法规和通报两项检索。型号差异由助手根据您给出的信息整理。
+- **核对型号、查法规或找同类产品的安全通报**，按下方步骤使用 Kimi Work。0.2.22 插件提供法规和通报两项检索。型号差异由助手根据您给出的信息整理。
 - **想知道发货前还缺哪些资料**，可直接[免费检查自己的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。填写可公开的商品名称、用途和材质，查看待核对的信息。无需登录、安装插件或上传文件。
 - **申请欧代要准备什么？一年多少钱？** 直接看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代服务报价](https://xiaochucompliance.com/plans?lang=zh)，无需安装其他插件。同一经营主体的同一产品系列，不因颜色、尺码、条码或跨平台销售重复收费。每个 SKU 仍需单独登记。
 - **已经在用 Kimi Code 命令行？** 可按[初筛服务连接步骤](../README.md#kimi-code-cli-precheck)接入五项服务工具。只使用 Kimi Work 桌面插件的用户可跳过这一步。
@@ -31,18 +31,20 @@
 
 ## 第一次安装
 
-以下两种方式任选一种。已安装 0.2.20 的用户无需重复导入。
+新版显示为 **免费欧盟产品合规检查**，保留两项检索工具，补充了区分重金属铅与英文“导致”的检索规则。
 
-**支持网址或文件夹导入时**，复制 [0.2.20 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R14 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
+以下两种方式任选一种。已安装 0.2.22 的用户无需重复导入。
 
-**支持 GitHub 导入时**，使用 [Kimi 专用版本](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118)。此链接已在独立的 Kimi Work 运行环境中通过安装和重启测试。不要在链接后加 `/kimi`。
+**支持网址或文件夹导入时**，复制 [0.2.22 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R14 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
+
+**支持 GitHub 导入时**，使用 [Kimi 专用版本](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4)。此链接已在独立的 Kimi Work 运行环境中通过安装和重启测试。不要在链接后加 `/kimi`。
 
 **只提供 Plugin Builder 时**，按以下步骤操作。桌面端转换流程尚未实测。
 
 1. 在 Work 的「插件」中选择「自定义插件」，也可以在会话输入 `/` 选择 **Plugin Builder**。
 2. 复制下面这段话，发给 Plugin Builder。请保留链接末尾的版本标识，避免导入包含其他平台文件的默认分支。
 
-> 请从 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118 导入我的 Kimi 个人插件。请读取根目录的 kimi.plugin.json，保留技能和两个只读工具。安装前列出服务地址和工具名称供我核对。如果找不到插件清单，请停止，不要换成默认分支。
+> 请从 https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4 导入我的 Kimi 个人插件。请读取根目录的 kimi.plugin.json，保留技能和两个只读工具。安装前列出服务地址和工具名称供我核对。如果找不到插件清单，请停止，不要换成默认分支。
 
 3. 核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。两个只读工具分别是查法规的 `search_legal_sources` 和查历史通报的 `search_risk_cases`。地址不符或出现额外权限时，先不要启用。
 4. 登记后打开「插件」→「个人」，找到刚导入的插件，若尚未安装，点「＋」安装。回到会话，试用上面的型号问题。

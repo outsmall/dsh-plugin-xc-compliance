@@ -28,10 +28,12 @@ A useful answer keeps the listing model undecided. Ask the supplier how A maps t
 
 ## First installation
 
-Use whichever import option your client offers. If you already have version 0.2.20, skip the import.
+Look for **免费欧盟产品合规检查** in Kimi Work. Version 0.2.22 keeps the two research tools and adds a check for ambiguous uses of “lead” in safety alerts.
 
-1. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118) exactly as linked. Its root contains `kimi.plugin.json`. Installation and restart were tested in an isolated Kimi Work runtime.
-2. Alternatively, [download the 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip). For folder import, extract it and select the directory containing `kimi.plugin.json`.
+Use whichever import option your client offers. If you already have version 0.2.22, skip the import.
+
+1. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4) exactly as linked. Its root contains `kimi.plugin.json`. Installation and restart were tested in an isolated Kimi Work runtime.
+2. Alternatively, [download the 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip). For folder import, extract it and select the directory containing `kimi.plugin.json`.
 3. If only Plugin Builder is available, follow the [personal import instructions](../kimi/INSTALL.txt). Desktop conversion remains unverified.
 
 ## Verify a real lookup

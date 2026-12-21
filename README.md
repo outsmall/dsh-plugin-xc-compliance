@@ -338,16 +338,16 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-**Kimi Work 0.2.20** includes two searches for EU rules and historical safety alerts. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
+**Kimi Work 0.2.22** includes two searches for EU rules and historical safety alerts. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
 
-**Kimi Work 0.2.20** 提供法规和历史安全通报两项检索。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
+**Kimi Work 0.2.22** 提供法规和历史安全通报两项检索。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
 
-[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.20 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/990dc12a8f30000c30f5d437610af07da11676c7/downloads/xc-compliance-kimi-0.2.20.zip)
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip)
 
-[Alternative Kimi Work 0.2.20 download · 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r14-kimi-0.2.20/xc-compliance-kimi-0.2.20.zip) — Same file. Choose one download. 两个入口文件相同，任选一个即可。  
-SHA-256 `9ee1495525141cd249f5f3a0dfb71651e2b6073b565b9e3f2b9c0e4cdf2ca1ef`
+[Previous Kimi Work 0.2.20 download · 旧版下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r14-kimi-0.2.20/xc-compliance-kimi-0.2.20.zip)
+SHA-256 `cc97ecc1494969b6d8c60f804ddef416f16d14371f1aa1d40b3cffeba0b60aed`
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/8645d8ddb2bcaa1106bef0f7d661fa9552967118). Its root contains `kimi.plugin.json`. Do not import the default branch. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified.
+The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4). Its root contains `kimi.plugin.json`. Do not import the default branch. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified.
 
 **Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
 
