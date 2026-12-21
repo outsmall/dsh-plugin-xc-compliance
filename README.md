@@ -163,11 +163,11 @@ Check product labels, test reports and past safety alerts. Once connected, start
 
 > 同一款包有三种颜色，在两个平台销售。申请欧代要准备哪些资料？不同颜色和平台会重复收费吗？
 
-**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh)包含 3 个产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en)折算，平均每天约 0.22 美元。
+**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en)折算，平均每天约 0.22 美元。
 
 **能先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，可做基础分析，不限产品系列数，不收增项费，不自动续费或扣款。体验不含 CE 相关文件出具。正式欧代委任须另行审核并由双方确认。
 
-**Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en) covers three product families and averages about US$0.22 per day.
+**Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en) covers up to 100 confirmed, eligible low-risk product families per contracting business and averages about US$0.22 per day.
 
 **Can I try the service first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) covers basic analysis for unlimited product families, with no extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. EU representation requires separate review and acceptance by both parties.
 

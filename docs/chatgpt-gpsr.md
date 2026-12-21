@@ -37,7 +37,7 @@ GPSR: EU Product Safety Checks
 
 **平均每天约 0.22 美元**
 
-包含 3 个产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
+为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
 
@@ -109,7 +109,7 @@ GPSR: EU Product Safety Checks
 
 **平均每天约 0.22 美元**
 
-包含 3 个产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
+为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
 
@@ -138,7 +138,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 
 **About $0.22 a day**
 
-Includes three product families. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
+Includes up to 100 confirmed, eligible low-risk product families per contracting business. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
 
@@ -210,7 +210,7 @@ In the sample, the mug is missing three EU responsible person contact fields. Fo
 
 **About $0.22 a day**
 
-Includes three product families. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
+Includes up to 100 confirmed, eligible low-risk product families per contracting business. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
 
