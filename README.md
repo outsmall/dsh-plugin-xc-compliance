@@ -47,13 +47,16 @@ Both services allow anonymous queries without an API key. Your client may requir
 
 | Customer request · 客户要解决的问题 | Tool · 工具 | How to use the result · 使用方式 |
 | --- | --- | --- |
-| “What is my cotton bag missing for Germany?” · 具体商品还缺什么？ | `assess_product_intake` | Send a generic description in `products`. Use `"response_mode": "compact"`. Leave unknown facts open. 未确认的用途不要填“否”。 |
+| “I’ll fill in the product details myself.” · 我自己填，只要检查入口 | No tool call · 无需调用工具 | [English form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck). Share only the requested link. 只给对应语言的表单链接，不转发商品信息。 |
+| “What is my cotton bag missing for Germany?” · 具体商品还缺什么？ | `assess_product_intake` | With permission, send a generic description in `products`. Use `"response_mode": "compact"`. Leave unknown facts open. 仅传获准的公开描述。通报检索无法判断这件商品缺什么。 |
+| “Have similar products been recalled?” · 同类商品有召回吗？ | Research · `search_risk_cases` | Check the alert number and official source. 核对通报编号和官方原文，未检出不能证明安全。 |
+| “Just ask questions offline.” · 不联网，不给链接 | No tool call · 无需调用工具 | Ask about intended use, users and materials. 仅追问缺失事实，不发链接。 |
 | “What files should I prepare?” · 通用资料清单 | `get_document_checklist` | Use `{}`. Read `documents` and `formats`. 无需上传文件。 |
 | “What is the annual cost?” · 年费大约多少？ | `get_annual_budget` | Use `{}`. Quote `display_price` as an estimate without guessing exclusions or adding links. 仅报返回的参考价，不推断套餐排除项，不附试用链接。 |
 | “Just send the trial link.” · 只要试用入口 | `get_service_info` | Use `{}` and return only `urls.trial_information`. 按原样提供入口，由用户自行填写。 |
 | “Which category should I select on this form?” · 填表选哪类？ | `get_product_categories` | Use `{}` for form options only. 仅供填表。 |
 
-For a simple request, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or trial links only when asked. If a tool is unavailable, say what could not be checked.
+When a request needs a tool and the user permits it, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or trial links only when asked. If a tool is unavailable, say what could not be checked.
 
 **Research only · 法规与历史通报** — If you already use the plugin, keep its dedicated endpoint. For a standalone research connection, use the address below.
 
