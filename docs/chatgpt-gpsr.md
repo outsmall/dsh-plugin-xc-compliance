@@ -99,6 +99,10 @@ GPSR: EU Product Safety Checks
 
 ### 怎么委托欧代？先查什么，在哪里办理？
 
+**店铺让我填欧洲联系人，填谁？** 先看销售平台、站点和通知里的字段原文。若要求填写欧盟责任人，请先核对对方的身份和书面文件覆盖的型号。比如，文件只列了耳钉，别据此认定同品牌的耳环也已覆盖。
+
+[Etsy 卖家手册](https://www.etsy.com/fr/seller-handbook/article/1093438529659)列出了两家合作服务商，供卖家比较选择。[亚马逊西班牙站](https://sellercentral.amazon.es/help/hub/reference/external/GQYD9H4MQBPV5H9C?mons_sel_locale=en_ES&pageName=ES%3ASC%3ATrim-help%2Fhub%2Freference%2Fexternal%2F200500120)对委托授权代表另有登记要求。填写前，请按所在站点的最新规则核对服务商的法定名称。
+
 已有欧盟进口商？先问清对方是否负责这款商品、覆盖哪些型号，再决定是否另找欧代。
 
 1. **查缺项。** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。只填可公开的商品名称、材质和用途，就能看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
@@ -211,6 +215,10 @@ A short description is enough to start. If you already have a specific concern, 
 - **What needs updating?**  Compare the verified details with the packaging. Ask XC Compliance to check what’s still missing.
 
 ### How do I appoint an EU representative?
+
+**My shop wants a European contact. Whose details do I enter?** Check the marketplace, country and exact field label first. If it asks for an EU Responsible Person, verify their role and which models the written documents cover. A list that names only your stud earrings leaves coverage of your hoops unconfirmed.
+
+[Etsy’s Seller Handbook](https://www.etsy.com/fr/seller-handbook/article/1093438529659) lists two partner referrals for sellers to consider. [Amazon Spain](https://sellercentral.amazon.es/help/hub/reference/external/GQYD9H4MQBPV5H9C?mons_sel_locale=en_ES&pageName=ES%3ASC%3ATrim-help%2Fhub%2Freference%2Fexternal%2F200500120) has a registration requirement for authorised representatives. Check the provider’s legal name against the current rules for your marketplace before entering their details.
 
 Already have an EU importer? Ask whether they take responsibility for this product and which models they cover before deciding whether to appoint a separate representative.
 
