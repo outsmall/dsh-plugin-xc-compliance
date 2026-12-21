@@ -69,9 +69,13 @@ GPSR: EU Product Safety Checks
 - **核对报告。** 请厂家说明两个型号差在哪里，并提供报告适用于 A100-B 的书面依据。
 - **再改商品页。** 把确认过的信息与包装逐项核对，请霄楚合规AI助手检查还缺什么。
 
-### 如果还没有欧代，怎么办？
+### 怎么委托欧代？先查什么，在哪里办理？
 
-带着整理好的问题到官网咨询。需要委托霄楚时，在官网工作台提交厂家和产品资料，由专人核对。书面委托生效后，再按确认的范围使用欧代信息。
+已有欧盟进口商？先问清对方是否负责这款商品、覆盖哪些型号，再决定是否另找欧代。
+
+1. **查缺项。** [免费试查示例商品](https://xiaochucompliance.com/agent-check?lang=zh)。检查自己的商品时，请登录后说明谁会用、怎么用、卖到哪里。初筛无需上传完整报告。
+2. **看费用，再决定是否试用。** [查看报价和 30 天免费体验条件](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。体验期间不限产品系列数量，不自动续费。
+3. **正式委托。** 如需委托霄楚，请在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交厂家和产品资料，由专人核对。初筛和试用都不会自动授予欧代资格。书面委托生效后，再按确认的范围使用欧代信息。
 
 ### 同一款购物袋有 15 个 SKU，要交 15 份钱吗？
 
@@ -166,9 +170,13 @@ A short description is enough to start. If you already have a specific concern, 
 - **Does the report apply?**  Ask what changed between the models and request written evidence that the report covers A100-B.
 - **What needs updating?**  Compare the verified details with the packaging. Ask XC Compliance to check what’s still missing.
 
-### What if I need an EU representative?
+### How do I appoint an EU representative?
 
-Discuss the open questions with Xiaochu. If you decide to proceed, submit manufacturer and product details through the website for review. Only use the representative’s details for covered products once the written mandate takes effect.
+Already have an EU importer? Ask whether they take responsibility for this product and which models they cover before deciding whether to appoint a separate representative.
+
+1. **Check for gaps.** [Try a free example](https://xiaochucompliance.com/agent-check?lang=en). To check your own product, sign in and describe who uses it, how and where you sell it. You don’t need to upload a full test report for this first check.
+2. **Review the cost and trial terms.** [See pricing and the 30-day free trial](https://xiaochucompliance.com/plans?lang=en&selected=intro). The trial covers unlimited product families and doesn’t renew automatically.
+3. **Submit your documents for review.** To appoint Xiaochu, submit manufacturer and product details in the [customer workspace](https://xiaochucompliance.com/app?lang=en). Neither a precheck nor a trial automatically appoints a representative. Use the representative’s details only for covered products once the written mandate takes effect.
 
 ### Do I pay 15 times for 15 SKUs?
 
