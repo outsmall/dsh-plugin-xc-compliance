@@ -1,8 +1,8 @@
 {
   "format": 1,
   "title": {
-    "en": "Xiaochu Compliance custom plugin index",
-    "zh": "霄楚合规自定义插件索引"
+    "en": "FREE EU Product Compliance Check · Xiaochu Compliance custom index",
+    "zh": "免费欧盟产品合规检查 · 霄楚合规自定义插件索引"
   },
   "description": {
     "en": "Author-maintained, opt-in DSH custom index. It lists the MIT-licensed XC Compliance plugin source; it is not a curated or endorsed DSH registry listing. The separate community directory submission is still pending.",
@@ -12,12 +12,12 @@
     {
       "name": "dsh-plugin-xc-compliance",
       "title": {
-        "en": "XC Compliance",
-        "zh": "霄楚合规"
+        "en": "FREE EU Product Compliance Check",
+        "zh": "免费欧盟产品合规检查"
       },
       "description": {
-        "en": "Read-only searches of frozen EU product-compliance legal excerpts and historical official safety alerts for manufacturers and exporters. It does not certify products or automatically verify current law.",
-        "zh": "为制造商和出口商只读检索冻结版欧盟产品合规法规摘录与历史官方安全通报；不提供产品认证，也不自动核验现行法律。"
+        "en": "By Xiaochu Compliance. Check EU GPSR rules and Safety Gate alerts before sourcing or listing. The separate free web check needs no sign-up or file upload. Read-only searches of frozen EU product-compliance legal excerpts and historical official safety alerts for manufacturers and exporters. It does not certify products or automatically verify current law.",
+        "zh": "霄楚合规提供。选品、研发或上架前，先查 GPSR 法规和 Safety Gate 同类风险。官网免费初筛免登录、免上传文件。为制造商和出口商只读检索冻结版欧盟产品合规法规摘录与历史官方安全通报；不提供产品认证，也不自动核验现行法律。"
       },
       "author": "xc-compliance",
       "homepage": "https://xiaochucompliance.com/agent-hub",
