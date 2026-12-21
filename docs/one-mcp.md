@@ -44,6 +44,26 @@ Use only public product facts with permission. Never send private documents or i
 
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
 
+## Check file formats before you upload · 先查文件能不能交
+
+**Already connected to the seven tools?** Ask in a new chat. You can check formats without adding a project Skill, attaching files or sending your company details.
+
+> My supplier sent an Excel spec sheet and iPhone photos in HEIC. Can I use them for my EU representative application? How big can each file be?
+
+- **[Application workspace](https://xiaochucompliance.com/app?lang=en)** accepts XLSX and files up to 20 MB each. Save old XLS sheets as XLSX. Export HEIC photos to JPG or PNG and check that labels are legible. Keep the originals.
+- **[Free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck)** works with a public product description alone. Optional PDF or TXT files are limited to 2 MB each. Keep private documents out of this check.
+
+**已经连好七项工具？** 新开对话即可提问。查格式无需再装项目技能，也不用发送文件或企业资料。
+
+> 我在准备欧代申请，工厂给的规格表是 Excel，包装照片是苹果手机拍的 HEIC。能直接传吗，单个文件最大多大？
+
+- **[正式申请工作台](https://xiaochucompliance.com/app?lang=zh)** 每份文件最多 20 MB。规格表支持 XLSX，旧版 XLS 请另存为 XLSX。HEIC 照片请导出为 JPG 或 PNG，检查标签是否清晰，并保留原件。
+- **[网页免费初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)** 只填公开商品信息就能查。选传文件仅支持 PDF 或 TXT，每份最多 2 MB。请勿上传私密资料。
+
+In a connected Copilot CLI test, the Chinese question triggered one `get_document_checklist` call. Check the application limits in that result and the separate upload rules on the web form.
+
+在已连接的 Copilot CLI 测试中，上述中文问题触发了一次 `get_document_checklist` 调用。正式申请限制以清单为准，网页初筛限制请看初筛页面。
+
 ## Kimi Code · 中文示例
 
 For an empty Kimi Code configuration, use this in `mcp.json`. For English, change only `lang=zh` to `lang=en`. In an existing configuration, merge the entry without replacing other servers.
