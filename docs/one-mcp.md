@@ -44,6 +44,24 @@ Use only public product facts with permission. Never send private documents or i
 
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
 
+## GPSR EU responsible person service pricing and application steps
+
+**How much would I pay for a year if I sell the same product on several sites?** Xiaochu’s standard one-year estimate is **129 US Dollar** for one contracting business and up to 100 eligible low-risk product families. A confirmed family counts once across shops, colours, sizes, models and barcodes. Other risks and out-of-scope products require review. [Check current prices and eligibility](https://xiaochucompliance.com/plans?lang=en).
+
+1. Check whether an existing EU importer already covers your product. If you need representation, [review the documents](https://xiaochucompliance.com/guides/documents?lang=en).
+2. Identify each SKU separately, even when several variants count as one family. Submit private materials only in the [customer workspace](https://xiaochucompliance.com/app?lang=en).
+3. Confirm the covered products and written mandate before using the representative’s details. A fee estimate does not appoint a representative.
+
+**For connected assistants:** Use `get_annual_budget` for the current estimate and counting rule. Use `get_document_checklist` for application materials. Both accept a language code alone. Do not send the seller’s identity or files.
+
+## 欧代一年多少钱？同款商品在多个平台销售怎么办？
+
+霄楚标准套餐一年参考价为 **880 元**，同一签约企业可包含最多 100 个经确认的普通低风险产品系列。同系列的颜色、尺寸、型号和条码不同，或在多个店铺销售，都不重复计费。超出范围或风险待核的产品另行评估。[查看当前报价和适用条件](https://xiaochucompliance.com/plans?lang=zh)。
+
+1. 先核实已有欧盟进口商是否负责这款商品。需要委托欧代时，先看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。
+2. 同系列可以合并计费，每个 SKU 仍需分别登记。私密材料只在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交。
+3. 确认委托范围，等书面委托生效后再使用欧代信息。查询费用不会自动办理委托。
+
 ## Check file formats before you upload · 先查文件能不能交
 
 **Already connected to the seven tools?** Ask in a new chat. You can check formats without adding a project Skill, attaching files or sending your company details.
