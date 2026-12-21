@@ -1,12 +1,12 @@
 {
   "name": "xc-compliance",
-  "version": "0.2.20",
-  "description": "EU product compliance reference for manufacturers and exporters, with official legal excerpts and historical safety alerts.",
+  "version": "0.2.22",
+  "description": "By Xiaochu Compliance. Check EU rules and recalls. Free online precheck without sign-up or file upload. EU product compliance reference for manufacturers and exporters, with official legal excerpts and historical safety alerts.",
   "skills": "./skills/",
   "homepage": "https://xiaochucompliance.com/agent-hub?lang=zh",
   "interface": {
-    "displayName": "霄楚合规 AI 助手",
-    "shortDescription": "出口欧盟前，先查风险、文件缺口与真实监管案例",
+    "displayName": "免费欧盟产品合规检查",
+    "shortDescription": "霄楚合规 · 出口欧盟前，先查风险、文件缺口与真实监管案例",
     "developerName": "xc-compliance",
     "websiteURL": "https://xiaochucompliance.com",
     "category": "PRODUCTIVITY"
