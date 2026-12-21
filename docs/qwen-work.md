@@ -1,0 +1,40 @@
+# 千问办公 · 免费欧盟产品合规检查
+
+想先查一件商品？[直接填写商品描述](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，免登录、免上传。需要在千问办公中反复使用时，再按下列步骤设置。
+
+## 1. 按需求下载
+
+- [千问办公技能 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。
+- [连接配置和使用说明](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip)　解压后打开 `index.html`。请勿把配置包当作技能导入。
+
+在支持本地技能的千问办公项目中安装技能包。核对技能标识 `xiaochu-eu-compliance` 是否已启用。此技能只提供研究与初筛帮助，不办理登录、上传、正式申请或签署。
+
+## 2. 保留已有连接
+
+| 当前情况 | 操作 |
+| --- | --- |
+| 只查法规和历史通报 | 保留研究连接 `xiaochu-eu-compliance`。新建时可只取 `both.json` 中这一项。 |
+| 已有研究连接，还要初筛 | 仅把 `add.json` 中的 `xc-gpsr` 合入现有 `mcpServers`。 |
+| 新项目需要同时使用两项服务 | 确认项目没有现有配置后，可将 `both.json` 的内容保存为项目根目录的 `.mcp.json`。 |
+
+已有配置请保留其他服务，同一地址无需重复添加。切换项目后再检查所需连接是否可用。
+
+## 3. 试问并核对结果
+
+> 成人帆布袋销往德国，仅装衣服，不用电、无电池。请用免费初筛检查下单前还缺什么。只允许把这几项公开事实发给霄楚初筛服务。请先说最重要的一项，追问时告诉我为什么。
+
+查看工具记录。商品初筛应有 `assess_product_intake` 的成功结果。仅出现 `search_legal_sources` 或 `search_risk_cases` 表示进行了研究查询。若只想索取网页链接，无需提供任何商品资料。
+
+只分享您同意提供的公开事实，不提供个人信息、内部编号或客户文件。初筛用于发现证据缺口，不代表获批。
+
+## Qwen Work · Free EU Product Compliance Check
+
+[Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
+
+For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled. Download the [connection examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) separately. Use `both.json` as the project’s `.mcp.json` only for a new setup. If research is already connected, merge just `xc-gpsr` from `add.json` under `mcpServers`. The sample requests Chinese responses. For English use `https://xiaochucompliance.com/mcp?lang=en` for that entry.
+
+> I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries. You may share only those public facts with Xiaochu for a free precheck. What should I verify before ordering, and why?
+
+Look for a successful `assess_product_intake` result. Research results alone do not establish that a precheck ran. This Skill cannot submit an application or certify a product.
+
+Windows 2.3.4 隔离项目已验证技能升级与双连接。未验证模型自主选择或其他版本的界面路径。 / Tested in an isolated Windows 2.3.4 project for Skill upgrade and connectivity. Automatic model selection remains unverified.
