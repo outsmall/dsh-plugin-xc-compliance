@@ -57,7 +57,7 @@ GPSR: EU Product Safety Checks
 
 [在 ChatGPT 开始试用](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-如果看到“连接”，请先查看权限，同意后再连接。如果链接只打开了 ChatGPT 首页，可在[插件目录搜索 GPSR](https://chatgpt.com/plugins?search=GPSR)，选择 **XC Compliance – GPSR**。
+如果看到“连接”，请先查看权限，同意后再连接。如果只打开了 ChatGPT 首页，或目录里找不到插件，可直接[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。在网页填写商品描述即可，无需登录或上传文件。
 
 连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **XC Compliance – GPSR** 标签。发送前确认标签还在。
 
@@ -78,6 +78,12 @@ GPSR: EU Product Safety Checks
 只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
 
 > 我准备在德国卖成人棉布购物袋。包装上只有中国厂家的名称和地址，商品页没有欧盟责任人。检测报告写的是 A100，实物是 A100-B。我先补什么？请列出依据，并帮我写一段话问厂家。
+
+**想查同类商品出过什么问题？** 在已连接插件的聊天中试问：
+
+> 请霄楚合规AI助手查找使用纽扣电池的发光积木有哪些历史安全通报。请列出通报编号、风险和官方链接，说明哪些细节与我的产品相符，哪些还不能确定。
+
+[查看积木和磁性拼图的检索示例](safety-notice-search.md#中文)
 
 ### 3. 对照回答，逐项解决问题
 
@@ -158,7 +164,7 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-If you see Connect, review the permissions before connecting. If the link opens the ChatGPT home page, [search the plugin directory for GPSR](https://chatgpt.com/plugins?search=GPSR) and select **XC Compliance – GPSR**.
+If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Just describe the product. No sign-in or file upload is required.
 
 Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **XC Compliance – GPSR** label is still in the message box before you send.
 
@@ -179,6 +185,12 @@ If your chat only offers legal sources and safety alerts, open the [document che
 A short description is enough to start. If you already have a specific concern, try a question like this.
 
 > I sell cotton shopping bags for adults in Germany. The packaging shows only the Chinese manufacturer’s name and address. The listing has no EU responsible person. The test report says A100, but the bag says A100-B. What should I fix first? Cite the rules and draft a message to my supplier.
+
+**What went wrong with similar products?** Try this in a chat with the plugin connected:
+
+> Find historical safety alerts for light-up building blocks powered by button batteries. Include alert numbers, risks and official links. Which details match my product and which are still unknown?
+
+[See worked examples for building blocks and magnetic puzzles](safety-notice-search.md#english)
 
 ### 3. Use the answer to fix the gaps
 
