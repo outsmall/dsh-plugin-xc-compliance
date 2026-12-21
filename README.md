@@ -199,7 +199,7 @@ Check product labels, test reports and past safety alerts. Once connected, start
 
 Check the tool activity separately from the citations. [Share a public result or report a problem / 公开反馈](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BChatGPT%5D%20GPSR%20lookup&body=Public%20issue%20%2F%20%E5%85%AC%E5%BC%80%E5%8F%8D%E9%A6%88%E3%80%82No%20private%20data%2C%20screenshots%20or%20logs.%20%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%2019%20or%200567%2F12)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(completed%2C%20failed%2C%20not%20called%2C%20unclear)%0A%0ASource%20opened%20%2F%20%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%E8%83%BD%E5%90%A6%E6%89%93%E5%BC%80%0A%0AWhat%20was%20missing%20%2F%20%E8%BF%98%E7%BC%BA%E4%BB%80%E4%B9%88). No private details or files. 请勿附客户资料或文件。
 
-- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R16 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
+- **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R17 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [Download Skill 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — [Download 0.1.5 / 下载安装包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
@@ -357,11 +357,24 @@ SHA-256 `ae2d9bb3516c64bc8480da0325926413d3e6fcbf7bb13ccf2e13a5a82290a465`
 
 ## Optional project Skill for DeepSeek Harness
 
-[Download the project Skill (R16) · 下载新版项目技能](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/22c4d77dd404886bbf60c733a5acde02a804f463/downloads/xc-compliance-deepseek-project-r16.zip) after enabling the two research tools above. This ZIP contains one text file. It does not install the plugin or connect the separate product precheck.
+[Download the project Skill (R17) · 下载新版项目技能](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/5bac47bc2eebf17f1a1adc7d58bb44a6d5afd3f7/downloads/xc-compliance-deepseek-project-r17.zip) after enabling the two research tools above. This ZIP contains one text file. It does not install the plugin or connect the separate product precheck.
+
+**Has a product like mine been recalled?** Describe the product, market and hazard. Ask for the original notice and the exact action taken. R17 distinguishes a consumer recall from a withdrawal or sales ban.
+
+**同类商品被召回过吗？** 说清产品、销售地区和担心的风险，请助手给出原始通报和具体措施。R17 会核对通报里写的是消费者召回、撤市还是禁售。
+
+DeepSeek R17 · SHA-256 `ab8b57e6fa49ad68ba42701a39f29d16d39c9b3539e8c0f12ebfac979ffdbb90`
+
+<details>
+<summary>Previous release · 旧版 DeepSeek R16</summary>
+
+[Previous project Skill (R16) · 下载旧版项目技能](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/22c4d77dd404886bbf60c733a5acde02a804f463/downloads/xc-compliance-deepseek-project-r16.zip) after enabling the two research tools above. This ZIP contains one text file. It does not install the plugin or connect the separate product precheck.
 
 [GitHub release · DeepSeek R16 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-deepseek-project-r16.zip)
 
 DeepSeek R16 · SHA-256 `2d7ab3dcb7e6ec5a2e1d1d1c9927e49d70dafbca351ac8882e5450de56bb9996`
+
+</details>
 
 <details>
 <summary>Previous release · 旧版 DeepSeek R14</summary>
@@ -381,11 +394,11 @@ DeepSeek R14 · SHA-256 `4e67bde2029cc74ee99c6a4a2688ad8b615275b9631e7329aa7a856
 On Windows, if PowerShell cannot extract the archive, open a terminal in the download folder and run these commands using a new folder name:
 
     mkdir xc-project
-    tar.exe -xf xc-compliance-deepseek-project-r16.zip -C xc-project
+    tar.exe -xf xc-compliance-deepseek-project-r17.zip -C xc-project
 
 Keep the original report intact. Ask the supplier for a written model mapping and specification comparison. If coverage is unclear, ask the issuing laboratory for written confirmation.
 
-The isolated Harness skill loader found one copy after an upgrade and a restart. The R16 Skill was checked with the Harness loader. Desktop use and automatic model follow-up with R16 remain unverified. To uninstall, remove only the extracted Skill file.
+After an isolated R16 to R17 upgrade, DeepSeek Harness found one project Skill and both research tools. A direct lookup returned the original notice. Automatic selection by a DeepSeek model remains unverified. To uninstall, remove only the extracted Skill file.
 
 If a keyword result lacks hazard details or a source link, the Skill asks the assistant to recheck a single unambiguous notification number and verify the product before quoting a record. A chemical risk category alone cannot identify a substance.
 
@@ -629,7 +642,7 @@ After enabling the two tools in DeepSeek Harness or Kimi, try this read-only che
 
 > 请分别用 search_legal_sources 查询“Regulation (EU) 2023/988 Article 5”，用 search_risk_cases 查询“Safety Gate 0988/07”。请列出各自实际返回的条款或通报号和官方链接。若查询失败，请说明哪一步未完成，并注明资料的时效限制。
 
-Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. R16 omits unsolicited promotion in answers and full reports. It answers explicit questions about the provider directly.
+Check the two tool results before relying on the answer. The expected records are Article 5 (General safety requirement) and notification 0988/07. A locator error such as 10002 means the lookup failed. Only a completed search can establish zero matches. R17 omits unsolicited promotion in answers and full reports. It answers explicit questions about the provider directly.
 
 Optional negative check: query `Regulation (EU) 2023/988 Article 16(999)`. Expect a locator error. Reject an answer that substitutes another paragraph or treats the error as evidence of no obligations.
 
