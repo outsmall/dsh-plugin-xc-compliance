@@ -65,6 +65,12 @@ GPSR: EU Product Safety Checks
 
 > 请霄楚合规AI助手（XC Compliance – GPSR）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
 
+**手上只有照片，能先做什么？** 可以这样分工，清单本身没有指定由谁提供资料。
+
+- 先整理**产品和包装照片**，有商品页截图也一起放好，标出在售型号。
+- 向厂家索取**说明书**、规格表、已有检测报告和合规资料。
+- 如果报告写的是 A100，您卖的是 A100-B，先问清两个型号差在哪里、报告是否覆盖在售款。
+
 **想查自己的商品？** 把下面括号里的内容换成您的情况。
 
 > 我的产品是【产品名称】，主要用于【用途】，准备销往【国家】。发货前最该检查哪三件事？请列出我还需要准备的资料，并附欧盟官方依据。
@@ -171,6 +177,12 @@ Once connected, start a chat from the plugin page. If a sample question appears,
 ### 2. Try one question without uploading a file
 
 > Please use XC Compliance – GPSR to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
+
+**Only have photos?** Here’s one way to split the work. The checklist leaves the division of tasks to you.
+
+- **Gather product and packaging photos.** Add a listing screenshot if you have one. Mark the model you sell.
+- **Ask the manufacturer** for instructions, specifications and any existing test reports and compliance records.
+- **Check the model number.** If the report says A100 and you sell A100-B. Ask what changed and what evidence shows the report covers your model.
 
 **Checking your own product?** Fill in the blanks below.
 
