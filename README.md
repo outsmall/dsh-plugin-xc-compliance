@@ -204,19 +204,43 @@ Check the tool activity separately from the citations. [Share a public result or
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — [Download 0.1.5 / 下载安装包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
-### GitHub Copilot in VS Code
+### GitHub Copilot in VS Code and CLI
 
-**Which documents do I need for EU representation?** [Read the checklist](https://xiaochucompliance.com/guides/documents?lang=en) or ask Copilot. If the directory has no GPSR result, use [Microsoft’s direct setup](https://code.visualstudio.com/docs/agent-customization/mcp-servers). Reuse an existing connection, or run `MCP: Add Server` in the Command Palette, select HTTP and enter `https://xiaochucompliance.com/mcp?lang=en`. Review the endpoint and permissions before enabling it.
+**Need a document checklist and the EU rule behind it?** [Read the checklist](https://xiaochucompliance.com/guides/documents?lang=en) or connect Copilot to [seven tools](docs/one-mcp.md) for product checks, legal sources and safety alerts.
+
+- **VS Code** — Run `MCP: Add Server` in the Command Palette, choose HTTP and enter `https://xiaochucompliance.com/mcp/combined?lang=en`. [Microsoft setup guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
+- **Copilot CLI** — For a new connection, run the two commands below. If you already use the five-tool `/mcp` connection, keep it for checklists or update its URL to include research. Review permissions and avoid adding the same tools twice.
+
+```sh
+copilot mcp add --transport http xc-combined "https://xiaochucompliance.com/mcp/combined?lang=en"
+copilot mcp get xc-combined
+```
 
 > Which documents and file formats should I prepare for EU representation? Look up the checklist without submitting an application.
 
-**申请欧代要准备什么？** [直接查看资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。如要在 Copilot 里查询，先看是否已有连接。没有时，在 VS Code 命令面板运行 `MCP: Add Server`，选择 HTTP，粘贴 `https://xiaochucompliance.com/mcp?lang=zh`。核对地址和权限后再启用。
+> Now find GPSR Article 19 on online listings and show me the official source.
+
+Check tool activity for successful results from `get_document_checklist` and `search_legal_sources`. No file upload or Xiaochu API key is needed. Copilot usage limits may apply.
+
+**申请欧代要准备什么？还想查法规原文？** 可以[直接看资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)，也可以让 Copilot 用[同一个连接](docs/one-mcp.md#zh)查资料、法规和安全通报。
+
+- **VS Code** — 在命令面板运行 `MCP: Add Server`，选择 HTTP，粘贴 `https://xiaochucompliance.com/mcp/combined?lang=zh`。
+- **Copilot CLI** — 首次连接可运行下面两行命令。已有五项工具的 `/mcp` 连接可以继续查清单。要增加法规和通报检索，请更新原连接地址，核对权限，避免重复添加。
+
+```sh
+copilot mcp add --transport http xc-combined "https://xiaochucompliance.com/mcp/combined?lang=zh"
+copilot mcp get xc-combined
+```
 
 > 请查一下申请欧代需要准备哪些资料、支持哪些文件格式。只查清单，不提交申请。
 
-Check tool activity for a successful `get_document_checklist` result. No uploads or service API key are needed. Copilot usage limits may apply. Both language URLs were tested through the Copilot CLI SDK with explicit tool selection. VS Code UI and automatic discovery remain unverified.
+> 再帮我查一下 GPSR 第 19 条对网上商品页的要求，附上官方原文链接。
 
-展开工具记录，确认 `get_document_checklist` 返回了资料和格式。无需上传文件或提供霄楚密钥，使用 Copilot 可能消耗额度。中英文连接均已通过 Copilot CLI SDK 指定工具实测，尚未验证 VS Code 界面及自动发现。
+展开工具记录，确认 `get_document_checklist` 和 `search_legal_sources` 分别返回了清单和法条。无需上传文件或提供霄楚密钥，使用 Copilot 可能消耗额度。
+
+Both URLs exposed seven tools in the Copilot CLI SDK. Explicit checklist and legal lookups passed in both configurations. VS Code UI and automatic selection remain unverified.
+
+中英文连接在 Copilot CLI SDK 中均识别出七项工具，指定调用清单和法规检索成功。尚未验证 VS Code 界面和 AI 自主选用。
 
 ## Install and enable
 
