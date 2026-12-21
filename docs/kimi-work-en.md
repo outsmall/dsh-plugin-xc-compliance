@@ -1,4 +1,14 @@
-# Check EU product safety information with Kimi Work
+# Free EU Product Compliance Check
+
+**by Xiaochu Compliance**
+
+**Check before you buy stock or commit to a design.** Describe your product, materials and intended use to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
+
+The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
+
+---
+
+## Check EU product safety information with Kimi Work
 
 **Selling goods in the EU?** Use Kimi Work to compare model numbers, look up a GPSR provision or find historical safety alerts for similar products. If you only need a first check of your own product, you can start in your browser.
 
