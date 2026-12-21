@@ -58,7 +58,36 @@
 
 [Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
 
-For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled. Download the [connection examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) separately. Use `both.json` as the project’s `.mcp.json` only for a new setup. If research is already connected, merge just `xc-gpsr` from `add.json` under `mcpServers`. The sample requests Chinese responses. For English use `https://xiaochucompliance.com/mcp?lang=en` for that entry.
+For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
+
+**Choose your setup.** The [downloadable examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) use Chinese for the precheck. For English, use the settings below.
+
+- **Already connected for research?** Keep your existing entries. Add only the `xc-gpsr` entry inside `mcpServers`. If it already exists, check its URL instead of adding a duplicate.
+- **New project with no configuration?** Save the full example as `.mcp.json` in the project folder. It includes research and the English precheck.
+
+<details>
+<summary>Show the English configuration</summary>
+
+```json
+{
+  "mcpServers": {
+    "xiaochu-eu-compliance": {
+      "type": "streamable-http",
+      "url": "https://agent.xiaochucompliance.com/agent-tools/mcp"
+    },
+    "xc-gpsr": {
+      "type": "streamable-http",
+      "url": "https://xiaochucompliance.com/mcp?lang=en"
+    }
+  }
+}
+```
+
+</details>
+
+**Before sharing product details**, check that both connections are available. If you only see the research tools, use the [web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or check the `xc-gpsr` connection.
+
+**Try one product**
 
 > I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries. You may share only those public facts with Xiaochu for a free precheck. What should I verify before ordering, and why?
 
