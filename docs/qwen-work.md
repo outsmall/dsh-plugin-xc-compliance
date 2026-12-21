@@ -23,6 +23,33 @@
 
 > 成人帆布袋销往德国，仅装衣服，不用电、无电池。请用免费初筛检查下单前还缺什么。只允许把这几项公开事实发给霄楚初筛服务。请先说最重要的一项，追问时告诉我为什么。
 
+成人使用、只装衣物、不接触食品、不用电。这些信息已说清楚，无需重复回答。如果助手又问是否用电，请让它把已知答案随商品一起传给初筛工具。
+
+<details>
+<summary>查看这道题的实际传参和下一问</summary>
+
+`assess_product_intake` · `https://xiaochucompliance.com/mcp?lang=zh`
+
+```json
+{
+  "products": [
+    {
+      "name": "成人帆布袋销往德国，仅装衣服，不用电、无电池",
+      "intake_answers": {
+        "powered": "no",
+        "children": "no",
+        "food_contact": "no"
+      }
+    }
+  ],
+  "response_mode": "compact"
+}
+```
+
+本例下一问是包装或广告有没有提到医疗用途。这样问是因为宣传用途可能改变需要核对的规则。仅传客户已说明的事实，未说明的不要默认填“否”。
+
+</details>
+
 查看工具记录。商品初筛应有 `assess_product_intake` 的成功结果。仅出现 `search_legal_sources` 或 `search_risk_cases` 表示进行了研究查询。若只想索取网页链接，无需提供任何商品资料。
 
 只分享您同意提供的公开事实，不提供个人信息、内部编号或客户文件。初筛用于发现证据缺口，不代表获批。
@@ -34,6 +61,33 @@
 For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled. Download the [connection examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) separately. Use `both.json` as the project’s `.mcp.json` only for a new setup. If research is already connected, merge just `xc-gpsr` from `add.json` under `mcpServers`. The sample requests Chinese responses. For English use `https://xiaochucompliance.com/mcp?lang=en` for that entry.
 
 > I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries. You may share only those public facts with Xiaochu for a free precheck. What should I verify before ordering, and why?
+
+The bag is for adults, carries clothing only and needs no power. If the assistant asks about power again, ask it to include the known answers with the product details.
+
+<details>
+<summary>See the tested request and next question</summary>
+
+`assess_product_intake` · `https://xiaochucompliance.com/mcp?lang=en`
+
+```json
+{
+  "products": [
+    {
+      "name": "I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries.",
+      "intake_answers": {
+        "powered": "no",
+        "children": "no",
+        "food_contact": "no"
+      }
+    }
+  ],
+  "response_mode": "compact"
+}
+```
+
+The next question in this example asks about medical claims on the label or in advertising. Those claims can change which rules need checking. Leave unknown answers blank. Never assume “no” from the product name.
+
+</details>
 
 Look for a successful `assess_product_intake` result. Research results alone do not establish that a precheck ran. This Skill cannot submit an application or certify a product.
 
