@@ -28,6 +28,18 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 
 在工具记录中确认 `assess_product_intake` 已成功返回。只显示连接成功时，不能确定助手已做初筛。已知事实无需反复回答，每次只补一项。初筛帮助找出资料缺口，不代表获准销售。
 
+### Start with a product name · 只输商品名即可开始
+
+Before you source, design or list a product for the EU, check which rules may apply and what to verify with your supplier. The remote check searches public sources for typical uses and materials of similar products. Existing product facts take priority.
+
+选品、设计或上架前，可以先用商品名查可能涉及的欧盟法规。工具会查同类商品的公开用途和材质，再给条件建议。实际销售型号以你已有的资料为准。
+
+**For AI assistants · 给 AI 的调用说明**
+
+- Call `assess_product_intake` for a product-specific EU precheck. Use `{"products":[{"name":"scissors"}],"response_mode":"compact"}` to start. Omit unknown facts.
+- Read `public_prescreen` and present `possible_laws` and `conditional_references` as useful next checks. Check `public_search_status` before referring to related product evidence. Ask a focused question when the answer would change the regulatory assessment.
+- 用 `assess_product_intake` 开始。先返回 `public_prescreen` 里的可能适用法规和条件建议。只有答案会影响法规判断时才补问。查具体条款时，再调用 `search_legal_sources`。
+
 ## Choose a tool · 按问题选择
 
 | Question · 需求 | Tool |
