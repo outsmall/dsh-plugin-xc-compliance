@@ -35,9 +35,9 @@
 
 以下两种方式任选一种。已安装 0.2.22 的用户无需重复导入。
 
-**支持网址或文件夹导入时**，复制 [0.2.22 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。不要选择 DeepSeek 的 R14 项目技能包。安装后核对服务地址和两个工具，再试查下方通报。
+**支持网址或文件夹导入时**，复制 [0.2.22 安装包地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip)，或下载解压后选择包含 `kimi.plugin.json` 的文件夹。请勿导入 DeepSeek 或 Kimi Code 的安装包。安装后核对服务地址和两个工具，再试查下方通报。
 
-**支持 GitHub 导入时**，使用 [Kimi 专用版本](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4)。此链接已在独立的 Kimi Work 运行环境中通过安装和重启测试。不要在链接后加 `/kimi`。
+**支持 GitHub 导入时**，使用 [Kimi 专用版本](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4)。这里的三个插件文件与上方 ZIP 一致。不要在链接后加 `/kimi`。
 
 **只提供 Plugin Builder 时**，按以下步骤操作。桌面端转换流程尚未实测。
 
@@ -71,7 +71,7 @@
 
 0.2.20 的隔离内核验收中，两次真实 MCP 请求均成功返回；工具选择由测试脚本控制。
 
-本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。在独立的 Kimi Work 运行环境中，0.2.20 已加载并连接两个工具。离线模拟从 0.2.19 升级后重启，插件和工具服务的开关设置均保留。桌面导入和模型自主复查仍待验证。
+本插件使用已收录的法规摘录和历史通报。实际销售前请核对适用的最新规则。此处介绍个人安装方式，未确认 Kimi 官方市场收录。我们在独立的 Kimi Work 运行环境中从上方地址安装了 0.2.22。重启后技能已加载，服务已连接，工具列表显示两项检索。此次未验证桌面导入或模型自主调用。
 
 如果关键词检索只显示风险类别，或缺少原文链接，技能会提示助手按唯一明确的通报号复查，核对产品后再引用。仅凭化学风险类别无法确定具体物质。
 

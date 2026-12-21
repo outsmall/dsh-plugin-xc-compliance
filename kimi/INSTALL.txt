@@ -7,7 +7,7 @@ xc-compliance · Kimi Work personal plugin v0.2.22
 
 [Download the 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip) · SHA-256 `cc97ecc1494969b6d8c60f804ddef416f16d14371f1aa1d40b3cffeba0b60aed`
 
-If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. For GitHub import, use [this Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4) without adding `/kimi`. We verified installation and restart with this link in an isolated Kimi Work runtime. If only Plugin Builder is available, follow the steps below. Desktop conversion remains unverified.
+If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. For GitHub import, use [this Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4) without adding `/kimi`. The three plugin files match the ZIP. If only Plugin Builder is available, follow the steps below. Desktop conversion remains unverified.
 
 ## Import into your personal plugins
 
@@ -51,7 +51,7 @@ Check that A stays with the report and B with the packaging. Neither is the onli
 
 If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. Look for the skill name in the client’s activity log.
 
-An isolated Kimi Work runtime loaded 0.2.20 and connected both tools. An offline upgrade test from 0.2.19 preserved plugin and server settings after restart. Desktop import and automatic model follow-up remain unverified. The earlier Chinese and English model tests used 0.2.17.
+We installed the public 0.2.22 ZIP in an isolated Kimi Work runtime. After restart, the Skill loaded and the service listed two research tools. This check did not test desktop import or automatic tool selection. The earlier Chinese and English model tests used 0.2.17.
 
 If a keyword result lacks hazard details or a source link, the Skill asks the assistant to recheck a single unambiguous notification number and verify the product before quoting a record. A chemical risk category alone cannot identify a substance.
 
@@ -77,6 +77,6 @@ This is a separate route for Kimi Code CLI users; it does not install the Kimi W
 }
 ```
 
-Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.20, and public marketplace approval are separate checks. Send no customer documents or private details.
+Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.22, and public marketplace approval are separate checks. Send no customer documents or private details.
 
 Configuration reference: https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp
