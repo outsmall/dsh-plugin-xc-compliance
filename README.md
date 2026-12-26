@@ -8,6 +8,8 @@
 
 [How much does an EU responsible person cost? See annual fees, how product families count and how to apply.](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/main/docs/one-mcp.md#gpsr-eu-responsible-person-service-pricing-and-application-steps)
 
+[Check listing fields locally from a CSV](docs/one-mcp.md#check-a-csv-on-your-computer) · No AI account required.
+
 [Can I sell this insulated bottle in Germany? What if the report shows a different model?](docs/selling-insulated-bottles-in-germany.md)
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
@@ -19,6 +21,8 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 **想在自己的 AI 里查？** [只需一个连接](docs/one-mcp.md#zh)，就能初筛商品、查欧盟法规和历史通报等，共七项工具。
 
 [欧代一年多少钱？同款商品在多个平台销售要重复付费吗？](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/main/docs/one-mcp.md#欧代一年多少钱同款商品在多个平台销售怎么办)
+
+[在电脑上批量查商品页 CSV 缺哪些字段](docs/one-mcp.md#local-csv-zh)，无需 AI 账号。
 
 [我想在德国卖保温杯，报告上的型号和实物不一样，怎么办？](docs/selling-insulated-bottles-in-germany.md#zh)
 

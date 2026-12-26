@@ -40,6 +40,22 @@ Before you source, design or list a product for the EU, check which rules may ap
 - Read `public_prescreen` and present `possible_laws` and `conditional_references` as useful next checks. Check `public_search_status` before referring to related product evidence. Ask a focused question when the answer would change the regulatory assessment.
 - 用 `assess_product_intake` 开始。先返回 `public_prescreen` 里的可能适用法规和条件建议。只有答案会影响法规判断时才补问。查具体条款时，再调用 `search_legal_sources`。
 
+## Check a CSV on your computer
+
+If the remote connection is unavailable or you have a spreadsheet of listings, use the local GPSR checker to flag missing listing fields. Start with a fictional product:
+
+```sh
+npx --yes gpsr-mcp@0.3.6 --demo
+```
+
+The demo flags three missing EU responsible person fields for `mug-01`: name, postal address and electronic contact. Node.js and npm are needed to get the package. The audit runs locally without an AI account or sending your CSV. [Check your own CSV](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally). Use the remote precheck for product-specific regulatory questions.
+
+<a id="local-csv-zh"></a>
+
+**在电脑上检查商品表格**
+
+远程连接暂不可用，或手头已有商品表格时，可用上面的命令先试一条虚构商品。示例会提示欧盟责任人的名称、邮政地址和电子联系方式这三项缺失。下载安装包需要 Node.js 和 npm，检查在本机完成，无需 AI 账号，商品表格无需上传。[检查自己的 CSV](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally)。需要判断具体商品可能适用哪些法规时，使用远程初筛。
+
 ## Choose a tool · 按问题选择
 
 | Question · 需求 | Tool |
