@@ -6,6 +6,8 @@
 
 官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
 
+如需单独使用联合 MCP，可先在[官方目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/0.1.5)核对。Kimi 插件仍使用原有两项研究工具；按需选择连接，避免重复查询。
+
 ---
 
 ## 在 Kimi Work 使用霄楚合规 AI 助手

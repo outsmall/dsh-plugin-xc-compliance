@@ -4,6 +4,8 @@
 
 ## 新项目只需一个连接
 
+也可在[官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/0.1.5)核对单连接服务。目录链接用于核对，仍按下方配置连接。
+
 如果项目没有 MCP 配置，[下载单连接配置](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/docs/qwen-combined.mcp.json)，保存到项目根目录并命名为 `.mcp.json`。也可以复制下方配置。重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
 
 ```json

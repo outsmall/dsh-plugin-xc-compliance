@@ -6,6 +6,8 @@
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
 
+For a separate combined MCP connection, verify [the official registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/0.1.5). The Kimi plugin keeps its own two research tools; choose the connection you need to avoid duplicate searches.
+
 ---
 
 ## Check EU product safety information with Kimi Work
