@@ -36,7 +36,11 @@ Use whichever import option your client offers. If you already have version 0.2.
 2. Alternatively, [download the 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip). For folder import, extract it and select the directory containing `kimi.plugin.json`.
 3. If only Plugin Builder is available, follow the [personal import instructions](../kimi/INSTALL.txt). Desktop conversion remains unverified.
 
+If the direct ZIP link does not open, use the [same 0.2.22 package on GitHub Releases](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip).
+
 ## Verify a real lookup
+
+**Research connection unavailable?** You can still [check missing GPSR listing fields locally from a CSV](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally). That checker flags fields to review before listing. It does not look up laws or alerts.
 
 We installed the public 0.2.22 ZIP in an isolated Kimi Work runtime. After restart, the Skill loaded and the service listed two research tools. This check did not test desktop import or automatic tool selection.
 

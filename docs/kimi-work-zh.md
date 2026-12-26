@@ -49,7 +49,11 @@
 3. 核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。两个只读工具分别是查法规的 `search_legal_sources` 和查历史通报的 `search_risk_cases`。地址不符或出现额外权限时，先不要启用。
 4. 登记后打开「插件」→「个人」，找到刚导入的插件，若尚未安装，点「＋」安装。回到会话，试用上面的型号问题。
 
+如果上方链接无法下载，可以从 [GitHub Releases 下载同一份 0.2.22 安装包](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)。
+
 ## 确认检索工具是否工作
+
+**研究服务暂时连不上？** 您仍可[在电脑上检查商品表格缺少哪些 GPSR 字段](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally)。这项检查提供上架前需要核对的字段，不查询法规或安全通报。
 
 **Kimi 升级后能看到技能，却查不到资料？** 插件和检索服务可以分别关闭。升级会保留原来的服务设置。请先核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。如果此前已关闭该服务，且现在需要查询，请在客户端允许的情况下重新启用它，再打开新会话。确认有 `search_legal_sources` 和 `search_risk_cases` 两个工具，并检查实际调用记录。没有调用记录时，无法确认检索已执行，无需重复安装。
 
