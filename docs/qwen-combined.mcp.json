@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xc-combined": {
+      "type": "streamable-http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=zh"
+    }
+  }
+}

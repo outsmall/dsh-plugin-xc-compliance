@@ -4,7 +4,7 @@
 
 ## 新项目只需一个连接
 
-如果项目没有 MCP 配置，可将以下内容保存为项目根目录的 `.mcp.json`，重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
+如果项目没有 MCP 配置，[下载单连接配置](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/docs/qwen-combined.mcp.json)，保存到项目根目录并命名为 `.mcp.json`。也可以复制下方配置。重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
 
 ```json
 {
@@ -22,7 +22,7 @@
 ## 1. 按需求下载
 
 - [千问办公技能 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。
-- [连接配置和使用说明](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip)　解压后打开 `index.html`。请勿把配置包当作技能导入。
+- [旧版双连接配置和使用说明](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip)　解压后打开 `index.html`。请勿把配置包当作技能导入。
 
 在支持本地技能的千问办公项目中安装技能包。核对技能标识 `xiaochu-eu-compliance` 是否已启用。此技能只提供研究与初筛帮助，不办理登录、上传、正式申请或签署。
 
