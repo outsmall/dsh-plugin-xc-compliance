@@ -22,7 +22,7 @@ New installs use the combined read-only endpoint for product intake, category op
 
 **by Xiaochu Compliance**
 
-**Check before you buy stock or commit to a design.** Start with a product name. Add materials and intended use if known to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
+**Check before you buy stock or commit to a design.** [Use the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). If entering details by hand, give the product name and describe what it does, who uses it and how. Add the main materials if known. No sign-in, file upload or plugin needed.
 
 **Using an AI assistant?** [Connect once for seven tools](docs/one-mcp.md) to check product details, look up EU rules and find historical Safety Gate alerts.
 
@@ -52,9 +52,9 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 ## GPSR checks for DeepSeek Harness and Kimi · Xiaochu Compliance
 
-**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Start with a product name. Add material and intended use if known to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
+**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). If entering details by hand, give the product name and describe its intended use. Add materials if known. Use only public details. No sign-in or file upload required.
 
-**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。先填可公开的商品名称；知道材质和用途也可补充，即可查看 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
+**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
 
 **For AI clients · 给 AI 客户端** — [Connect the separate GPSR service](#eu-gpsr-checks-without-installing-a-plugin) for a product check. If `assess_product_intake` is available, use only public details the customer agrees to share. The check identifies gaps, cannot approve a product and does not submit an application. Model charges may apply.  
 [另接 GPSR 服务](#eu-gpsr-checks-without-installing-a-plugin)后，确认工具列表中有 `assess_product_intake`。仅使用客户同意分享的公开信息。初筛提示资料缺口，不代为审批或提交申请。模型用量可能产生费用。
