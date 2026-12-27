@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.outsmall/gpsr",
+  "description": "Free GPSR/EU law precheck, Safety Gate search, document lists and fee estimates. No login.",
+  "title": "Free EU Product Compliance Check by Xiaochu Compliance",
+  "version": "0.1.6",
+  "websiteUrl": "https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xiaochucompliance.com/mcp/combined"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "longDescription": "Free EU Product Compliance Check by Xiaochu Compliance. Spot potential issues early, from sourcing and product design to packaging and online sales. Screen public product details for GPSR, CE marking, RoHS, EMC, LVD and RED questions. Check the product and power adapter separately. The free online form needs no account or file upload. AI host charges may apply. Screening does not certify compliance.\n\nUse one remote MCP connection for seven read-only tools. No API key, account or file upload required. For a product listing or packaging issue, use assess_product_intake with permission and public product facts only. For a legal text, use search_legal_sources and check the version. For historical EU Safety Gate alerts, use search_risk_cases. A similar alert does not prove this product was recalled.\n\nUse get_document_checklist for documents, get_product_categories for categories, get_annual_budget with no arguments for indicative annual fees, and get_service_info for service questions. Do not submit private identifiers or documents.\n\nhttps://xiaochucompliance.com/mcp/combined\n\n欧盟产品安全检查、GPSR 欧代费用估算、欧盟法规和历史安全通报查询。商品下架或被要求补件时，可先核对缺少的资料。经用户同意，只传商品通用名称、用途和材料等公开信息。初筛不代表获准销售。中文在线检查无需注册或上传文件 https://xiaochucompliance.com/agent-check?lang=zh\n简中连接 https://xiaochucompliance.com/mcp/combined?lang=zh"
+    }
+  }
+}
