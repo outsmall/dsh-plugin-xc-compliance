@@ -1,0 +1,19 @@
+# Free EU Product Compliance Check for MiniMax Code
+
+**by Xiaochu Compliance**
+
+Preparing a product for Europe? Start with the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Describe the product, materials and intended use. No sign-in, file upload or plugin is needed for the web check.
+
+## Plugin and MCP
+
+The [MiniMax Code submission](https://github.com/MiniMax-AI/MiniMax-Code-Plugins/pull/81) is awaiting upstream review. A local discovery check does not mean the plugin is in the official marketplace. The seven-tool candidate has not been published through that review.
+
+For hosts that support a remote Streamable HTTP MCP server, the public connection is `https://xiaochucompliance.com/mcp/combined?lang=en` (use `lang=zh` for Chinese). No API key is required for this public endpoint. The host decides whether to select a tool. Check its tool list before relying on a particular function.
+
+The tools cover preliminary product screening, product categories, legal excerpts, historical safety alerts, document checklists, annual fee estimates and service scope. Try: “I plan to sell a rechargeable desk lamp in Germany. What should I check before ordering, and why?” Share only public product facts. Results are preliminary; have a qualified person review them. Your AI provider may charge for usage.
+
+## 中文
+
+[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)只需描述商品、材质和用途，无需登录、上传文件或安装插件。MiniMax 官方市场申请仍在审核，隔离环境识别成功不代表已上架。
+
+支持远程 Streamable HTTP 的宿主可连接 `https://xiaochucompliance.com/mcp/combined?lang=zh`。连接后先核实际工具列表，再询问适用法规、缺项原因、历史通报、资料清单或年费。只分享可公开的产品事实；初筛需要人工复核，AI 平台可能另行计费。
