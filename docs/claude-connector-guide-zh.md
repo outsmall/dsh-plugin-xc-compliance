@@ -4,6 +4,18 @@
 
 准备将商品销往欧洲？用简短的产品描述初查可能适用的法规和资料缺口。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件。
 
+## Claude Code
+
+[公开市场](https://github.com/outsmall/gpsr-mcp)提供 `gpsr@xiaochu-gpsr` 1.0.4。在 Claude Code 中执行：
+
+```sh
+claude plugin marketplace add outsmall/gpsr-mcp
+claude plugin install gpsr@xiaochu-gpsr
+claude plugin list --json
+```
+
+确认插件已启用，MCP 列表中出现 `xiaochu-combined`。插件还包含固定为 `gpsr-mcp@0.3.6` 的本地 GPSR 表格工具。已连接统一服务时不要重复添加。Claude Code 可能需要单独登录，使用费用由平台决定。
+
 ## 在 Claude 中连接
 
 按 [Anthropic 的远程连接器说明](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)添加以下地址，并在当前对话启用：
