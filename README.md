@@ -81,13 +81,13 @@ The service uses frozen evidence. Responses identify source URLs and evidence sc
 
 Both services allow anonymous queries without an API key. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
 
-**Need a checklist, a product precheck or a fee estimate?** The DeepSeek and Kimi research plugins each expose two research tools. For the five optional service tools, add a separate Streamable HTTP connection in a client that supports it. Keep the plugin’s own server unchanged. Choose one language for service results and links.
+**Need a product precheck, a checklist or a fee estimate?** Connect the combined Streamable HTTP endpoint below in a client that supports remote MCP. It exposes seven read-only tools for legal sources, safety alerts, product intake, document checklists, categories, annual estimates and service information. Use `tools/list` to confirm the tools are available. Existing DeepSeek and Kimi research packages retain their version-specific connections.
 
-- English — `https://xiaochucompliance.com/mcp?lang=en`
-- 中文 — `https://xiaochucompliance.com/mcp?lang=zh`
+- English — `https://xiaochucompliance.com/mcp/combined?lang=en`
+- 中文 — `https://xiaochucompliance.com/mcp/combined?lang=zh`
 - [Official GPSR service record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
 
-**中文**　查条文或历史通报，直接使用已连接的研究插件。若要核对具体商品、查资料清单、年费或试用入口，在支持远程 MCP 的客户端另加上面的中文连接。用 `tools/list` 确认所需工具已出现。只看到两个检索工具时，重新安装研究插件不会增加业务工具。
+**中文**　需要商品初筛、资料清单、年费或服务信息时，在支持远程 MCP 的客户端添加上面的联合中文入口。用 `tools/list` 确认七项工具已出现。旧版研究插件仍可查条文和历史通报，具体连接按对应版本指南操作。
 
 | Customer request · 客户要解决的问题 | Tool · 工具 | How to use the result · 使用方式 |
 | --- | --- | --- |
