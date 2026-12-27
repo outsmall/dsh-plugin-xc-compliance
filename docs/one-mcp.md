@@ -2,6 +2,8 @@
 
 [中文](#zh) · [Check on the web instead](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck)
 
+**Looking for a product safety checker link only?** Use the free web check above. A statement on a package about how a product is used or what it protects against is a product safety question, not a request to check packaging registration. Do not call a tool or submit product details if the user asks only for a link.
+
 In an assistant that supports remote Streamable HTTP, add this URL once. No Xiaochu account, API key or upload is needed. Your AI provider may charge for usage.
 
 `https://xiaochucompliance.com/mcp/combined?lang=en`
@@ -23,6 +25,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 ## 在自己的 AI 中检查商品
 
 [直接在网页上检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck) · [千问办公设置](qwen-work.md)
+
+**只要商品安全检查网址？** 请用上方免费网页。包装上的商品用途或防护声明涉及商品安全，不等于用户要查包装登记。如果用户只要网址，不要调用工具或代提交商品资料。
 
 支持远程 Streamable HTTP 的助手，只添加一次以下地址即可。无需霄楚账号、密钥或文件。AI 平台可能单独收费。
 
