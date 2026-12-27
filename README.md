@@ -16,6 +16,10 @@ dsh.cmd plugin --profile web add "https://github.com/outsmall/dsh-plugin-xc-comp
 
 Windows 新安装七工具版请用上面固定提交，核对源码后在同一配置中启用。下方的 0.2.0 命令仅用于旧版复现。
 
+**Language setting:** Keep the English combined endpoint in the published DeepSeek Harness plugin 0.3.0. That plugin accepts the English seven-tool endpoint or the legacy two-tool research endpoint, not the Chinese combined URL. For a Chinese precheck, use the free web form above or the Chinese connection in a different compatible MCP client.
+
+**中文用户注意：** 已发布的 DeepSeek Harness 插件 0.3.0 只接受英文七工具地址，或原两工具检索地址。不要把插件地址改为 `lang=zh`。需要中文初筛时，可用页首免费网页，或在其他兼容 MCP 客户端使用页首中文七工具链接。
+
 [MiniMax Code connection guide](docs/minimax-code.md)
 
 For the seven-tool version, use the [optional custom index](#optional-dsh-custom-index), select 0.3.0, review the pinned source and enable the plugin in your chosen profile. The older Windows commands below reproduce the legacy 0.2.0 installation. Check the tool activity for a successful call; a listed tool alone does not prove model selection.
