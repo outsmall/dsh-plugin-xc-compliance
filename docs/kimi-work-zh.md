@@ -82,3 +82,5 @@
 如果关键词检索只显示风险类别，或缺少原文链接，技能会提示助手按唯一明确的通报号复查，核对产品后再引用。仅凭化学风险类别无法确定具体物质。
 
 [Kimi 官方个人插件说明](https://www.kimi.com/help/plugins-and-skills/create) · [插件中心说明](https://www.kimi.com/help/kimi-work/plugin-center) · [英文安装说明](../kimi/INSTALL.txt)
+
+[Kimi Code 七工具独立连接](kimi-code-combined.md)　适用于 CLI，不需要替换现有 Kimi Work 插件。

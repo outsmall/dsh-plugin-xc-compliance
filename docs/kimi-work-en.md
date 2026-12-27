@@ -55,3 +55,5 @@ Check the tool activity for a successful lookup and compare the number with the 
 **Using Kimi Code CLI?** The [optional GPSR connection](../README.md#kimi-code-cli-precheck) adds separate product and service checks. The Work plugin itself provides research only. Your AI provider’s usage charges may apply.
 
 [简体中文指南](kimi-work-zh.md)
+
+[Kimi Code seven-tool connection](kimi-code-combined.md) is a separate CLI setup; it does not replace the Kimi Work plugin.
