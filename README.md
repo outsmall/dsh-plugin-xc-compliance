@@ -8,6 +8,14 @@ For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mc
 
 ### Install 0.3.0 · 安装 0.3.0
 
+In an existing DeepSeek Harness 0.2.2-rc.5 installation on Windows, use this pinned source for the **seven-tool** version. Review the install confirmation, then enable the plugin in the same profile. This does not require the community directory.
+
+```powershell
+dsh.cmd plugin --profile web add "https://github.com/outsmall/dsh-plugin-xc-compliance.git#32efb3958548f95b24e1b9a31061980fda38b5e7"
+```
+
+Windows 新安装七工具版请用上面固定提交，核对源码后在同一配置中启用。下方的 0.2.0 命令仅用于旧版复现。
+
 [MiniMax Code connection guide](docs/minimax-code.md)
 
 For the seven-tool version, use the [optional custom index](#optional-dsh-custom-index), select 0.3.0, review the pinned source and enable the plugin in your chosen profile. The older Windows commands below reproduce the legacy 0.2.0 installation. Check the tool activity for a successful call; a listed tool alone does not prove model selection.
@@ -277,7 +285,9 @@ Both URLs exposed seven tools in the Copilot CLI SDK. Explicit checklist and leg
 
 **Windows 用户**　如果客户端支持远程 MCP，建议先用上方独立研究地址。使用 Harness 0.2.2-rc.5 时，请先在独立测试环境安装。看到两个工具后，还要确认能打开新会话。
 
-Requires Node.js >=24.9 and DeepSeek Harness 0.2.2-rc.5. Install the [dsh.pub catalog plugin](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) with the following command. We verified this pinned installation in an isolated Windows web profile.
+### Legacy 0.2.0: two research tools only
+
+These pinned commands reproduce **0.2.0**, not 0.3.0. For the seven-tool installation, use the pinned native command above. The [dsh.pub community listing](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) is a separate listing.
 
     npx dshpub@0.1.2 add outsmall/dsh-plugin-xc-compliance --ref 23d43bd55ee06b27ea86299817eb1f3d1e842848 --profile web
 
@@ -655,7 +665,7 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
 
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
-This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic and pins a later docs/index commit; the plugin runtime files did not change between those commits. Directory inclusion is not a DSH endorsement.
+This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic. Its legacy pinned install commands above are not interchangeable with the seven-tool version. Directory inclusion is not a DSH endorsement.
 
 ## R7 check
 
