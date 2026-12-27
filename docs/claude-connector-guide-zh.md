@@ -1,0 +1,33 @@
+# 免费欧盟产品合规检查
+
+**霄楚合规**
+
+准备将商品销往欧洲？用简短的产品描述初查可能适用的法规和资料缺口。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件。
+
+## 在 Claude 中连接
+
+按 [Anthropic 的远程连接器说明](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)添加以下地址，并在当前对话启用：
+
+```
+https://xiaochucompliance.com/mcp/combined?lang=zh
+```
+
+可用性取决于 Claude 套餐及工作区设置。旧研究地址 `https://agent.xiaochucompliance.com/agent-tools/mcp` 保留，仅提供法规和通报检索。需要初筛等功能时添加统一地址即可。
+
+## 可以询问什么
+
+- `assess_product_intake` — 根据已提供事实初筛可能适用的法规及资料缺口。
+- `get_product_categories` — 查看产品分类。
+- `get_service_info` — 查询公开服务信息。
+- `get_document_checklist` — 查看标准申请资料清单。
+- `get_annual_budget` — 查询年度参考价或产品系列计费规则。
+- `search_legal_sources` — 检索收录的官方法规和指南原文。
+- `search_risk_cases` — 检索历史公开安全通报。
+
+试问：“我准备把充电台灯卖到德国，可能涉及哪些欧盟法规？哪些信息会改变判断，为什么？”
+
+确认 Claude 实际调用了对应工具。结果仅供预审，不能替代正式合规评估或产品批准。请核对官方来源及适用日期，不要提交敏感资料。
+
+## 隐私与帮助
+
+服务会接收查询及必要筛选条件。运行日志可能包含 IP、时间、接口路径和状态。参见[隐私政策](https://agent.xiaochucompliance.com/legal/privacy)和[数据管理](https://agent.xiaochucompliance.com/legal/data-management)。联系 [support@xiaochucompliance.com](mailto:support@xiaochucompliance.com)。

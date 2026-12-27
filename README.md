@@ -434,7 +434,7 @@ For a first check, try “My report lists A, my packaging lists B, and my online
 
 The Skill is instruction text; it does not connect tools by itself. Connect the XC Compliance MCP server in your client to enable source retrieval. Frozen evidence does not verify current law, certify products or approve market access.
 
-For setup in Claude, see the [Claude remote connector guide](docs/claude-connector-guide.md). It covers custom MCP setup and the connector's evidence and privacy limits.
+For setup in Claude, see the [English guide](docs/claude-connector-guide.md) or [中文指南](docs/claude-connector-guide-zh.md). The guides cover the seven-tool combined endpoint, the existing research-only endpoint, and privacy limits.
 
 ## Kimi package in this repository
 
