@@ -102,7 +102,9 @@ Check that **one notice** identifies both the product and the hazard. For exampl
 2. Identify each SKU separately, even when several variants count as one family. Submit private materials only in the [customer workspace](https://xiaochucompliance.com/app?lang=en).
 3. Confirm the covered products and written mandate before using the representative’s details. A fee estimate does not appoint a representative.
 
-**For connected assistants:** Use `get_annual_budget` for the current estimate and counting rule. Use `get_document_checklist` for application materials. Both accept a language code alone. Do not send the seller’s identity or files.
+For formal plans, Standard, Pro and Pro Max include guidance for customers to draft their own documents and human review of 3, 10 and 20 drafts per service term respectively. Pro Max also includes preparation of complete technical documentation for one product family. Confirm scope before ordering.
+
+**For connected assistants:** Use `get_annual_budget` for the current estimate and counting rule. Use `get_document_checklist` for application materials. For the public combined endpoint, select the language in the URL (`?lang=en` or `?lang=zh`) and call these tools with `{}`. If a host exposes a language argument, follow its displayed schema. Do not send the seller’s identity or files.
 
 ## 欧代一年多少钱？同款商品在多个平台销售怎么办？
 
@@ -111,6 +113,8 @@ Check that **one notice** identifies both the product and the hazard. For exampl
 1. 先核实已有欧盟进口商是否负责这款商品。需要委托欧代时，先看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。
 2. 同系列可以合并计费，每个 SKU 仍需分别登记。私密材料只在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交。
 3. 确认委托范围，等书面委托生效后再使用欧代信息。查询费用不会自动办理委托。
+
+正式套餐的标准版、Pro 和 Pro Max 分别含每服务期 3、10、20 份客户自行起草文件的 AI 指导及人工复核。Pro Max 另含 1 个产品系列的整套技术文档编制。办理前需确认服务范围。
 
 ## Check file formats before you upload · 先查文件能不能交
 
