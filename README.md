@@ -460,11 +460,11 @@ Kimi Work 0.2.20 · SHA-256 `9ee1495525141cd249f5f3a0dfb71651e2b6073b565b9e3f2b9
 
 </details>
 
-The separate [Kimi setup guide](kimi/INSTALL.txt) covers the Kimi Work personal-plugin import and an optional, tested Kimi Code CLI 2.9.1 MCP configuration. For GitHub import, use the [Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4). Its root contains `kimi.plugin.json`. Do not import the default branch. It uses the dedicated `/agent-tools/mcp/kimi` endpoint, not the DeepSeek endpoint above. We installed the public 0.2.22 ZIP in an isolated Kimi Work runtime. After restart, the Skill loaded and the service listed two research tools. This check did not test desktop import or automatic tool selection.
+For Kimi Work 0.2.23, follow the [English guide](docs/kimi-work-en.md) or [中文指南](docs/kimi-work-zh.md). The [Kimi Code guide](docs/kimi-code-combined.md) is for a separate client. The [0.2.22 snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4) and its setup file are retained for legacy installations.
 
-**Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
+**Skill visible but no results in Kimi Work?** Check the installed version and whether its MCP service is connected. Version 0.2.23 uses https://xiaochucompliance.com/mcp/combined?lang=zh and exposes seven read-only tools. Inspect the tool activity for the actual call. The older 0.2.22 plugin uses https://agent.xiaochucompliance.com/agent-tools/mcp/kimi for two research tools; use the version-specific guide before changing a connection.
 
-**Kimi 升级后能看到技能，却查不到资料？** 插件和检索服务可以分别关闭。升级会保留原来的服务设置。请先核对服务地址为 `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`。如果此前已关闭该服务，且现在需要查询，请在客户端允许的情况下重新启用它，再打开新会话。确认有 `search_legal_sources` 和 `search_risk_cases` 两个工具，并检查实际调用记录。没有调用记录时，无法确认检索已执行，无需重复安装。
+**Kimi Work 能看到技能，却查不到资料？** 请核对安装版本及 MCP 连接状态。0.2.23 使用 https://xiaochucompliance.com/mcp/combined?lang=zh，提供七项只读工具。请查看实际调用记录。0.2.22 旧版通过 https://agent.xiaochucompliance.com/agent-tools/mcp/kimi 提供两项研究工具；修改连接前先看对应版本指南。
 
 ## DeepSeek Harness precheck
 
@@ -657,7 +657,7 @@ In a Chinese test with a fictional backpack, the assistant asked about power, th
 
 ## Verify
 
-After enabling the two tools in DeepSeek Harness or Kimi, try this read-only check without uploading files.
+After enabling DeepSeek Harness or Kimi Work, use these two research tools for a read-only check without uploading files. Kimi Work 0.2.23 also provides five other tools; see the version-specific guide.
 
 > Use search_legal_sources with the exact query `Regulation (EU) 2023/988 Article 5` and search_risk_cases with `Safety Gate 0988/07`. For each lookup, give the article or notification number and the official link returned by the tool. Flag any failed lookup. Explain the limits of these frozen records.
 
