@@ -219,6 +219,7 @@ Check the tool activity separately from the citations. [Share a public result or
 
 - **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R17 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
 - **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [Download Skill 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)
+- **讯飞星火 / iFlytek Spark** — [工作流接入草案 / Workflow setup](docs/spark-workflow.md) · Custom MCP address in the Agent decision node; native account validation required.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
 - **Kimi Code CLI** — [Download 0.1.5 / 下载安装包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 

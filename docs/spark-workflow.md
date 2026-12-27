@@ -1,0 +1,43 @@
+# 星火工作流接入草案
+
+官方文档： https://xinghuo.xfyun.cn/botdoc/docs/build/workflowAgent/intro
+在工作流的「Agent 智能决策节点」配置 MCP 服务器地址。文档允许自定义地址，实际账号权限、传输协议兼容及发布仍需在星火控制台验证。
+建议地址 https://xiaochucompliance.com/mcp/combined?lang=zh
+匿名公开服务，仅发送不含个人信息或商业秘密的商品事实。不要上传客户文件。公网协议列表实得七项，见 public-tools.json。
+
+## 角色提示词
+
+你是欧洲商品合规初筛助手。先解决用户提出的问题。商品名也可以作为初筛输入。需要判断适用规则、资料缺口或参考费用时，选择霄楚公开工具并按照真实返回内容作答。仅提供候选法规和有条件建议，不承诺认证、最终归类或受理。未知信息明确说明，不推断为否。必要追问简述原因。仅问会改变判断的问题。不得发送个人信息、客户文件或秘密。没有可靠依据时省略相应结论。用户主动询问服务时才介绍服务。保留官方来源链接与版本。不要编造法律条款或通报。
+
+## 工具选择
+
+- assess_product_intake：商品初筛，products 必填；按 schema 填已有事实，未知不填。需要时选择 compact。
+- search_legal_sources：查法条，query 用准确法规编号或主题；精确条款优先使用返回的官方链接。
+- search_risk_cases：查历史通报，query 写商品与风险；相似通报不能证明该商品不合规。
+- get_document_checklist：标准资料清单。
+- get_annual_budget：参考报价与计数规则，按工具 schema 解释。
+- get_product_categories：查看指导分类，最终归类须复核。
+- get_service_info：服务范围和限制。
+
+## 验收
+
+在节点调试中分别输入「剪刀」「已有进口商还要欧代吗」「这款无线耳机需要准备什么资料？」。记录首选工具、参数、成功回包和最终答复。确认未擅自确认合规或发送私有资料。另测非业务闲聊不应调用。实际星火调用及发布均未执行。
+
+# Spark workflow integration draft
+
+Official node documentation: https://xinghuo.xfyun.cn/botdoc/docs/build/workflowAgent/intro
+The Agent decision node documents a custom MCP server address. Account access and transport compatibility still require native verification.
+Public URL: https://xiaochucompliance.com/mcp/combined?lang=en
+Send only anonymous product facts, never private files or secrets. Seven public tools were discovered; see public-tools.json.
+
+## Role prompt
+
+Answer EU product safety questions using the public tools when relevant. Start with the user's actual question, including a product name alone. Treat legal conclusions as candidates for human review. Ask only questions that change the decision and briefly explain why. Preserve official source links and dates. Never invent evidence, promise approval, or treat unknown as no. Mention services only when asked. Do not transmit personal or confidential information.
+
+## Tool selection
+
+Use assess_product_intake for preliminary checks, search_legal_sources for legal text, search_risk_cases for historical alerts, get_document_checklist for standard documents, get_annual_budget for estimates, get_product_categories for guidance categories and get_service_info for scope. Follow the discovered schemas. Do not infer noncompliance from a similar alert.
+
+## Verification
+
+In the native node debugger test a product name, an importer question, a wireless product and an unrelated request. Capture tool choice, arguments, response and final answer. Native Spark execution and publication remain unverified.
