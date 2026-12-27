@@ -21,6 +21,20 @@
 
 已有霄楚连接的项目可继续沿用，不要再叠加新连接。已有其他服务时，请保留原文件，只将 `xc-combined` 合入 `mcpServers`。只需要研究查询时，按下方方法保留两项研究工具即可。
 
+### 七项工具怎么选
+
+| 想做什么 | 工具 |
+| --- | --- |
+| 只有品名，先查可能用途、材质和适用问题 | `assess_product_intake` |
+| 查产品分类选项 | `get_product_categories` |
+| 查法规原文和来源 | `search_legal_sources` |
+| 查历史安全通报 | `search_risk_cases` |
+| 查欧代申请资料清单 | `get_document_checklist` |
+| 查年度费用估算或产品系列计数 | `get_annual_budget` |
+| 查服务范围和介绍 | `get_service_info` |
+
+只调用当前问题需要的工具。工具名可能带客户端前缀；连接成功不代表每次回答都会调用。资料不足时先说明需要补充什么和原因。
+
 ## 1. 按需求下载
 
 - [千问办公技能 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。
@@ -74,6 +88,22 @@
 只分享您同意提供的公开事实，不提供个人信息、内部编号或客户文件。初筛用于发现证据缺口，不代表获批。
 
 ## Qwen Work · Free EU Product Compliance Check
+
+### Choosing among the seven tools
+
+| Need | Tool |
+| --- | --- |
+| Check possible uses, materials and compliance questions from a product name | `assess_product_intake` |
+| Explore product category options | `get_product_categories` |
+| Find legal passages and sources | `search_legal_sources` |
+| Find historical safety alerts | `search_risk_cases` |
+| Check the representative application document list | `get_document_checklist` |
+| Estimate annual fees or check product-family counting | `get_annual_budget` |
+| Check the service scope | `get_service_info` |
+
+Use only the tools relevant to the question. The client may prefix tool names. A connected server does not guarantee a tool call in every answer. Explain why any missing detail matters.
+
+
 
 [Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
 
