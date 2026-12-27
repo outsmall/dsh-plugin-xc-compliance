@@ -16,6 +16,10 @@ claude plugin list --json
 
 Check that the plugin is enabled and `xiaochu-combined` appears in the MCP list. The plugin also includes the local GPSR spreadsheet tool pinned to `gpsr-mcp@0.3.6`. If the combined connector is already available, avoid adding a duplicate. Claude Code may require a separate account and usage charges.
 
+## Claude directory
+
+Search for **Free EU Product Compliance Check** by **XIAOCHU COMPLIANCE** in Claude’s connector directory. Open the listing and follow the connection options available to your account. Automatic connection is not supported; if needed, use the manual setup below.
+
 ## Connect in Claude
 
 Follow [Anthropic's remote connector instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). For the combined read-only service, enter this URL:
