@@ -20,6 +20,10 @@ Check that the plugin is enabled and `xiaochu-combined` appears in the MCP list.
 
 Search for **Free EU Product Compliance Check** by **XIAOCHU COMPLIANCE** in Claude’s connector directory. Open the listing and follow the connection options available to your account. Automatic connection is not supported; if needed, use the manual setup below.
 
+## Check fees and appointment steps without connecting Claude
+
+Read [Xiaochu?s public EU representative guide](https://xiaochucompliance.com/guides/eu-representative?lang=en#appointment) for what to confirm before signing, or [check current fees and eligibility](https://xiaochucompliance.com/plans?lang=en). You can read both without signing in, submitting details or contacting anyone. Check which products and tasks the written mandate covers before using the representative?s details. Neither an estimate nor a free precheck appoints a representative.
+
 ## Connect in Claude
 
 Follow [Anthropic's remote connector instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). For the combined read-only service, enter this URL:
