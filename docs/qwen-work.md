@@ -6,7 +6,9 @@
 
 也可在[官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)核对单连接服务。目录链接用于核对，仍按下方配置连接。
 
-如果项目没有 MCP 配置，[下载单连接配置](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/docs/qwen-combined.mcp.json)，保存到项目根目录并命名为 `.mcp.json`。也可以复制下方配置。重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
+如果项目没有 MCP 配置，[下载单连接配置](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/46ccdd09c1b855927e77e7a8745bbd38534d4eca/docs/qwen-combined.mcp.json)，保存到项目根目录并命名为 `.mcp.json`。也可以复制下方配置。重新打开项目，检查 `xc-combined` 是否已连接。这个连接提供商品初筛、法规和历史通报查询等七项工具。设置好后可直接跳到第 3 步试问。
+
+官网的“下载配套检索配置”只用于法规与历史通报检索（两项工具）。需要商品初筛时，请选上面的七工具单连接，不要同时安装两套需求重叠的配置。
 
 ```json
 {
@@ -108,6 +110,8 @@ Use only the tools relevant to the question. The client may prefix tool names. A
 [Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
 
 For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
+
+The website download labeled **Download retrieval configuration** provides two research tools only (EU legal sources and historical safety alerts). For a product precheck, use the seven-tool connection below. Choose one setup; do not add duplicate tools.
 
 **New project with no MCP configuration?** Save this as `.mcp.json` in the project folder. Reopen the project and check that `xc-combined` is connected. This single connection offers seven tools, including product checks, legal sources and Safety Gate alerts.
 
