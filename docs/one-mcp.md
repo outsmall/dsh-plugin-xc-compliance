@@ -10,6 +10,8 @@ If you see only two research tools in a directory, verify the [official GPSR MCP
 
 [VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
 
+The two language files use the same server ID, so choose one; do not merge both. Review the URL before saving in a workspace you already trust. In your intended chat session, use `MCP: List Servers` to check the connection; if it is unavailable, check your session and organization policy rather than broadening trust.
+
 Already using a research or precheck connection? Keep it if it meets your needs. The combined connection exposes all seven tools. Try it in a fresh project first. Keep separate connections for narrower permissions. Tool names may have a different prefix, so check any automation before switching.
 
 > I’m buying cotton pencil cases for adults to sell in Germany. What should I ask the supplier before ordering? You can send just these public facts for a free product check. Explain why you need any extra details.
@@ -29,6 +31,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 如果目录只显示两项检索工具，请核对 [GPSR MCP 官方目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)，初筛请用上方统一地址。这个远程服务不是本地表格检查工具 `gpsr-mcp`。
 
 [VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
+
+中英文示例使用同一服务器 ID，请二选一，不要合并两份。先核对地址，再保存到已信任的工作区。在目标会话使用 `MCP: List Servers` 核查连接；如无法使用，先检查会话和组织策略，不要扩大信任范围。
 
 现有连接能用就保留。统一连接开放七项工具，若只需其中一部分，请沿用原来的独立连接。建议在新项目试用，避免同一工具重复出现。已有自动化还需核对工具名前缀。
 
