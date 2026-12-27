@@ -1,5 +1,7 @@
 ### Install 0.3.0 · 安装 0.3.0
 
+[MiniMax Code connection guide](docs/minimax-code.md)
+
 For the seven-tool version, use the [optional custom index](#optional-dsh-custom-index), select 0.3.0, review the pinned source and enable the plugin in your chosen profile. The older Windows commands below reproduce the legacy 0.2.0 installation. Check the tool activity for a successful call; a listed tool alone does not prove model selection.
 
 七工具版请使用[自定义索引](#optional-dsh-custom-index)，选择 0.3.0，核对固定源码后在目标配置中启用。下方旧版 Windows 命令用于复现 0.2.0。请在工具记录中确认实际调用成功。
