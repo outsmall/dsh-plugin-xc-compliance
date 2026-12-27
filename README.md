@@ -231,7 +231,7 @@ Check the tool activity separately from the citations. [Share a public result or
 - **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [Download Skill 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)
 - **讯飞星火 / iFlytek Spark** — [工作流接入草案 / Workflow setup](docs/spark-workflow.md) · Custom MCP address in the Agent decision node; native account validation required.
 - **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
-- **Kimi Code CLI** — [Download 0.1.5 / 下载安装包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
+- **Kimi Code CLI** — [Seven-tool setup / 七工具接入](docs/kimi-code-combined.md) | [Legacy two-tool ZIP 0.1.5 / 旧版两工具包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
 ### GitHub Copilot in VS Code and CLI
 
@@ -577,6 +577,10 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 在 0.2.2-rc.5 中已核对临时配置及恢复结果。隔离 SDK 会话识别到 2 个研究工具和 5 个服务工具。模型是否主动调用仍需看实际对话记录。
 
 ## Kimi Code CLI precheck
+
+**New setup:** [Connect all seven tools once](docs/kimi-code-combined.md) using the configuration that matches your language. The legacy ZIP below starts with two research tools and has a separate optional precheck.
+
+**新建配置：** [选择同语七工具单连接](docs/kimi-code-combined.md)。下方旧包默认只有两项研究工具，初筛需另接。
 
 [Download Kimi Code 0.1.5 ZIP / 下载 Kimi Code 0.1.5](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip)
 
