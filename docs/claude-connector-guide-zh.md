@@ -18,6 +18,8 @@ claude plugin list --json
 
 确认插件已启用，MCP 列表中出现 `xiaochu-combined`。插件还包含固定为 `gpsr-mcp@0.3.6` 的本地 GPSR 表格工具。已连接统一服务时不要重复添加。Claude Code 可能需要单独登录，使用费用由平台决定。
 
+匿名表格核对请在记录中确认本地 `review_listing_fields` 成功返回；商品描述初筛请确认远程 `assess_product_intake` 成功返回，只提供您同意分享的公开信息。请勿向远程服务发送表格。初次使用时可能会下载本地工具包。
+
 ## Claude 目录
 
 在 Claude 连接器目录搜索 **Free EU Product Compliance Check**（提供方 **XIAOCHU COMPLIANCE**），打开条目并按账号可用的选项连接。目录不支持自动连接，需要时可按下方步骤手动连接。
