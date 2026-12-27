@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "xiaochu-eu-precheck": {
+      "type": "http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=zh"
+    }
+  }
+}

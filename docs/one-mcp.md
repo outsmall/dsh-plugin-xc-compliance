@@ -6,6 +6,8 @@ In an assistant that supports remote Streamable HTTP, add this URL once. No Xiao
 
 `https://xiaochucompliance.com/mcp/combined?lang=en`
 
+[VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
+
 Already using a research or precheck connection? Keep it if it meets your needs. The combined connection exposes all seven tools. Try it in a fresh project first. Keep separate connections for narrower permissions. Tool names may have a different prefix, so check any automation before switching.
 
 > I’m buying cotton pencil cases for adults to sell in Germany. What should I ask the supplier before ordering? You can send just these public facts for a free product check. Explain why you need any extra details.
@@ -21,6 +23,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 支持远程 Streamable HTTP 的助手，只添加一次以下地址即可。无需霄楚账号、密钥或文件。AI 平台可能单独收费。
 
 `https://xiaochucompliance.com/mcp/combined?lang=zh`
+
+[VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
 
 现有连接能用就保留。统一连接开放七项工具，若只需其中一部分，请沿用原来的独立连接。建议在新项目试用，避免同一工具重复出现。已有自动化还需核对工具名前缀。
 
