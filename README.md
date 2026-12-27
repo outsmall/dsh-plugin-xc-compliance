@@ -155,9 +155,9 @@ Use public product descriptions only. Keep personal details, private files and c
 
 ### Electrical product and adapter
 
-**Gemini CLI** · [Connect the free precheck](https://github.com/outsmall/xc-compliance-gemini-cli/blob/840dfe5377425501475019c47925230463f2e409/README.md#connect-a-remote-server) and try the two messages below. Already connected? Check for `xc-gpsr` before adding anything. The research extension provides the two evidence searches separately.
+**Gemini CLI** · [Connect the free precheck](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) and try the two messages below. Gemini CLI 1.0.11 already includes the seven tools, so do not add a second connection. If you use a research-only setup, add only the product-check connection when needed.
 
-**Gemini CLI 用户** · [接入免费初筛](https://github.com/outsmall/xc-compliance-gemini-cli/blob/840dfe5377425501475019c47925230463f2e409/README.md#connect-a-remote-server) 后，试试下面的两轮提问。已有 `xc-gpsr` 就不用重复添加。只安装法规检索扩展的用户还需单独接入初筛。
+**Gemini CLI 用户** · [接入免费初筛](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) 后，试试下面的两轮提问。Gemini CLI 1.0.11 已含七项工具，无需重复添加。只有检索连接时，有初筛需要再只添加初筛连接。
 
 **Which voltage belongs to which part?** With [DeepSeek Harness](#deepseek-harness-precheck) or [Kimi Code CLI](#kimi-code-cli-precheck), check that `assess_product_intake` is available. The research plugin alone cannot run this check. You can also [fill in the free form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
 
