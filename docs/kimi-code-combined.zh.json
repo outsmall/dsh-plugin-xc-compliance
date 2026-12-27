@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "xc-combined": {
+      "transport": "http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=zh",
+      "enabled": true,
+      "startupTimeoutMs": 20000,
+      "toolTimeoutMs": 20000
+    }
+  }
+}
