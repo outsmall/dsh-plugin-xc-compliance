@@ -30,3 +30,7 @@ Check the evidence and missing facts in the result. A historical alert does not 
 The public 0.2.23 package was installed in an isolated native Kimi Work kernel; its restarted session connected with seven tools. Desktop import and automatic model selection remain unverified. The [retained 0.2.22 package](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip) has two research tools.
 
 [简体中文指南](kimi-work-zh.md) · [Official Kimi plugin help](https://www.kimi.com/help/plugins-and-skills/create)
+
+## Help and optional feedback
+
+If a tool is missing, check the installed version, enabled plugin and MCP connection first. For a reproducible issue or a suggestion, use the [public issue tracker](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new), or contact [support](mailto:support@xiaochucompliance.com). Include the client version and a redacted example; never post customer data, credentials or private reports. Feedback is optional.
