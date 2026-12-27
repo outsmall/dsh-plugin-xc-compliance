@@ -56,7 +56,7 @@
 
 ## 3. 试问并核对结果
 
-> 成人帆布袋销往德国，仅装衣服，不用电、无电池。请用免费初筛检查下单前还缺什么。只允许把这几项公开事实发给霄楚初筛服务。请先说最重要的一项，追问时告诉我为什么。
+> 成人帆布袋销往德国，仅装衣服，不接触食品，不用电、无电池。请用免费初筛检查下单前还缺什么。只允许把这几项公开事实发给霄楚初筛服务。请先说最重要的一项，追问时告诉我为什么。
 
 成人使用、只装衣物、不接触食品、不用电。这些信息已说清楚，无需重复回答。如果助手又问是否用电，请让它把已知答案随商品一起传给初筛工具。
 
@@ -69,7 +69,7 @@
 {
   "products": [
     {
-      "name": "成人帆布袋销往德国，仅装衣服，不用电、无电池",
+      "name": "成人帆布袋销往德国，仅装衣服，不接触食品，不用电、无电池",
       "intake_answers": {
         "powered": "no",
         "children": "no",
@@ -153,11 +153,11 @@ If other services are configured, merge only the `xc-combined` entry into `mcpSe
 
 </details>
 
-**Before sharing product details**, check that both connections are available. If you only see the research tools, use the [web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or check the `xc-gpsr` connection.
+**Before sharing product details**, check that `xc-combined` is connected if you chose the single-connection setup, or that both entries are available if you chose the separate setup. If you only see the research tools, use the [web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or check the `xc-gpsr` connection.
 
 **Try one product**
 
-> I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries. You may share only those public facts with Xiaochu for a free precheck. What should I verify before ordering, and why?
+> I sell cotton bags for adults in Germany. They carry clothing only, never touch food, and have no electronics or batteries. You may share only those public facts with Xiaochu for a free precheck. What should I verify before ordering, and why?
 
 The bag is for adults, carries clothing only and needs no power. If the assistant asks about power again, ask it to include the known answers with the product details.
 
@@ -170,7 +170,7 @@ The bag is for adults, carries clothing only and needs no power. If the assistan
 {
   "products": [
     {
-      "name": "I sell cotton bags for adults in Germany. They carry clothing only and have no electronics or batteries.",
+      "name": "I sell cotton bags for adults in Germany. They carry clothing only, never touch food, and have no electronics or batteries.",
       "intake_answers": {
         "powered": "no",
         "children": "no",
