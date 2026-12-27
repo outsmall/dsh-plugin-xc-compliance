@@ -14,7 +14,7 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. In Ch
 
 ---
 
-## XC Compliance – GPSR
+## EU Product Compliance Check
 
 GPSR: EU Product Safety Checks
 
@@ -59,11 +59,11 @@ GPSR: EU Product Safety Checks
 
 如果看到“连接”，请先查看权限，同意后再连接。如果只打开了 ChatGPT 首页，或目录里找不到插件，可直接[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。在网页填写商品描述即可，无需登录或上传文件。
 
-连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **XC Compliance – GPSR** 标签。发送前确认标签还在。
+连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **EU Product Compliance Check** 标签。发送前确认标签还在。
 
 ### 2. 先试一句，不用上传文件
 
-> 请霄楚合规AI助手（XC Compliance – GPSR）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
+> 请霄楚合规AI助手（EU Product Compliance Check）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
 
 **手上只有照片，能先做什么？** 可以这样分工，清单本身没有指定由谁提供资料。
 
@@ -183,11 +183,11 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Just describe the product. No sign-in or file upload is required.
 
-Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **XC Compliance – GPSR** label is still in the message box before you send.
+Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **EU Product Compliance Check** label is still in the message box before you send.
 
 ### 2. Try one question without uploading a file
 
-> Please use XC Compliance – GPSR to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
+> Please use EU Product Compliance Check to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
 
 **Only have photos?** Here’s one way to split the work. The checklist leaves the division of tasks to you.
 

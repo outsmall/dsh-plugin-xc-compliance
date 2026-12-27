@@ -185,15 +185,15 @@ Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.6 
 
 ## Choose your client
 
-**[Open XC Compliance – GPSR in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide)
+**[Open EU Product Compliance Check in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide)
 
-Check product labels, test reports and past safety alerts. Once connected, start a chat from the plugin page. Keep the **XC Compliance – GPSR** label in the message box and try asking:
+Check product labels, test reports and past safety alerts. Once connected, start a chat from the plugin page. Keep the **EU Product Compliance Check** label in the message box and try asking:
 
 > I sell the same bag in three colours on two marketplaces. What documents do I need for EU representation? Will I pay separately for each colour or marketplace?
 
 **[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide)
 
-连接后点「在聊天中试用」，保留输入框里的 **XC Compliance – GPSR** 标签。可以直接问：
+连接后点「在聊天中试用」，保留输入框里的 **EU Product Compliance Check** 标签。可以直接问：
 
 > 同一款包有三种颜色，在两个平台销售。申请欧代要准备哪些资料？不同颜色和平台会重复收费吗？
 
