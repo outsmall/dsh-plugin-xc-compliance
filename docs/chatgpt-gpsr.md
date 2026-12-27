@@ -61,6 +61,8 @@ GPSR: EU Product Safety Checks
 
 连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **EU Product Compliance Check** 标签。发送前确认标签还在。
 
+连接后可直接描述商品和用途，询问可能适用的法规、还缺哪些信息，以及为什么需要确认。也可以查历史安全通报、法规原文、资料清单和年费估算。结果仅供预审，不能代替人工确认或正式委托。若当前聊天没有这些工具，请使用上面的官网免费检查。
+
 ### 2. 先试一句，不用上传文件
 
 > 请霄楚合规AI助手（EU Product Compliance Check）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
@@ -184,6 +186,8 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Just describe the product. No sign-in or file upload is required.
 
 Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **EU Product Compliance Check** label is still in the message box before you send.
+
+Describe the product and its intended use to ask which rules may apply, what information is missing and why it matters. You can also ask for historical safety alerts, legal excerpts, a document checklist or an annual estimate. Results are preliminary and do not appoint a representative. If these tools are unavailable in your chat, use the free web check above.
 
 ### 2. Try one question without uploading a file
 
