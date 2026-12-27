@@ -72,6 +72,12 @@ Use only public product facts with permission. Never send private documents or i
 
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
 
+## Verify the primary provision · 核对法规原文
+
+For a question about second-hand or refurbished goods, a search may return official guidance. If the answer needs the binding rule, check the cited regulation as well. For example, call `search_legal_sources` with `https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng Article 2(3)`. Identify the source as the original Official Journal text, check the applicable consolidated version and dates on EUR-Lex, and distinguish goods already repaired from goods clearly marked for repair before use. If the exact passage cannot be found, report the gap.
+
+问二手或翻新商品时，检索可能先返回官方指南。需要引用法律依据时，再核对法规原文。例如用 `search_legal_sources` 查询 `https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng Article 2(3)`。标明这是原始公报版本，在 EUR-Lex 核对适用的合并版本和日期，并区分已翻新商品与明确标示为使用前需维修的商品。找不到准确条文时说明缺口。
+
 ## Does the alert describe the risk you asked about?
 
 > Have USB chargers been recalled for electric shock? Show me what failed and link to the notice.
