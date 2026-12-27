@@ -1,3 +1,15 @@
+## 快速接入 / Quick setup
+
+1. 在星火工作流添加「Agent 智能决策节点」，在节点工具配置中选择添加自定义 MCP 服务器地址。填写 https://xiaochucompliance.com/mcp/combined?lang=zh 。
+2. 在节点角色提示词中使用下方提示词。调试时仅输入「剪刀」，检查是否选择 assess_product_intake、正确传入商品名称并返回可追溯的建议。
+3. 如需英文，使用 https://xiaochucompliance.com/mcp/combined?lang=en 。实际可用性取决于账号权限及节点传输兼容性，需在控制台确认。发布前检查工具返回和最终答复。
+
+1. Add an Agent decision node to the Spark workflow and configure a custom MCP server address using https://xiaochucompliance.com/mcp/combined?lang=en.
+2. Use the role prompt below. Test with a product name alone and check the tool selection, arguments and final answer.
+3. Verify account permissions and transport compatibility in the console before publishing.
+
+[Official node documentation](https://www.xfyun.cn/doc/spark/Agent03-%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.html)
+
 # 星火工作流接入草案
 
 官方文档： https://xinghuo.xfyun.cn/botdoc/docs/build/workflowAgent/intro
