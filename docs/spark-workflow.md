@@ -13,6 +13,7 @@
 # 星火工作流接入草案
 
 官方文档： https://xinghuo.xfyun.cn/botdoc/docs/build/workflowAgent/intro
+讯飞开发指南也说明可在节点填写其他平台的 MCP 服务器地址：https://www.xfyun.cn/doc/spark/Agent03-%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.html 。此处指工作流节点的外部连接，不代表已发布到星火目录；实际传输兼容性需在账号内验证。
 在工作流的「Agent 智能决策节点」配置 MCP 服务器地址。文档允许自定义地址，实际账号权限、传输协议兼容及发布仍需在星火控制台验证。
 建议地址 https://xiaochucompliance.com/mcp/combined?lang=zh
 匿名公开服务，仅发送不含个人信息或商业秘密的商品事实。不要上传客户文件。公网协议列表实得七项，见 public-tools.json。
