@@ -25,7 +25,7 @@ Inspect the tool activity for `assess_product_intake`. Other tools are available
 
 Check the evidence and missing facts in the result. A historical alert does not establish a defect in your product, and no match does not establish safety. Tools do not submit applications or certify products. Do not send customer data or confidential reports.
 
-[Document checklist](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en) · [Official MCP registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/0.1.5)
+[Document checklist](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en) · [Official MCP registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
 
 The public 0.2.23 package was installed in an isolated native Kimi Work kernel; its restarted session connected with seven tools. Desktop import and automatic model selection remain unverified. The [retained 0.2.22 package](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip) has two research tools.
 

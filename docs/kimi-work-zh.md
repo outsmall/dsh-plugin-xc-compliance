@@ -25,7 +25,7 @@
 
 核对实际返回的依据与缺项。历史通报不能证明自己的产品有同样问题；未命中也不能证明安全。工具不会提交申请或签发认证。不要发送客户资料或完整保密报告。
 
-[办理资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代报价](https://xiaochucompliance.com/plans?lang=zh) · [官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/0.1.5)
+[办理资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代报价](https://xiaochucompliance.com/plans?lang=zh) · [官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
 
 0.2.23 已在隔离 Kimi Work 原生内核从公开包安装，重启连接列表显示七项工具。桌面界面导入和模型自主选用尚未验证。[保留的 0.2.22 旧包](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)仅有两项研究工具。
 
