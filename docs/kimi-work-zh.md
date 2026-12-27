@@ -30,3 +30,7 @@
 0.2.23 已在隔离 Kimi Work 原生内核从公开包安装，重启连接列表显示七项工具。桌面界面导入和模型自主选用尚未验证。[保留的 0.2.22 旧包](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)仅有两项研究工具。
 
 [English guide](kimi-work-en.md) · [Kimi 官方插件说明](https://www.kimi.com/help/plugins-and-skills/create)
+
+## 帮助与自愿反馈
+
+工具缺失时，先检查安装版本、插件启用状态和 MCP 连接。可在[公开问题区](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new)提交可复现的问题或建议，也可联系[支持邮箱](mailto:support@xiaochucompliance.com)。请提供客户端版本和脱敏示例，勿公开客户资料、凭据或私人报告。反馈完全自愿。
