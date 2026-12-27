@@ -76,6 +76,12 @@ The demo flags three missing EU responsible person fields for `mug-01`: name, po
 
 **若提示第 1 行无效：** 优先另存为 CSV UTF-8，保留原匿名表头。UTF-16 原字节可能被拒；Windows 用户可使用原指南的 PowerShell `Get-Content -Raw` 先读取带 BOM 的文件再传给转换器。请将 `example.csv` 和 `convert.mjs` 保存在同一目录，无需上传表格。
 
+## Doubao: verified scope / 豆包接入状态
+
+The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the free web form above instead; do not send product details to a research-only connection.
+
+豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可使用上方免费网页；不要把商品资料发给仅用于检索的连接。
+
 ## Choose a tool · 按问题选择
 
 | Question · 需求 | Tool |
