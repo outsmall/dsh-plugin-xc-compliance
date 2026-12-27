@@ -50,7 +50,7 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
 
 ~~~sh
-npx -y gpsr-mcp@0.3.4 --demo
+npx -y gpsr-mcp@0.3.6 --demo
 ~~~
 
 **Already using DeepSeek CLI?** [Set up the standalone GPSR precheck (R7)](https://xiaochucompliance.com/agent-hub?lang=en#dshCliR4Title). Try “I only have photos of an adult backpack I want to sell in Spain. What safety information is missing?” Use a public description only. Your model provider may charge for usage.
@@ -174,7 +174,7 @@ Keep one product in `products`. In its `eu_electrical_objects`, give the monitor
 2. 在该文件夹打开 PowerShell，运行下面的命令。macOS 和 Linux 用户可用[对应命令](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)。
 
 ~~~powershell
-Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.4 --stdin
+Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.6 --stdin
 ~~~
 
 3. 先看 `missing`，再看 `review`。杯子 `mug-01` 缺欧盟责任人的名称、邮政地址和电子联系方式。购物袋 `bag-02` 的缺项列表为空，仍要核实厂家所在地。两款都要复核安全提示。缺项为空不代表合规通过。
