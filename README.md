@@ -217,13 +217,13 @@ Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.6 
 
 ## Choose your client
 
-**[Open EU Product Compliance Check in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide)
+**[Open EU Product Compliance Check in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide) | [No app or account: enter product details](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
 
 Check product labels, test reports and past safety alerts. Once connected, start a chat from the plugin page. Keep the **EU Product Compliance Check** label in the message box and try asking:
 
 > I sell the same bag in three colours on two marketplaces. What documents do I need for EU representation? Will I pay separately for each colour or marketplace?
 
-**[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide)
+**[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide) | [无需插件或登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
 
 连接后点「在聊天中试用」，保留输入框里的 **EU Product Compliance Check** 标签。可以直接问：
 
