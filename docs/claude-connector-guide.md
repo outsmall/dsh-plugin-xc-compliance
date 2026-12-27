@@ -4,6 +4,18 @@
 
 Planning to sell a product in Europe? Start with a short product description to identify possible safety rules and missing evidence. The [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) needs no account or file upload.
 
+## Claude Code
+
+The [public marketplace](https://github.com/outsmall/gpsr-mcp) includes `gpsr@xiaochu-gpsr` 1.0.4. In Claude Code, add the marketplace and install:
+
+```sh
+claude plugin marketplace add outsmall/gpsr-mcp
+claude plugin install gpsr@xiaochu-gpsr
+claude plugin list --json
+```
+
+Check that the plugin is enabled and `xiaochu-combined` appears in the MCP list. The plugin also includes the local GPSR spreadsheet tool pinned to `gpsr-mcp@0.3.6`. If the combined connector is already available, avoid adding a duplicate. Claude Code may require a separate account and usage charges.
+
 ## Connect in Claude
 
 Follow [Anthropic's remote connector instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). For the combined read-only service, enter this URL:
