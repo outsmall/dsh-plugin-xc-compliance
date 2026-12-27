@@ -2,6 +2,8 @@
 
 [中文](#zh) · [Check on the web instead](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) | [Enter product details without a file](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
 
+Manual entry skips the upload step; it does not run the check locally. Selecting Start analysis sends the public product details you enter for external processing. Leave out personal information and trade secrets.
+
 **Looking for a product safety checker link only?** Use the free web check above. A statement on a package about how a product is used or what it protects against is a product safety question, not a request to check packaging registration. Do not call a tool or submit product details if the user asks only for a link.
 
 In an assistant that supports remote Streamable HTTP, add this URL once. No Xiaochu account, API key or upload is needed. Your AI provider may charge for usage.
@@ -25,6 +27,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 ## 在自己的 AI 中检查商品
 
 [直接在网页上检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck) · [千问办公设置](qwen-work.md) | [不上传文件，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+
+手填可跳过上传，但不代表初筛在本机运行。点击「开始分析」后，填写的公开商品信息会交由外部服务处理。请勿填写个人信息或商业秘密。
 
 **只要商品安全检查网址？** 请用上方免费网页。包装上的商品用途或防护声明涉及商品安全，不等于用户要查包装登记。如果用户只要网址，不要调用工具或代提交商品资料。
 
