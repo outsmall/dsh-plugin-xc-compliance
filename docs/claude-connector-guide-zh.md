@@ -18,7 +18,7 @@ claude plugin list --json
 
 ## 在 Claude 中连接
 
-按 [Anthropic 的远程连接器说明](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)添加以下地址，并在当前对话启用：
+此公开只读端点如提示身份验证，请选择「无」，无需连接 OAuth 账号。按 [Anthropic 的远程连接器说明](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)添加以下地址，并在当前对话启用：
 
 ```
 https://xiaochucompliance.com/mcp/combined?lang=zh
