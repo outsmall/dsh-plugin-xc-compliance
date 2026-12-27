@@ -6,6 +6,8 @@ In an assistant that supports remote Streamable HTTP, add this URL once. No Xiao
 
 `https://xiaochucompliance.com/mcp/combined?lang=en`
 
+If you see only two research tools in a directory, verify the [official GPSR MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest). Use the combined address above for product checks. The remote server is not the local `gpsr-mcp` spreadsheet audit.
+
 [VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
 
 Already using a research or precheck connection? Keep it if it meets your needs. The combined connection exposes all seven tools. Try it in a fresh project first. Keep separate connections for narrower permissions. Tool names may have a different prefix, so check any automation before switching.
@@ -23,6 +25,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 支持远程 Streamable HTTP 的助手，只添加一次以下地址即可。无需霄楚账号、密钥或文件。AI 平台可能单独收费。
 
 `https://xiaochucompliance.com/mcp/combined?lang=zh`
+
+如果目录只显示两项检索工具，请核对 [GPSR MCP 官方目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)，初筛请用上方统一地址。这个远程服务不是本地表格检查工具 `gpsr-mcp`。
 
 [VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
 
