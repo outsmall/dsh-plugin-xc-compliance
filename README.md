@@ -438,11 +438,11 @@ For setup in Claude, see the [Claude remote connector guide](docs/claude-connect
 
 ## Kimi package in this repository
 
-**Kimi Work 0.2.22** includes two searches for EU rules and historical safety alerts. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
+**Kimi Work 0.2.23** connects seven read-only tools for product prechecks, EU rules, historical alerts, documents, fees and service information. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
 
-**Kimi Work 0.2.22** 提供法规和历史安全通报两项检索。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
+**Kimi Work 0.2.23** 提供商品初筛、法规、历史通报、资料、费用及服务等七项只读工具。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
 
-[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip)
+[Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.23 ZIP](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip)
 
 [GitHub release · Kimi Work 0.2.22 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)
 
