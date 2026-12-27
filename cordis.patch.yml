@@ -4,4 +4,4 @@
       disabled: true
       config:
         enabled: true
-        endpoint: https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek
+        endpoint: https://xiaochucompliance.com/mcp/combined?lang=en

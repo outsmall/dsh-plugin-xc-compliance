@@ -1,3 +1,7 @@
+## Version 0.3.0 · Seven-tool connection
+
+New installs use the combined read-only endpoint for product intake, category options, legal passages, historical safety alerts, document checklists, annual estimates and service information. Existing configurations that explicitly use the DeepSeek two-tool endpoint keep working. Use one endpoint at a time. Check `assess_product_intake` for product-name questions; choose other tools only when relevant. No tool certifies a product or submits an application. Model usage remains subject to your own provider's terms and charges.
+
 # Free EU Product Compliance Check
 
 **by Xiaochu Compliance**
