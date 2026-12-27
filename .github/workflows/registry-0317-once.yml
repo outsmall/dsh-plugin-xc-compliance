@@ -19,7 +19,7 @@ jobs:
           python3 - <<'PY'
           import hashlib,json,urllib.request,urllib.error
           b=open('registry-0317/server.json','rb').read()
-          assert hashlib.sha256(b).hexdigest()=='d1cebc8adc2e9116a5831dd6eabb5576c27cd7cebffe46cc0'
+          assert hashlib.sha256(b).hexdigest()=='d1cebc8adc2e9116a5831dd6eabb5576c27cd7ceb9ad2780ebdfdebcffe46cc0'
           base='https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/'
           with urllib.request.urlopen(base+'latest',timeout=25) as r:
             assert json.load(r)['server']['version']=='0.3.16'
