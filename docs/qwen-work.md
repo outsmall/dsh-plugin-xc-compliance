@@ -85,7 +85,7 @@
 
 </details>
 
-查看工具记录。商品初筛应有 `assess_product_intake` 的成功结果。仅出现 `search_legal_sources` 或 `search_risk_cases` 表示进行了研究查询。若只想索取网页链接，无需提供任何商品资料。
+发送商品信息前，请先确认工具列表有 `assess_product_intake`。经授权初筛后，查看该工具是否成功返回。仅出现 `search_legal_sources` 或 `search_risk_cases` 表示进行了研究查询。若只想索取网页链接，无需提供任何商品资料。
 
 只分享您同意提供的公开事实，不提供个人信息、内部编号或客户文件。初筛用于发现证据缺口，不代表获批。
 
@@ -186,6 +186,6 @@ The next question in this example asks about medical claims on the label or in a
 
 </details>
 
-Look for a successful `assess_product_intake` result. Research results alone do not establish that a precheck ran. This Skill cannot submit an application or certify a product.
+Before sending product details, check that the tool list includes `assess_product_intake`. Look for a successful `assess_product_intake` result after an authorized check. If the user asks only for the web link, give that link without sending product facts to a tool. Research results alone do not establish that a precheck ran. This Skill cannot submit an application or certify a product.
 
 Windows 2.3.4 隔离项目已验证技能升级、单连接与双连接。未验证模型自主选择或其他版本的界面路径。 / Tested in an isolated Windows 2.3.4 project for Skill upgrade and both connection options. Automatic model selection remains unverified.
