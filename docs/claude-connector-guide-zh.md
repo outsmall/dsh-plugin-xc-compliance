@@ -4,6 +4,8 @@
 
 准备将商品销往欧洲？用简短的产品描述初查可能适用的法规和资料缺口。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件。
 
+想先确认费用和办理步骤？可直接查阅[欧代办理指南](https://xiaochucompliance.com/guides/eu-representative?lang=zh#appointment)和[现行套餐与费用](https://xiaochucompliance.com/plans?lang=zh)，无需先连接 Claude、登录或提交商品资料。价格参考和初筛都不是正式委任；签署前请核对书面授权覆盖的商品与任务。
+
 ## Claude Code
 
 [公开市场](https://github.com/outsmall/gpsr-mcp)提供 `gpsr@xiaochu-gpsr` 1.0.4。在 Claude Code 中执行：
