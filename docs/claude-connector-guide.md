@@ -24,7 +24,7 @@ Follow [Anthropic's remote connector instructions](https://support.claude.com/en
 https://xiaochucompliance.com/mcp/combined?lang=en
 ```
 
-Enable the connector in the conversation. Availability depends on your Claude plan and workspace settings. The older research-only endpoint `https://agent.xiaochucompliance.com/agent-tools/mcp` remains available with just the two research tools below. If already using it, keep it for research or add the combined endpoint for the additional tools.
+For this public read-only endpoint, select No authentication if prompted. No OAuth account connection is required. Enable the connector in the conversation. Availability depends on your Claude plan and workspace settings. The older research-only endpoint `https://agent.xiaochucompliance.com/agent-tools/mcp` remains available with just the two research tools below. If already using it, keep it for research or add the combined endpoint for the additional tools.
 
 ## What you can ask
 
