@@ -60,6 +60,10 @@ The demo flags three missing EU responsible person fields for `mug-01`: name, po
 
 远程连接暂不可用，或手头已有商品表格时，可用上面的命令先试一条虚构商品。示例会提示欧盟责任人的名称、邮政地址和电子联系方式这三项缺失。下载安装包需要 Node.js 和 npm，检查在本机完成，无需 AI 账号，商品表格无需上传。[检查自己的 CSV](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally)。需要判断具体商品可能适用哪些法规时，使用远程初筛。
 
+**If a spreadsheet export fails at row 1:** Prefer CSV UTF-8 and keep the supplied anonymous headers. A UTF-16 file piped as raw bytes can be rejected. On Windows, the documented PowerShell `Get-Content -Raw` path reads a BOM-marked UTF-16 export before passing text to the converter. Keep `example.csv` next to `convert.mjs`. Do not upload the file.
+
+**若提示第 1 行无效：** 优先另存为 CSV UTF-8，保留原匿名表头。UTF-16 原字节可能被拒；Windows 用户可使用原指南的 PowerShell `Get-Content -Raw` 先读取带 BOM 的文件再传给转换器。请将 `example.csv` 和 `convert.mjs` 保存在同一目录，无需上传表格。
+
 ## Choose a tool · 按问题选择
 
 | Question · 需求 | Tool |
