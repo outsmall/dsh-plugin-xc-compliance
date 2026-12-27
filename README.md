@@ -598,9 +598,9 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 
 [Download Kimi Code 0.1.5 ZIP / 下载 Kimi Code 0.1.5](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip)
 
-**Check a product before ordering.** Unzip and open `INSTALL.txt`. Use `mcp.json` for two research tools. To check your own product, merge the `xc-gpsr` entry from `optional-precheck.json` into your existing connections. Share only public facts you approve. Confirm that `assess_product_intake` returned a result. A preliminary check does not certify your product.
+**Legacy 0.1.5 ZIP only ? check a product before ordering.** Unzip and open `INSTALL.txt`. Use `mcp.json` for two research tools. To check your own product, merge the `xc-gpsr` entry from `optional-precheck.json` into your existing connections. Share only public facts you approve. Confirm that `assess_product_intake` returned a result. A preliminary check does not certify your product.
 
-**下单前，先查商品还缺哪些资料。** 解压后打开 `INSTALL.txt`。只查法规和通报，用 `mcp.json`。想检查自己的商品，再从 `optional-precheck.json` 合并 `xc-gpsr`，保留已有连接。只提供您同意分享的公开信息。看到 `assess_product_intake` 成功返回结果，才算完成初筛。初筛不代表商品已获批准。
+**仅适用旧版 0.1.5 压缩包。** 解压后打开 `INSTALL.txt`。只查法规和通报，用 `mcp.json`。想检查自己的商品，再从 `optional-precheck.json` 合并 `xc-gpsr`，保留已有连接。只提供您同意分享的公开信息。看到 `assess_product_intake` 成功返回结果，才算完成初筛。初筛不代表商品已获批准。
 
 **Try it / 试问**
 
@@ -610,9 +610,9 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 
 Prefer the web? [Check a product](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with a description alone. No login or uploads required. / [直接在网页自查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，只需商品描述，免登录、免上传。
 
-**What am I missing before I sell in Germany?** For a product precheck, add the optional connection below. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. The example below returns results in Chinese. For English, change only the `xc-gpsr` URL to `https://xiaochucompliance.com/mcp?lang=en`. Keep just one `xc-gpsr` entry.
+**Legacy two-tool setup only.** Add the optional product-check connection below only if you kept the two-tool research connection and do not already use the seven-tool combined connection. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. The example below returns results in Chinese. For English, change only the `xc-gpsr` URL to `https://xiaochucompliance.com/mcp?lang=en`. Keep just one `xc-gpsr` entry.
 
-**卖到德国还缺哪些资料？** 可单独接入下方中文初筛。查法规和安全通报时，保留原有的 `xc-compliance`。这是 Kimi Code CLI 的配置，Kimi Work 用户请用[桌面版指南](docs/kimi-work-zh.md)。
+**仅适用旧两工具配置。** 只有研究工具、未用七工具联合连接时，才按需添加下方中文初筛。查法规和安全通报时，保留原有的 `xc-compliance`。这是 Kimi Code CLI 的配置，Kimi Work 用户请用[桌面版指南](docs/kimi-work-zh.md)。
 
 Back up `~/.kimi-code/mcp.json` or `$KIMI_CODE_HOME/mcp.json` if set. Merge only `xc-gpsr` under the existing `mcpServers` key. If the name exists, check the URL before editing. Leave the research URL and other entries intact.
 
