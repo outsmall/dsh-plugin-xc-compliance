@@ -98,6 +98,10 @@ The dedicated Doubao adapter has seven read-only tools at the server level. That
 | Annual estimate · 年费估算 | `get_annual_budget` |
 | Service scope · 服务范围 | `get_service_info` |
 
+**What you get from a product check.** `assess_product_intake` returns preliminary rule candidates and evidence gaps based on the public facts provided. Start with the first supported next step. If the result has no specific follow-up, explain the evidence gap rather than inventing missing facts or implying approval.
+
+**商品初筛会返回什么？** `assess_product_intake` 根据已提供的公开信息给出可能适用的法规和资料缺口。先说明有依据的第一个核对动作。如未返回具体追问，请说明证据缺口，不要猜测未知信息，也不要说成已批准。
+
 Use only public product facts with permission. Never send private documents or identifiers. Check the date of each legal snapshot. A similar alert does not establish a recall of your item.
 
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
