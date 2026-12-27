@@ -1,3 +1,9 @@
+### Install 0.3.0 · 安装 0.3.0
+
+For the seven-tool version, use the [optional custom index](#optional-dsh-custom-index), select 0.3.0, review the pinned source and enable the plugin in your chosen profile. The older Windows commands below reproduce the legacy 0.2.0 installation. Check the tool activity for a successful call; a listed tool alone does not prove model selection.
+
+七工具版请使用[自定义索引](#optional-dsh-custom-index)，选择 0.3.0，核对固定源码后在目标配置中启用。下方旧版 Windows 命令用于复现 0.2.0。请在工具记录中确认实际调用成功。
+
 ## Version 0.3.0 · Seven-tool connection
 
 New installs use the combined read-only endpoint for product intake, category options, legal passages, historical safety alerts, document checklists, annual estimates and service information. Existing configurations that explicitly use the DeepSeek two-tool endpoint keep working. Use one endpoint at a time. Check `assess_product_intake` for product-name questions; choose other tools only when relevant. No tool certifies a product or submits an application. Model usage remains subject to your own provider's terms and charges.
@@ -634,7 +640,7 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
 
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
-This author-maintained index pins version 0.2.0 to source commit `7c4a7c6eab71698f177006e743ecc3fa65e17d39`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic and pins a later docs/index commit; the plugin runtime files did not change between those commits. Directory inclusion is not a DSH endorsement.
+This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic and pins a later docs/index commit; the plugin runtime files did not change between those commits. Directory inclusion is not a DSH endorsement.
 
 ## R7 check
 
