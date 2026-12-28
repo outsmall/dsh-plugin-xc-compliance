@@ -263,7 +263,7 @@ Check the tool activity separately from the citations. [Share a public result or
 - **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [Download Skill 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
 - **豆包 / Doubao** ? [Backend and chat availability / 服务端与聊天可用性](docs/one-mcp.md#doubao-verified-scope--豆包接入状态) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
 - **讯飞星火 / iFlytek Spark** — [工作流接入草案 / Workflow setup](docs/spark-workflow.md) · Custom MCP address in the Agent decision node; native account validation required.
-- **Kimi Work** — [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Use the Kimi Work ZIP or the `kimi/` folder. Do not import the entire repository.
+- **Kimi Work** — [下载 0.2.23 七工具版 / Download the seven-tool ZIP](https://xiaochucompliance.com/agent-hub/download/kimi-work-plugin.zip) · [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Import the folder extracted from the ZIP. The repository’s `kimi/` folder is the legacy 0.2.22 build with two research tools. 请导入下载后解压出的文件夹。仓库的 `kimi/` 文件夹是旧版，仅含两项研究工具。
 - **Kimi Code CLI** — [Seven-tool setup / 七工具接入](docs/kimi-code-combined.md) | [Legacy two-tool ZIP 0.1.5 / 旧版两工具包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
 ### GitHub Copilot in VS Code and CLI
