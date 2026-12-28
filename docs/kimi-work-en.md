@@ -10,7 +10,7 @@ Before sourcing, designing or listing a product, check possible EU requirements,
 
 1. [Download Kimi Work 0.2.23](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip). Extract it and select the folder containing `kimi.plugin.json`. If your client supports URL import, use the same link.
 2. In Kimi desktop, open **Work → Plugins** and enable **免费欧盟产品合规检查**. If an older version is installed, check the version and use the available update or import option to avoid duplicates.
-3. Select the enabled plugin in a Work conversation and check the MCP connection. Kimi Code is a separate client; see its [setup guide](kimi-code-combined.md).
+3. In a new Work chat, type `/` and choose **免费欧盟产品合规检查** from the installed plugins. Check the MCP connection before sharing public product facts. This first try explicitly selects the plugin. See [Kimi’s plugin center instructions](https://www.kimi.com/help/kimi-work/plugin-center). Kimi Code is a separate client; see its [setup guide](kimi-code-combined.md).
 
 Kimi Work 0.2.23 connects to the Simplified Chinese endpoint. For a precheck in English, use the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or follow the English remote MCP setup in the [Kimi Code guide](kimi-code-combined.md).
 
