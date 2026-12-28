@@ -1,6 +1,6 @@
-**Free EU Product Compliance Check by Xiaochu Compliance** — Check potential EU product safety requirements before sourcing or designing. Explore GPSR, CE, RoHS, EMC, LVD and RED questions, missing evidence and next steps. [Try the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing in or uploading files. [Connect seven read-only MCP tools](docs/one-mcp.md) in a compatible AI client. A precheck does not certify a product.
+**GPSR Listing & Label Gap Check · Free EU Product Compliance Check by Xiaochu Compliance** — Check what your EU product listing or label may be missing, including product identification, responsible person details and safety warnings. Check potential EU product safety requirements before sourcing or designing. Explore GPSR, CE, RoHS, EMC, LVD and RED questions, missing evidence and next steps. [Try the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing in or uploading files. [Connect seven read-only MCP tools](docs/one-mcp.md) in a compatible AI client. A precheck does not certify a product.
 
-**免费欧盟产品合规检查 · 霄楚合规**　选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](docs/one-mcp.md#zh)。初筛不能代替正式合规认证。
+**GPSR 商品页与标签缺项检查｜免费欧盟产品合规检查 · 霄楚合规**　查看商品页或标签可能缺少哪些商品识别信息、欧盟责任人信息和安全警示。选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](docs/one-mcp.md#zh)。初筛不能代替正式合规认证。
 
 
 ### Questions to try · 有这些问题可以直接试
