@@ -38,6 +38,14 @@ For the seven-tool version, use the [optional custom index](#optional-dsh-custom
 
 七工具版请使用[自定义索引](#optional-dsh-custom-index)，选择 0.3.0，核对固定源码后在目标配置中启用。下方旧版 Windows 命令用于复现 0.2.0。请在工具记录中确认实际调用成功。
 
+**Upgraded but still see only legal sources and alerts?** Open the settings for the Xiaochu plugin in the same profile. Check its `endpoint` value. The legacy `/agent-tools/mcp/deepseek` address returns two tools. To use product checks, replace that value with `https://xiaochucompliance.com/mcp/combined?lang=en`, reopen the session and look for `assess_product_intake`. Use the existing plugin entry.
+
+**已升级但仍只有法规和通报？** 在同一配置中打开霄楚插件设置，核对 `endpoint`。旧地址 `/agent-tools/mcp/deepseek` 只提供两项工具。需要商品初筛时，把原地址改成 `https://xiaochucompliance.com/mcp/combined?lang=en`，重新打开会话并查看是否有 `assess_product_intake`。沿用原插件条目即可。
+
+**If a new chat fails with `deployment:persona-prefix`:** Keep your existing profile. You can still check your product in the [free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). In our Windows check with 0.3.0, an isolated fresh profile loaded all seven tools and three read-only calls succeeded. The existing profile still failed to start a chat.
+
+**新会话若报 `deployment:persona-prefix`：** 保留原配置，可先用[官网免费初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。Windows 实测中，0.3.0 在隔离新配置加载了七项工具，三次只读调用成功。原配置的新会话仍报错。
+
 ## Version 0.3.0 · Seven-tool connection
 
 New installs use the combined read-only endpoint for product intake, category options, legal passages, historical safety alerts, document checklists, annual estimates and service information. Existing configurations that explicitly use the DeepSeek two-tool endpoint keep working. Use one endpoint at a time. Check `assess_product_intake` for product-name questions; choose other tools only when relevant. No tool certifies a product or submits an application. Model usage remains subject to your own provider's terms and charges.
