@@ -108,6 +108,27 @@ The demo flags three missing EU responsible person fields for `mug-01`: name, po
 
 **若提示第 1 行无效：** 优先另存为 CSV UTF-8，保留原匿名表头。UTF-16 原字节可能被拒；Windows 用户可使用原指南的 PowerShell `Get-Content -Raw` 先读取带 BOM 的文件再传给转换器。请将 `example.csv` 和 `convert.mjs` 保存在同一目录，无需上传表格。
 
+### Local listing checks in VS Code · 在 VS Code 本地核对商品页字段
+
+For VS Code Copilot's native `.vscode/mcp.json`, merge this entry under `servers`. Keep existing entries. The TensorBlock profile may display `mcpServers` in its VS Code export; use the native format below. Use `--demo` separately in a terminal, never in the MCP launch arguments. [VS Code MCP settings](https://code.visualstudio.com/docs/agent-customization/mcp-servers).
+
+VS Code Copilot 原生 `.vscode/mcp.json` 请用 `servers`，保留已有项。TensorBlock 的 VS Code 导出如果显示 `mcpServers`，可用下方格式。`--demo` 另在终端运行，不放进 MCP 启动参数。此配置用于本地字段核对；查具体商品可能涉及的法规，用上文远程初筛。
+
+```json
+{
+  "servers": {
+    "xiaochu-local-listing": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "gpsr-mcp@0.3.6"
+      ]
+    }
+  }
+}
+```
+
 ## Doubao: verified scope / 豆包接入状态
 
 The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the free web form above instead; do not send product details to a research-only connection.
