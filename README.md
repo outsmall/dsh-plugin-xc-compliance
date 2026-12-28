@@ -760,6 +760,10 @@ To check your product before listing it in the EU, [open the free web form](http
 
 The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006-1f409c066892) has a public trial listing. Sign in to Xiaping before downloading the ZIP. If you want to check a product without signing in, use the free web form above. To look up regulations and alerts, add `https://agent.xiaochucompliance.com/agent-tools/mcp/coze` in an MCP-capable workspace and enable `search_legal_sources` and `search_risk_cases`. The public endpoint accepts read-only requests without an API key.
 
+If `search_risk_cases` returns `result_count: 0` or an empty `entities` list, say that the sources searched returned no matching historical alerts. A result for a different product or hazard needs its own explanation and source before it can be used as a comparison.
+
+如果 `search_risk_cases` 返回 `result_count: 0` 或 `entities` 为空，请说明本次检索的资料中未找到匹配的历史通报。其他商品或风险的案例只有在能说明可比之处并给出来源时，才适合用作参考。
+
 > 样例：德国站的灯串页面称可在室外使用，包装只写室内使用。网页和包装型号为 LC-01B，检测报告型号为 LC-01A。请查 GPSR 第 19 条和 Safety Gate 历史通报 0567/12，分别给出官方来源，并列出仍需供应商核实的事项。
 
 Check the [EUR-Lex regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng#art_19) and the [historical Safety Gate alert](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/27527). The SKU and model references in this example are fictional. See the [worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for a supplier follow-up checklist and the evidence still needed before making a listing decision.
