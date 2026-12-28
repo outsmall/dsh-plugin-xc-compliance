@@ -115,11 +115,11 @@ Use only the tools relevant to the question. The client may prefix tool names. A
 
 [Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
 
-For repeated use in Qwen Work, install the [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
+For repeated use in Qwen Work, connect the seven tools below. You can also install the optional [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
 
 The website download labeled **Download retrieval configuration** provides two research tools only (EU legal sources and historical safety alerts). For a product precheck, use the seven-tool connection below. Choose one setup; do not add duplicate tools.
 
-**New project with no MCP configuration?** Save this as `.mcp.json` in the project folder. Reopen the project and check that `xc-combined` is connected. This single connection offers seven tools, including product checks, legal sources and Safety Gate alerts.
+**New project with no MCP configuration?** [Download the English config](qwen-combined.en.mcp.json), or copy the JSON below. Save it as `.mcp.json` in the project folder. Reopen the project and check that `xc-combined` is connected. This single connection offers seven tools, including product checks, legal sources and Safety Gate alerts.
 
 ```json
 {
