@@ -131,9 +131,9 @@ VS Code Copilot 原生 `.vscode/mcp.json` 请用 `servers`，保留已有项。T
 
 ## Doubao: verified scope / 豆包接入状态
 
-The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the free web form above instead; do not send product details to a research-only connection.
+The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) to describe your product instead; do not send product details to a research-only connection.
 
-豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可使用上方免费网页；不要把商品资料发给仅用于检索的连接。
+豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可打开[免费网页直接填写商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)；不要把商品资料发给仅用于检索的连接。
 
 ## GPSR listing and label gap check · 商品页与标签缺项检查
 
