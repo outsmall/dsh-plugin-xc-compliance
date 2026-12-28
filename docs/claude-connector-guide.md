@@ -6,6 +6,8 @@
 
 Planning to sell a product in Europe? Start with a short product description to identify possible safety rules and missing evidence. The [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) needs no account or file upload.
 
+**Use it in Claude:** [Open Free EU Product Compliance Check in the Claude directory](https://claude.ai/directory/free-eu-product-compliance-check). Sign in to Claude to view the connector and its connection status. It offers seven read-only tools and needs no Xiaochu account. The web check above remains available without signing in.
+
 ## Claude Code
 
 The [public marketplace](https://github.com/outsmall/gpsr-mcp) includes `gpsr@xiaochu-gpsr` 1.0.4. In Claude Code, add the marketplace and install:
