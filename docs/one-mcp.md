@@ -16,6 +16,12 @@ If you see only two research tools in a directory, verify the [official GPSR MCP
 
 **For AI developers:** The [machine-readable service catalog](https://xiaochucompliance.com/.well-known/ai-catalog.json) links to our [MCP server card](https://xiaochucompliance.com/mcp/server-card). Read `remotes` in that card to find the combined Streamable HTTP endpoint, then use `tools/list` to discover the seven tools. The catalog also lists a separate A2A interface.
 
+**Cursor.** Add this entry to `.cursor/mcp.json` for your project or `~/.cursor/mcp.json` for your account. In an existing file, merge just `xiaochu-combined` into `mcpServers`. Find `assess_product_intake` in the chat tools, then ask what EU safety information your listing or label may be missing. [Cursor setup](https://cursor.com/guides/coding-agent-mcp).
+
+```json
+{"mcpServers":{"xiaochu-combined":{"url":"https://xiaochucompliance.com/mcp/combined?lang=en"}}}
+```
+
 **Copilot in VS Code.** In a Copilot chat, open **Chat: Open Customizations → MCP Servers → Add Server**, choose HTTP and enter the combined URL above. Choose **Global → Copilot Global** for your personal setup. You can also merge only our server entry from [Copilot JSON](copilot-combined.en.json) into `~/.copilot/mcp-config.json`, or use it as a workspace-root `.mcp.json`. Check that `assess_product_intake` appears in the session before trying a product question.
 
 [Editor-managed VS Code JSON](vscode-combined.en.json) still uses `.vscode/mcp.json`. Keep it for existing editor-managed setups. [Microsoft configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration).
@@ -139,6 +145,12 @@ VS Code 编辑器管理的 `.vscode/mcp.json` 使用下方 `servers` 格式。Co
     }
   }
 }
+```
+
+**Cursor。** 将下方配置加入项目的 `.cursor/mcp.json` 或个人的 `~/.cursor/mcp.json`。如已有配置文件，只把 `xiaochu-combined` 合并到 `mcpServers`。在聊天工具列表确认有 `assess_product_intake`，再试问商品页或标签还缺哪些欧盟安全信息。[Cursor 官方设置](https://cursor.com/guides/coding-agent-mcp)。
+
+```json
+{"mcpServers":{"xiaochu-combined":{"url":"https://xiaochucompliance.com/mcp/combined?lang=zh"}}}
 ```
 
 ## Doubao: verified scope / 豆包接入状态
