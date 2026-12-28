@@ -14,6 +14,23 @@ For hosts that support a remote Streamable HTTP MCP server, the public connectio
 
 The tools cover preliminary product screening, product categories, legal excerpts, historical safety alerts, document checklists, annual fee estimates and service scope. Try: “I plan to sell a rechargeable desk lamp in Germany. What should I check before ordering, and why?” Share only public product facts. Results are preliminary; have a qualified person review them. Your AI provider may charge for usage.
 
+### Add the seven-tool check to a project
+
+In a MiniMax Code build that supports [project MCP settings](https://github.com/MiniMax-AI/minimax-code/blob/main/packages/local-runtime-v2/docs/project-mcp.md), merge this entry into `.mcp.json` in the session's main project folder. Keep the other entries. Choose `lang=en` or `lang=zh` on this one connection. The server needs no credentials. Use `/mcp xc-compliance` to inspect its configuration and status.
+
+```json
+{
+  "mcpServers": {
+    "xc-compliance": {
+      "type": "http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=en"
+    }
+  }
+}
+```
+
+项目配置：支持项目级 MCP 的 MiniMax Code 可在会话主项目目录的 `.mcp.json` 合并以上条目，保留其他服务。简中将 URL 改为 `lang=zh`；用 `/mcp xc-compliance` 查看。当前仅按官方格式提供手工设置。0.8.8 隔离测试完成协议握手，未能创建会话，故未验证 MiniMax 客户端的工具加载或自主调用。也可先用上方免登录网页。
+
 ### Confirm the check actually ran
 
 Look for a successful `assess_product_intake` entry in the tool activity. A research result or a written answer alone does not confirm a product check. If no product check ran, use the free web check above or verify that the host exposes `assess_product_intake` before sharing any details. If you only want the web link, do not send product details to a tool.
