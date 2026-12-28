@@ -182,6 +182,8 @@ For formal plans, Standard, Pro and Pro Max include guidance for customers to dr
 
 **For connected assistants:** Use `get_annual_budget` for the current estimate and counting rule. Use `get_document_checklist` for application materials. For the public combined endpoint, select the language in the URL (`?lang=en` or `?lang=zh`) and call these tools with `{}`. If a host exposes a language argument, follow its displayed schema. Do not send the seller’s identity or files.
 
+**When a seller asks for the price only**, give the current `price_estimate` with the returned currency and term, and call it a standard reference estimate. Omit URLs when the seller asks for none. If the seller asks for a written quote, use `reviewed_quote.workspace_url` when returned and say staff will confirm the product scope.
+
 ## 欧代一年多少钱？同款商品在多个平台销售怎么办？
 
 霄楚标准套餐一年参考价为 **880 元**，同一签约企业可包含最多 100 个经确认的普通低风险产品系列。同系列的颜色、尺寸、型号和条码不同，或在多个店铺销售，都不重复计费。超出范围或风险待核的产品另行评估。[查看当前报价和适用条件](https://xiaochucompliance.com/plans?lang=zh)。
@@ -189,6 +191,9 @@ For formal plans, Standard, Pro and Pro Max include guidance for customers to dr
 1. 先核实已有欧盟进口商是否负责这款商品。需要委托欧代时，先看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。
 2. 同系列可以合并计费，每个 SKU 仍需分别登记。私密材料只在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交。
 3. 确认委托范围，等书面委托生效后再使用欧代信息。查询费用不会自动办理委托。
+
+**卖家只问价格时**，按 `price_estimate` 当前结果报金额、币种及期限，保留「标准参考价」。卖家明确不要链接时，只答价格。卖家主动要书面报价时，可给工具返回的 `reviewed_quote.workspace_url`，说明由工作人员核对产品范围。
+
 
 正式套餐的标准版、Pro 和 Pro Max 分别含每服务期 3、10、20 份客户自行起草文件的 AI 指导及人工复核。Pro Max 另含 1 个产品系列的整套技术文档编制。办理前需确认服务范围。
 
