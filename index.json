@@ -11,6 +11,9 @@
   "plugins": [
     {
       "name": "dsh-plugin-xc-compliance",
+      "metadata": {
+        "keywords": ["GPSR label checker","product packaging compliance","Safety Gate recalls","欧代费用","欧盟责任人","商品标签缺项","欧盟商品合规"]
+      },
       "title": {
         "en": "GPSR Listing & Label Gap Check – Free EU Product Compliance Check",
         "zh": "GPSR 商品页与标签缺项检查｜免费欧盟产品合规检查"
@@ -31,8 +34,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/outsmall/dsh-plugin-xc-compliance",
-            "commit": "7c4a7c6eab71698f177006e743ecc3fa65e17d39",
-            "path": "."
+            "commit": "7c4a7c6eab71698f177006e743ecc3fa65e17d39"
           }
         },
         {
@@ -41,8 +43,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/outsmall/dsh-plugin-xc-compliance",
-            "commit": "32efb3958548f95b24e1b9a31061980fda38b5e7",
-            "path": "."
+            "commit": "32efb3958548f95b24e1b9a31061980fda38b5e7"
           }
         }
       ]
