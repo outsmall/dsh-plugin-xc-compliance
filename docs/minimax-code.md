@@ -1,8 +1,10 @@
-# Free EU Product Compliance Check for MiniMax Code
+<a id="free-eu-product-compliance-check-for-minimax-code"></a>
+
+# GPSR Listing & Label Gap Check · Free EU Product Compliance Check for MiniMax Code
 
 **by Xiaochu Compliance**
 
-Preparing a product for Europe? Start with the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Describe the product, materials and intended use. No sign-in, file upload or plugin is needed for the web check.
+Preparing a product for Europe? Start with the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name and intended use. Add materials if known. No sign-in, file upload or plugin is needed for the web check.
 
 ## Plugin and MCP
 
@@ -18,7 +20,7 @@ Look for a successful `assess_product_intake` entry in the tool activity. A rese
 
 ## 中文
 
-[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)只需描述商品、材质和用途，无需登录、上传文件或安装插件。MiniMax 官方市场申请仍在审核，隔离环境识别成功不代表已上架。
+**GPSR 商品页与标签缺项检查。** [官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)填写商品名称和用途，材质按已知补充，无需登录、上传文件或安装插件。MiniMax 官方市场申请仍在审核，隔离环境识别成功不代表已上架。
 
 支持远程 Streamable HTTP 的宿主可连接 `https://xiaochucompliance.com/mcp/combined?lang=zh`。连接后先核实际工具列表，再询问适用法规、缺项原因、历史通报、资料清单或年费。只分享可公开的产品事实；初筛需要人工复核，AI 平台可能另行计费。
 
