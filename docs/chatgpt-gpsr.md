@@ -4,13 +4,13 @@
 
 **by Xiaochu Compliance**
 
-**Check before you buy stock or commit to a design.** For manual entry, give the product name and intended use. Add the materials if known to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
+**Check before you buy stock or commit to a design.** For manual entry, give the product name and intended use. Add the materials if known to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) without signing up, uploading files or installing a plugin.
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. In ChatGPT, ask about EU rules, Safety Gate alerts, application documents or annual fees. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
 
 **免费欧盟产品合规检查 · 霄楚合规**
 
-**选品前先查风险，研发时少走弯路。** 手填需提供商品名称和用途，材质按已知补充。了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+**选品前先查风险，研发时少走弯路。** 手填需提供商品名称和用途，材质按已知补充。了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)，无需注册、上传文件或安装插件。
 
 官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。在 ChatGPT 内可查法规、安全通报、申请资料清单和年费估算。AI 平台可能另行计费。初筛不能替代合规认证。
 
@@ -31,7 +31,7 @@ GPSR: EU Product Safety Checks
 **告诉助手您卖什么、怎么用、销往哪里。**  不用先上传完整报告。
 
 - **查缺项。** 对照商品页和包装文字，找出缺少的联系信息、型号和安全提示。
-- **查办理资料和费用。** 打开[欧代资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)和[报价页](https://xiaochucompliance.com/plans?lang=zh)，了解要准备哪些文件、每年多少钱，以及同款不同颜色、尺码和条码怎么计费。
+- **查办理资料和费用。** 打开[欧代资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)和[报价页](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)，了解要准备哪些文件、每年多少钱，以及同款不同颜色、尺码和条码怎么计费。
 - **找依据。** 查欧盟 GPSR 条文，看看同类产品曾因什么风险被通报。请核对产品和风险是否都相符。有官方链接时，可打开原文查看。
 - **知道下一步怎么做。** 拿到整改清单和可以直接发给供应商的问题。收到回复后，再核对哪些问题还没解决。
 
@@ -41,7 +41,7 @@ GPSR: EU Product Safety Checks
 
 为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
-按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
+按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
 [在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
 
@@ -59,7 +59,7 @@ GPSR: EU Product Safety Checks
 
 [在 ChatGPT 开始试用](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-如果看到“连接”，请先查看权限，同意后再连接。如果只打开了 ChatGPT 首页，或目录里找不到插件，可直接[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时请提供商品名称和用途，材质按已知补充，无需登录或上传文件。
+如果看到“连接”，请先查看权限，同意后再连接。如果只打开了 ChatGPT 首页，或目录里找不到插件，可直接[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)。手填时请提供商品名称和用途，材质按已知补充，无需登录或上传文件。
 
 连接后，点「在聊天中试用」，在普通对话里试查。实测临时聊天无法使用插件。发送商品信息前请查看连接提示；如不想使用已连接的对话，可在上方网页免费检查。如果输入框里已有示例问题，只替换问题文字，保留 **EU Product Compliance Check** 标签。发送前确认标签还在。
 
@@ -87,9 +87,9 @@ GPSR: EU Product Safety Checks
 
 想估算费用，可以问“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”查询清单和估算费用都不用提供商品编号或原始文件。
 
-需要人工审核的书面报价，可以问“我想申请欧代，请给我提交书面询价的入口。”再登录[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交拟办理的产品范围。聊天里的年费是参考估算，书面报价由工作人员审核。
+需要人工审核的书面报价，可以问“我想申请欧代，请给我提交书面询价的入口。”再登录[客户工作台](https://xiaochucompliance.com/app?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)提交拟办理的产品范围。聊天里的年费是参考估算，书面报价由工作人员审核。
 
-如果聊天里只能查法规和通报，可直接查看[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代费用](https://xiaochucompliance.com/plans?lang=zh)。
+如果聊天里只能查法规和通报，可直接查看[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)或[欧代费用](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)。
 
 只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
 
@@ -144,7 +144,7 @@ GPSR: EU Product Safety Checks
 
 为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。同一经营主体的同一系列，不因颜色、尺码、型号、条码或销售平台不同而重复收费。
 
-按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en)
+按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
 [在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
 
@@ -163,7 +163,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 **Describe your product, how it’s used and where you sell it.**  You can start without uploading a full report.
 
 - **Find gaps.**  Compare listing and packaging text for missing contact details, identifiers and warnings.
-- **Plan your application.** Open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) and [pricing page](https://xiaochucompliance.com/plans?lang=en) to see what to prepare, how much a year costs and how colours, sizes and barcodes affect the fee.
+- **Plan your application.** Open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) and [pricing page](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) to see what to prepare, how much a year costs and how colours, sizes and barcodes affect the fee.
 - **Check the evidence.** Look up EU GPSR provisions and past Safety Gate alerts. Check that both the product and the hazard match. Follow the official link when available.
 - **Get a checklist and a message for your supplier.**  Bring the reply back to see which questions are still open.
 
@@ -173,7 +173,7 @@ Start with one product, whether you manufacture it, export it or sell it through
 
 Includes up to 100 confirmed, eligible low-risk product families per contracting business. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
-Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
+Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
 [Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 
@@ -191,7 +191,7 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)
 
-If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). For manual entry, give the product name and intended use; add materials if known. No sign-in or file upload is required.
+If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck). For manual entry, give the product name and intended use; add materials if known. No sign-in or file upload is required.
 
 Once connected, start a regular chat from the plugin page. The plugin was unavailable in Temporary Chat in our test. Review the connection notice before sharing product details. If you prefer a check outside a connected chat, use the free web check above. If a sample question appears, replace just the question. Check that the **EU Product Compliance Check** label is still in the message box before you send.
 
@@ -219,9 +219,9 @@ To start in chat, ask “I sell cotton painting aprons for adults in France. Bas
 
 For a fee estimate, ask “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” You can get the checklist and estimate without sharing product codes or original documents.
 
-For a written quote, ask “I need EU representation. Where can I request a written quote?” Sign in to the [customer workspace](https://xiaochucompliance.com/app?lang=en) to send your proposed product scope for staff review. The annual figure in chat is a reference estimate.
+For a written quote, ask “I need EU representation. Where can I request a written quote?” Sign in to the [customer workspace](https://xiaochucompliance.com/app?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) to send your proposed product scope for staff review. The annual figure in chat is a reference estimate.
 
-If your chat only offers legal sources and safety alerts, open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [EU representative fees](https://xiaochucompliance.com/plans?lang=en).
+If your chat only offers legal sources and safety alerts, open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) or [EU representative fees](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing).
 
 A short description is enough to start. If you already have a specific concern, try a question like this.
 
@@ -276,7 +276,7 @@ In the sample, the mug is missing three EU responsible person contact fields. Fo
 
 Includes up to 100 confirmed, eligible low-risk product families per contracting business. For one business, a confirmed family counts once across marketplaces, regardless of colour, size, model or barcode.
 
-Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en)
+Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
 [Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 

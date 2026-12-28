@@ -14,7 +14,7 @@ Suppose you sell B12 for hot tea. The report names B10 and lists only stainless 
 
 **Ask first: Does the tea touch the underside of the lid or the seal when you tip the bottle?** That tells you which materials to check next. A missing reference leaves a question open. It does not prove the product failed.
 
-Try the [free product check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with a public description such as “Insulated steel bottle with a plastic lid and silicone seal for hot tea, sold in Germany.” No login or upload needed. The general check cannot validate a lab report or guarantee listing approval. Review [EU food contact guidance](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials_en) and check [German packaging obligations](https://www.verpackungsregister.org/en/) separately.
+Try the [free product check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) with a public description such as “Insulated steel bottle with a plastic lid and silicone seal for hot tea, sold in Germany.” No login or upload needed. The general check cannot validate a lab report or guarantee listing approval. Review [EU food contact guidance](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials_en) and check [German packaging obligations](https://www.verpackungsregister.org/en/) separately.
 
 <a id="zh"></a>
 
@@ -32,4 +32,4 @@ Try the [free product check](https://xiaochucompliance.com/agent-check?lang=en#o
 
 **先问一句，倒过来喝的时候，茶水会碰到杯盖内侧或密封圈吗？** 这能帮你判断接下来还要核对哪些材料。报告没写到的部分先标为待核实，不能据此认定商品不合格。
 
-打开[免费商品检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，输入“德国销售的不锈钢保温杯，塑料盖、硅胶密封圈，用来装热茶”即可。无需登录或上传报告。通用初筛不能鉴定报告或保证平台通过。涉及食品接触材料和德国包装的具体要求，还要分别核对[欧盟委员会指南](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials_en)和[德国包装登记机构说明](https://www.verpackungsregister.org/en/)。
+打开[免费商品检查](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)，输入“德国销售的不锈钢保温杯，塑料盖、硅胶密封圈，用来装热茶”即可。无需登录或上传报告。通用初筛不能鉴定报告或保证平台通过。涉及食品接触材料和德国包装的具体要求，还要分别核对[欧盟委员会指南](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials_en)和[德国包装登记机构说明](https://www.verpackungsregister.org/en/)。

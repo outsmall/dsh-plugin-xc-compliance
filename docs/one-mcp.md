@@ -1,6 +1,6 @@
 # Check a product with one MCP connection
 
-[中文](#zh) · [Check on the web instead](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) | [Enter product details without a file](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
+[中文](#zh) · [Check on the web instead](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) | [Enter product details without a file](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle)
 
 **Already use ChatGPT or Claude?** Follow the [ChatGPT trial guide](chatgpt-gpsr.md#en-guide) or the [Claude trial guide](claude-connector-guide.md). Open the published listing in your client, ask a question about your own public product details, then check the tool activity. Availability depends on your account. Use the web check above if you cannot connect.
 
@@ -52,7 +52,7 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 
 ## 在自己的 AI 中检查商品
 
-[直接在网页上检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck) · [千问办公设置](qwen-work.md) | [不上传文件，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+[直接在网页上检查](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) · [千问办公设置](qwen-work.md) | [不上传文件，直接手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle)
 
 **已经在用 ChatGPT 或 Claude？** 打开 [ChatGPT 试用指南](chatgpt-gpsr.md#cn-guide)或 [Claude 试用指南](claude-connector-guide-zh.md)，从已发布条目进入对话，用可公开的商品信息试问，再查看工具调用记录。能否在客户端连接取决于账号；连不上也可以直接用上方的免费网页。
 
@@ -155,18 +155,18 @@ VS Code 编辑器管理的 `.vscode/mcp.json` 使用下方 `servers` 格式。Co
 
 ## Doubao: verified scope / 豆包接入状态
 
-The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) to describe your product instead; do not send product details to a research-only connection.
+The dedicated Doubao adapter has seven read-only tools at the server level. That does not establish availability or automatic selection in Doubao chat. If the app does not expose the product-check tool, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle) to describe your product instead; do not send product details to a research-only connection.
 
-豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可打开[免费网页直接填写商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)；不要把商品资料发给仅用于检索的连接。
+豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可打开[免费网页直接填写商品](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle)；不要把商品资料发给仅用于检索的连接。
 
 ## GPSR listing and label gap check · 商品页与标签缺项检查
 
 - **Which listing fields are blank?** Run the [local CSV example](#check-a-csv-on-your-computer) to check fields such as the EU responsible person's name, postal address and electronic contact. A filled field can still be wrong.
-- **What should I check for this product before listing?** Start with a name and intended use in the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), or ask your connected assistant to run `assess_product_intake` using public product facts you approve.
+- **What should I check for this product before listing?** Start with a name and intended use in the [free web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck), or ask your connected assistant to run `assess_product_intake` using public product facts you approve.
 - **Do my listing, packaging and test report describe the same model?** See the [worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for an example of tracing a model mismatch and an indoor/outdoor conflict to the evidence a supplier can confirm.
 
 - **商品页哪些字段没填？** 先用[本地 CSV 示例](#local-csv-zh)查欧盟责任人名称、邮政地址和电子联系方式等缺项。字段填了也需要核对内容。
-- **这款商品上架前要重点核对什么？** 可在[免费网页初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)填写品名和用途，或让已连接的 AI 调用 `assess_product_intake`，只传您同意分享的公开商品信息。
+- **这款商品上架前要重点核对什么？** 可在[免费网页初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)填写品名和用途，或让已连接的 AI 调用 `assess_product_intake`，只传您同意分享的公开商品信息。
 - **商品页、包装和检测报告是同一个型号吗？** [SKU 证据缺口样例（英文）](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) 展示如何追查型号不一致和室内外用途冲突，再向供应商核对证据。
 
 ## Choose a tool · 按问题选择
@@ -221,10 +221,10 @@ Check that **one notice** identifies both the product and the hazard. For exampl
 
 ## GPSR EU responsible person service pricing and application steps
 
-**How much would I pay for a year if I sell the same product on several sites?** Xiaochu’s standard one-year estimate is **129 US Dollar** for one contracting business and up to 100 eligible low-risk product families. A confirmed family counts once across shops, colours, sizes, models and barcodes. Other risks and out-of-scope products require review. [Check current prices and eligibility](https://xiaochucompliance.com/plans?lang=en).
+**How much would I pay for a year if I sell the same product on several sites?** Xiaochu’s standard one-year estimate is **129 US Dollar** for one contracting business and up to 100 eligible low-risk product families. A confirmed family counts once across shops, colours, sizes, models and barcodes. Other risks and out-of-scope products require review. [Check current prices and eligibility](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing).
 
-1. Check whether an existing EU importer already covers your product. If you need representation, [review the documents](https://xiaochucompliance.com/guides/documents?lang=en).
-2. Identify each SKU separately, even when several variants count as one family. Submit private materials only in the [customer workspace](https://xiaochucompliance.com/app?lang=en).
+1. Check whether an existing EU importer already covers your product. If you need representation, [review the documents](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing).
+2. Identify each SKU separately, even when several variants count as one family. Submit private materials only in the [customer workspace](https://xiaochucompliance.com/app?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing).
 3. Confirm the covered products and written mandate before using the representative’s details. A fee estimate does not appoint a representative.
 
 For formal plans, Standard, Pro and Pro Max include guidance for customers to draft their own documents and human review of 3, 10 and 20 drafts per service term respectively. Pro Max also includes preparation of complete technical documentation for one product family. Confirm scope before ordering.
@@ -235,10 +235,10 @@ For formal plans, Standard, Pro and Pro Max include guidance for customers to dr
 
 ## 欧代一年多少钱？同款商品在多个平台销售怎么办？
 
-霄楚标准套餐一年参考价为 **880 元**，同一签约企业可包含最多 100 个经确认的普通低风险产品系列。同系列的颜色、尺寸、型号和条码不同，或在多个店铺销售，都不重复计费。超出范围或风险待核的产品另行评估。[查看当前报价和适用条件](https://xiaochucompliance.com/plans?lang=zh)。
+霄楚标准套餐一年参考价为 **880 元**，同一签约企业可包含最多 100 个经确认的普通低风险产品系列。同系列的颜色、尺寸、型号和条码不同，或在多个店铺销售，都不重复计费。超出范围或风险待核的产品另行评估。[查看当前报价和适用条件](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)。
 
-1. 先核实已有欧盟进口商是否负责这款商品。需要委托欧代时，先看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)。
-2. 同系列可以合并计费，每个 SKU 仍需分别登记。私密材料只在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交。
+1. 先核实已有欧盟进口商是否负责这款商品。需要委托欧代时，先看[办理资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)。
+2. 同系列可以合并计费，每个 SKU 仍需分别登记。私密材料只在[客户工作台](https://xiaochucompliance.com/app?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)提交。
 3. 确认委托范围，等书面委托生效后再使用欧代信息。查询费用不会自动办理委托。
 
 **卖家只问价格时**，按 `price_estimate` 当前结果报金额、币种及期限，保留「标准参考价」。卖家明确不要链接时，只答价格。卖家主动要书面报价时，可给工具返回的 `reviewed_quote.workspace_url`，说明由工作人员核对产品范围。
@@ -252,15 +252,15 @@ For formal plans, Standard, Pro and Pro Max include guidance for customers to dr
 
 > My supplier sent an Excel spec sheet and iPhone photos in HEIC. Can I use them for my EU representative application? How big can each file be?
 
-- **[Application workspace](https://xiaochucompliance.com/app?lang=en)** accepts XLSX and files up to 20 MB each. Save old XLS sheets as XLSX. Export HEIC photos to JPG or PNG and check that labels are legible. Keep the originals.
-- **[Free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck)** works with a public product description alone. Optional PDF or TXT files are limited to 2 MB each. Keep private documents out of this check.
+- **[Application workspace](https://xiaochucompliance.com/app?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)** accepts XLSX and files up to 20 MB each. Save old XLS sheets as XLSX. Export HEIC photos to JPG or PNG and check that labels are legible. Keep the originals.
+- **[Free web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)** works with a public product description alone. Optional PDF or TXT files are limited to 2 MB each. Keep private documents out of this check.
 
 **已经连好七项工具？** 新开对话即可提问。查格式无需再装项目技能，也不用发送文件或企业资料。
 
 > 我在准备欧代申请，工厂给的规格表是 Excel，包装照片是苹果手机拍的 HEIC。能直接传吗，单个文件最大多大？
 
-- **[正式申请工作台](https://xiaochucompliance.com/app?lang=zh)** 每份文件最多 20 MB。规格表支持 XLSX，旧版 XLS 请另存为 XLSX。HEIC 照片请导出为 JPG 或 PNG，检查标签是否清晰，并保留原件。
-- **[网页免费初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)** 只填公开商品信息就能查。选传文件仅支持 PDF 或 TXT，每份最多 2 MB。请勿上传私密资料。
+- **[正式申请工作台](https://xiaochucompliance.com/app?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)** 每份文件最多 20 MB。规格表支持 XLSX，旧版 XLS 请另存为 XLSX。HEIC 照片请导出为 JPG 或 PNG，检查标签是否清晰，并保留原件。
+- **[网页免费初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)** 只填公开商品信息就能查。选传文件仅支持 PDF 或 TXT，每份最多 2 MB。请勿上传私密资料。
 
 In a connected Copilot CLI test, the Chinese question triggered one `get_document_checklist` call. Check the application limits in that result and the separate upload rules on the web form.
 

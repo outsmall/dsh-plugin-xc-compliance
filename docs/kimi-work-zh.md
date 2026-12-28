@@ -4,7 +4,7 @@
 
 **霄楚合规 · Xiaochu Compliance**
 
-选品、研发或上架前，先核对产品可能涉及的欧盟要求、资料缺口与历史安全通报。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录、上传文件或安装插件。AI 平台可能另行计费，初筛不能代替认证。
+选品、研发或上架前，先核对产品可能涉及的欧盟要求、资料缺口与历史安全通报。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)无需登录、上传文件或安装插件。AI 平台可能另行计费，初筛不能代替认证。
 
 ## 安装或更新
 
@@ -27,7 +27,7 @@
 
 核对实际返回的依据与缺项。历史通报不能证明自己的产品有同样问题；未命中也不能证明安全。工具不会提交申请或签发认证。不要发送客户资料或完整保密报告。
 
-[办理资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代报价](https://xiaochucompliance.com/plans?lang=zh) · [官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
+[办理资料](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) · [欧代报价](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing) · [官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)
 
 0.2.23 已在隔离 Kimi Work 原生内核从公开包安装，重启连接列表显示七项工具。桌面界面导入和模型自主选用尚未验证。[保留的 0.2.22 旧包](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)仅有两项研究工具。
 

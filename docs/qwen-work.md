@@ -2,7 +2,7 @@
 
 # GPSR 商品页与标签缺项检查｜千问办公免费欧盟产品合规检查
 
-想先查一件商品？[直接填写商品描述](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，免登录、免上传。需要在千问办公中反复使用时，再按下列步骤设置。对话前可在 [千问办公头像 → 设置](https://docs.qwenwork.cn/getting-started/general-settings) 查看当前套餐和积分；用量按千问办公账号规则计算。
+想先查一件商品？[直接填写商品描述](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)，免登录、免上传。需要在千问办公中反复使用时，再按下列步骤设置。对话前可在 [千问办公头像 → 设置](https://docs.qwenwork.cn/getting-started/general-settings) 查看当前套餐和积分；用量按千问办公账号规则计算。
 
 ## 新项目只需一个连接
 
@@ -114,7 +114,7 @@ Use only the tools relevant to the question. The client may prefix tool names. A
 
 
 
-[Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page. Before starting a conversation in Qwen Work, use [Profile → Settings](https://docs.qwenwork.cn/getting-started/general-settings) to check your plan and credits. Qwen Work applies your account’s usage rules.
+[Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) with just a description. No login or file upload is required on that page. Before starting a conversation in Qwen Work, use [Profile → Settings](https://docs.qwenwork.cn/getting-started/general-settings) to check your plan and credits. Qwen Work applies your account’s usage rules.
 
 For repeated use in Qwen Work, connect the seven tools below. You can also install the optional [Qwen Work Skill download](https://xiaochucompliance.com/agent-hub/download/qwenwork-skill.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled. For an older setup, [download the archived 0.4.6 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip).
 
@@ -165,7 +165,7 @@ First look for `assess_product_intake` in the tool list.
 
 </details>
 
-**Before sharing product details**, check that `xc-combined` is connected if you chose the single-connection setup, or that both entries are available if you chose the separate setup. If you only see the research tools, use the [web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or check the `xc-gpsr` connection.
+**Before sharing product details**, check that `xc-combined` is connected if you chose the single-connection setup, or that both entries are available if you chose the separate setup. If you only see the research tools, use the [web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) or check the `xc-gpsr` connection.
 
 **Try one product**
 

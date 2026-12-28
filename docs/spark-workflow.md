@@ -1,8 +1,8 @@
 # GPSR 商品页与标签缺项检查｜讯飞星火接入
 
-想先核对一款货？[直接打开免费初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，填写品名和用途，材质按已知补充，无需登录或上传文件。
+想先核对一款货？[直接打开免费初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck)，填写品名和用途，材质按已知补充，无需登录或上传文件。
 
-**GPSR Listing & Label Gap Check** · [Free online check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name and intended use. Add materials if known. No account or file upload.
+**GPSR Listing & Label Gap Check** · [Free online check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck). Enter the product name and intended use. Add materials if known. No account or file upload.
 
 ## 快速接入 / Quick setup
 
