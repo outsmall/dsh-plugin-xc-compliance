@@ -114,6 +114,16 @@ The dedicated Doubao adapter has seven read-only tools at the server level. That
 
 豆包专线在服务端提供七项只读工具，不代表豆包聊天已可用或会自动选用。如果客户端没有商品初筛工具，可使用上方免费网页；不要把商品资料发给仅用于检索的连接。
 
+## GPSR listing and label gap check · 商品页与标签缺项检查
+
+- **Which listing fields are blank?** Run the [local CSV example](#check-a-csv-on-your-computer) to check fields such as the EU responsible person's name, postal address and electronic contact. A filled field can still be wrong.
+- **What should I check for this product before listing?** Start with a name and intended use in the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), or ask your connected assistant to run `assess_product_intake` using public product facts you approve.
+- **Do my listing, packaging and test report describe the same model?** See the [worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for an example of tracing a model mismatch and an indoor/outdoor conflict to the evidence a supplier can confirm.
+
+- **商品页哪些字段没填？** 先用[本地 CSV 示例](#local-csv-zh)查欧盟责任人名称、邮政地址和电子联系方式等缺项。字段填了也需要核对内容。
+- **这款商品上架前要重点核对什么？** 可在[免费网页初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)填写品名和用途，或让已连接的 AI 调用 `assess_product_intake`，只传您同意分享的公开商品信息。
+- **商品页、包装和检测报告是同一个型号吗？** [SKU 证据缺口样例（英文）](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) 展示如何追查型号不一致和室内外用途冲突，再向供应商核对证据。
+
 ## Choose a tool · 按问题选择
 
 | Question · 需求 | Tool |
