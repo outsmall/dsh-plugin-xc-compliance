@@ -1,0 +1,57 @@
+name: Publish xc-compliance registry 0.3.18 once
+on:
+  push:
+    branches: [xc-registry-label-check-1228]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.run_attempt == 1 && github.actor == 'outsmall'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify frozen candidate and registry state
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,urllib.request,urllib.error
+          b=open('registry-0318/server.json','rb').read()
+          assert hashlib.sha256(b).hexdigest()=='484311722edc77902d74af8e8204311d782b878e47192c6857f6b72473a7f8eb'
+          base='https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/'
+          with urllib.request.urlopen(base+'latest',timeout=25) as r:
+            assert json.load(r)['server']['version']=='0.3.17'
+          try:
+            urllib.request.urlopen(base+'0.3.18',timeout=25)
+          except urllib.error.HTTPError as e:
+            assert e.code==404
+          else:
+            raise SystemExit('Version already exists; stop')
+          PY
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
+      - name: Verify official publisher
+        run: |
+          set -euo pipefail
+          archive=mcp-publisher_linux_amd64.tar.gz
+          base=https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1
+          curl -fsSL -o "$archive" "$base/$archive"
+          curl -fsSL -o "$archive.sigstore.json" "$base/$archive.sigstore.json"
+          cosign verify-blob --bundle "$archive.sigstore.json" --certificate-identity 'https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/v1.8.1' --certificate-oidc-issuer https://token.actions.githubusercontent.com "$archive"
+          tar xzf "$archive" mcp-publisher
+      - name: Publish through GitHub OIDC
+        working-directory: registry-0318
+        run: |
+          ../mcp-publisher login github-oidc
+          ../mcp-publisher publish
+      - name: Verify public registry
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request
+          url='https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/0.3.18'
+          with urllib.request.urlopen(url,timeout=25) as r:
+            j=json.load(r)
+          assert j['server']['version']=='0.3.18'
+          print('Public version:',j['server']['version'])
+          PY
