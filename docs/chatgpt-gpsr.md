@@ -61,7 +61,7 @@ GPSR: EU Product Safety Checks
 
 如果看到“连接”，请先查看权限，同意后再连接。如果只打开了 ChatGPT 首页，或目录里找不到插件，可直接[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时请提供商品名称和用途，材质按已知补充，无需登录或上传文件。
 
-连接后，点「在聊天中试用」。如果输入框里已有示例问题，只替换问题文字，保留 **EU Product Compliance Check** 标签。发送前确认标签还在。
+连接后，点「在聊天中试用」，在普通对话里试查。实测临时聊天无法使用插件。发送商品信息前请查看连接提示；如不想使用已连接的对话，可在上方网页免费检查。如果输入框里已有示例问题，只替换问题文字，保留 **EU Product Compliance Check** 标签。发送前确认标签还在。
 
 连接后可直接描述商品和用途，询问可能适用的法规、还缺哪些信息，以及为什么需要确认。也可以查历史安全通报、法规原文、资料清单和年费估算。结果仅供预审，不能代替人工确认或正式委托。若当前聊天没有这些工具，请使用上面的官网免费检查。
 
@@ -193,7 +193,7 @@ XC Compliance helps you check EU GPSR requirements, labels, test reports and EU 
 
 If you see Connect, review the permissions before connecting. If you land on the ChatGPT home page or cannot find the plugin, [check your product for free on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). For manual entry, give the product name and intended use; add materials if known. No sign-in or file upload is required.
 
-Once connected, start a chat from the plugin page. If a sample question appears, replace just the question. Check that the **EU Product Compliance Check** label is still in the message box before you send.
+Once connected, start a regular chat from the plugin page. The plugin was unavailable in Temporary Chat in our test. Review the connection notice before sharing product details. If you prefer a check outside a connected chat, use the free web check above. If a sample question appears, replace just the question. Check that the **EU Product Compliance Check** label is still in the message box before you send.
 
 Describe the product and its intended use to ask which rules may apply, what information is missing and why it matters. You can also ask for historical safety alerts, legal excerpts, a document checklist or an annual estimate. Results are preliminary and do not appoint a representative. If these tools are unavailable in your chat, use the free web check above.
 
