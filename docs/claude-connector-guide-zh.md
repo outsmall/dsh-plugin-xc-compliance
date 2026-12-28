@@ -38,6 +38,8 @@ https://xiaochucompliance.com/mcp/combined?lang=zh
 
 可用性取决于 Claude 套餐及工作区设置。旧研究地址 `https://agent.xiaochucompliance.com/agent-tools/mcp` 保留，仅提供法规和通报检索。需要初筛等功能时添加统一地址即可。
 
+如果 Claude 弹出工具权限提示，请先核对工具名称。确认这是您要做的查询，再选「允许一次」。公开工具无需登录霄楚账号。可在答复中的工具记录确认查询是否真正执行。
+
 ## 可以询问什么
 
 - `assess_product_intake` — 根据已提供事实初筛可能适用的法规及资料缺口。

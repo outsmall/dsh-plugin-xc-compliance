@@ -40,6 +40,8 @@ https://xiaochucompliance.com/mcp/combined?lang=en
 
 For this public read-only endpoint, select No authentication if prompted. No OAuth account connection is required. Enable the connector in the conversation. Availability depends on your Claude plan and workspace settings. The older research-only endpoint `https://agent.xiaochucompliance.com/agent-tools/mcp` remains available with just the two research tools below. If already using it, keep it for research or add the combined endpoint for the additional tools.
 
+If Claude asks permission for a tool, check its name and choose **Allow once** for a lookup you requested. No sign-in to Xiaochu is required for the public tools. Check the tool activity in the answer to confirm it ran.
+
 ## What you can ask
 
 - `assess_product_intake` — screen stated product facts for possible EU rules and evidence gaps.
