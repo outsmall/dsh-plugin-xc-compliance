@@ -754,11 +754,11 @@ This repository is source-installable and is not currently published to npm. It 
 
 To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
 
-准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方虾评试用版仍可用于法规和历史通报查询。
+准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方是虾评试用版，可用于法规和历史通报查询。下载 ZIP 需先登录虾评。
 
 ### Try the Coze Skill on Xiaping
 
-The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006-1f409c066892) is available in Xiaping's public trial area. To look up regulations and alerts, add `https://agent.xiaochucompliance.com/agent-tools/mcp/coze` in an MCP-capable workspace and enable `search_legal_sources` and `search_risk_cases`. The public endpoint accepts read-only requests without an API key.
+The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006-1f409c066892) has a public trial listing. Sign in to Xiaping before downloading the ZIP. If you want to check a product without signing in, use the free web form above. To look up regulations and alerts, add `https://agent.xiaochucompliance.com/agent-tools/mcp/coze` in an MCP-capable workspace and enable `search_legal_sources` and `search_risk_cases`. The public endpoint accepts read-only requests without an API key.
 
 > 样例：德国站的灯串页面称可在室外使用，包装只写室内使用。网页和包装型号为 LC-01B，检测报告型号为 LC-01A。请查 GPSR 第 19 条和 Safety Gate 历史通报 0567/12，分别给出官方来源，并列出仍需供应商核实的事项。
 
