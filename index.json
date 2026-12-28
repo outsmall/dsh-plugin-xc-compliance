@@ -16,8 +16,8 @@
         "zh": "免费欧盟产品合规检查"
       },
       "description": {
-        "en": "By Xiaochu Compliance. Selling a product in the EU? Version 0.3.0 checks a public product description for possible safety requirements, evidence gaps and next steps. Seven read-only tools include EU legal excerpts and historical Safety Gate alerts. No certification or live-law verification. The separate free web check needs no sign-in or file upload. Version 0.2.0 retains two research tools.",
-        "zh": "霄楚合规提供。商品能在欧盟销售吗？0.3.0 根据可公开的商品描述，初筛可能适用的安全要求、资料缺口和下一步。七项只读工具包含欧盟法规摘录与 Safety Gate 历史通报。不提供认证或现行法律实时核验。官网免费初筛免登录、免上传文件。旧版 0.2.0 保留两项研究工具。"
+        "en": "By Xiaochu Compliance. What EU rules could apply before I list my product? What should I ask my supplier? Version 0.3.0 starts with a public product name and helps screen GPSR, CE, RoHS, EMC, LVD and RED, check missing evidence, find official legal passages and historical Safety Gate notices, and estimate EU Responsible Person fees. Seven read-only MCP tools. Free web check needs no login or upload. Preliminary guidance. Version 0.2.0 retains two research tools.",
+        "zh": "霄楚合规提供。商品卖到欧盟前要查哪些法规？应该向供应商索取什么资料？0.3.0 可从公开品名开始，初筛 GPSR、CE、RoHS、EMC、LVD、RED，核对资料缺口，查询欧盟条文、Safety Gate 历史通报和欧代参考费用。七项只读 MCP 工具。官网免费初筛免登录、免上传，仅供预审。0.2.0 保留两项研究工具。"
       },
       "author": "xc-compliance",
       "homepage": "https://xiaochucompliance.com/agent-hub",
