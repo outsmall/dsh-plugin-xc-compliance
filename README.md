@@ -697,7 +697,7 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
 
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
-This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The separate dsh.pub listing was automatically discovered through the `dsh-plugin` GitHub topic. Its legacy pinned install commands above are not interchangeable with the seven-tool version. Directory inclusion is not a DSH endorsement.
+This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The previous dsh.pub listing is historical. The community site is offline; its archive pins 0.2.0. Choose 0.3.0 from this custom index for product prechecks and seven tools.
 
 ## R7 check
 
@@ -753,7 +753,7 @@ Send generic product or risk keywords and public URLs. Keep credentials, custome
 
 ## Distribution status
 
-This repository is source-installable and is not currently published to npm. It is publicly listed in the [dsh.pub community catalog](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) through GitHub topic auto-discovery. The separate intake PR was closed without merge; the catalog listing does not establish maintainer approval or a successful model call. Users may also opt in to the author-maintained custom index above.
+This repository is source-installable and is not currently published to npm. The [archived dsh.pub catalog](https://github.com/dsh-pub/dsh-pub) records the older 0.2.0 listing; that site is offline. Use the [0.3.0 setup above](#install-030--安装-030) or the author-maintained custom index for the current seven-tool setup. The earlier intake PR was closed without merge.
 
 ### GPSR listing and label gap check · GPSR 商品页与标签缺项检查
 

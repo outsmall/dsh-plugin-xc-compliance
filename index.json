@@ -5,8 +5,8 @@
     "zh": "免费欧盟产品合规检查 · 霄楚合规自定义插件索引"
   },
   "description": {
-    "en": "Author-maintained, opt-in DSH custom index. It lists the MIT-licensed XC Compliance plugin source; it is not a curated or endorsed DSH registry listing. The plugin is listed on dsh.pub through GitHub topic discovery.",
-    "zh": "由开发者维护、需用户自行添加的 DSH 自定义插件索引，列出 MIT 许可的霄楚合规插件源码；这不是 DSH 官方精选或背书的注册表。dsh.pub 社区目录已通过 GitHub 主题标签收录本插件。"
+    "en": "Author-maintained, opt-in DSH custom index. It lists the MIT-licensed XC Compliance plugin source; it is not a curated or endorsed DSH registry listing. Choose 0.3.0 for the seven-tool product check. The former dsh.pub site is offline.",
+    "zh": "由开发者维护、需用户自行添加的 DSH 自定义插件索引，列出 MIT 许可的霄楚合规插件源码；这不是 DSH 官方精选或背书的注册表。商品初筛请选提供七项工具的 0.3.0。原 dsh.pub 社区网站已下线。"
   },
   "plugins": [
     {
