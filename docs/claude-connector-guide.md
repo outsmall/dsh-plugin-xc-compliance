@@ -8,6 +8,8 @@ Planning to sell a product in Europe? Start with a short product description to 
 
 **Use it in Claude:** [Open Free EU Product Compliance Check in the Claude directory](https://claude.ai/directory/free-eu-product-compliance-check). Sign in to Claude to view the connector and its connection status. It offers seven read-only tools and needs no Xiaochu account. The web check above remains available without signing in.
 
+**Before appointing an EU representative:** [Find our Italian VAT number and the official VIES lookup](https://xiaochucompliance.com/?lang=en#identity). Already have a Xiaochu authorisation? [Check its record](https://xiaochucompliance.com/verify?lang=en). To confirm an appointment for your product, check the named legal entity, covered models, duties and dates in the written mandate.
+
 ## Claude Code
 
 The [public marketplace](https://github.com/outsmall/gpsr-mcp) includes `gpsr@xiaochu-gpsr` 1.0.4. In Claude Code, add the marketplace and install:
