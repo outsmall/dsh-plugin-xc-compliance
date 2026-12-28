@@ -21,7 +21,11 @@
 }
 ```
 
-已有霄楚连接的项目可继续沿用，不要再叠加新连接。已有其他服务时，请保留原文件，只将 `xc-combined` 合入 `mcpServers`。只需要研究查询时，按下方方法保留两项研究工具即可。
+先在工具列表找 `assess_product_intake`（商品初筛）。
+
+- 已有这项工具，可以直接试问，无需再加霄楚连接。
+- 只有法规和历史通报两项工具，又想做商品初筛，可把原霄楚研究连接那一项换成上面的 `xc-combined`。也可保留研究连接，按下文只加 `xc-gpsr`。选一种即可。
+- 项目有其他服务时，保留 `.mcp.json` 和其他服务的配置。项目里从未添加霄楚时，只把 `xc-combined` 合入 `mcpServers`。
 
 ### 七项工具怎么选
 
@@ -126,7 +130,11 @@ The website download labeled **Download retrieval configuration** provides two r
 }
 ```
 
-If other services are configured, merge only the `xc-combined` entry into `mcpServers`. Keep working Xiaochu connections as they are. Choose one setup to avoid duplicate tools.
+First look for `assess_product_intake` in the tool list.
+
+- If you see it, try the example below using your existing connection.
+- If you only see the two research tools and want product checks, replace the Xiaochu research entry with `xc-combined` above. You can also keep the research entry and add only `xc-gpsr` as shown below. Choose one setup.
+- If the project has other services, keep `.mcp.json` and those entries. If Xiaochu is new to the project, merge just `xc-combined` into `mcpServers`.
 
 **Separate connections.** The [downloadable examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) use Chinese for the precheck. For English, use the settings below.
 
