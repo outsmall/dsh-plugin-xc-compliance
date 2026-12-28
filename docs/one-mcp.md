@@ -12,6 +12,8 @@ In an assistant that supports remote Streamable HTTP, add this URL once. No Xiao
 
 If you see only two research tools in a directory, verify the [official GPSR MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest). Use the combined address above for product checks. The remote server is not the local `gpsr-mcp` spreadsheet audit. [VerifyMCP also shows setup instructions](https://verifymcp.io/servers/outsmall-xc-compliance/mcp-combined) for clients such as Claude Code, Cursor and VS Code. The listing now uses the combined address; check your client's tool list after connecting.
 
+**For AI developers:** The [machine-readable service catalog](https://xiaochucompliance.com/.well-known/ai-catalog.json) links to our [MCP server card](https://xiaochucompliance.com/mcp/server-card). Read `remotes` in that card to find the combined Streamable HTTP endpoint, then use `tools/list` to discover the seven tools. The catalog also lists a separate A2A interface.
+
 [VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
 
 Using the Cline extension? Open **MCP Servers → Remote Servers**. Enter a server name, paste the English URL above, select **Streamable HTTP**, and add it. The same manual setup works with the Chinese URL below. No API key is needed. Look for `assess_product_intake` in the tool list, then check whether the first question actually invokes it. [Cline remote setup instructions](https://docs.cline.bot/mcp/mcp-overview).
@@ -51,6 +53,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 `https://xiaochucompliance.com/mcp/combined?lang=zh`
 
 如果目录只显示两项检索工具，请核对 [GPSR MCP 官方目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)，初筛请用上方统一地址。这个远程服务不是本地表格检查工具 `gpsr-mcp`。[VerifyMCP 也提供接入示例](https://verifymcp.io/servers/outsmall-xc-compliance/mcp-combined)，可选 Claude Code、Cursor、VS Code 等客户端。该目录已切到联合地址，连接后请在客户端核对工具列表。
+
+**给 AI 开发者：** [机器可读服务目录](https://xiaochucompliance.com/.well-known/ai-catalog.json)链接到[MCP 服务卡](https://xiaochucompliance.com/mcp/server-card)。从服务卡的 `remotes` 读取联合 Streamable HTTP 地址，再用 `tools/list` 发现七项工具。目录还提供独立的 A2A 接口。
 
 [VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
 
