@@ -304,7 +304,9 @@ Both URLs exposed seven tools in the Copilot CLI SDK. Explicit checklist and leg
 
 ### Legacy 0.2.0: two research tools only
 
-These pinned commands reproduce **0.2.0**, not 0.3.0. For the seven-tool installation, use the pinned native command above. The [dsh.pub community listing](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) is a separate listing.
+These pinned commands reproduce **0.2.0**, not 0.3.0. For the seven-tool installation, use the pinned native command above. The [dsh.pub community catalog](https://github.com/dsh-pub/dsh-pub/blob/main/packages/catalog/src/community.generated.json) still pins 0.2.0, with two research tools. Its catalog repository is archived. To install product prechecks and all seven tools, use the [0.3.0 instructions above](#install-030--安装-030).
+
+dsh.pub 社区目录仍指向 0.2.0，只含两项检索工具，目录仓库已归档。需要商品初筛和七项工具，请用[上方 0.3.0 安装说明](#install-030--安装-030)。
 
     npx dshpub@0.1.2 add outsmall/dsh-plugin-xc-compliance --ref 23d43bd55ee06b27ea86299817eb1f3d1e842848 --profile web
 
