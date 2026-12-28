@@ -12,12 +12,12 @@
     {
       "name": "dsh-plugin-xc-compliance",
       "title": {
-        "en": "FREE EU Product Compliance Check",
-        "zh": "免费欧盟产品合规检查"
+        "en": "GPSR Listing & Label Gap Check – Free EU Product Compliance Check",
+        "zh": "GPSR 商品页与标签缺项检查｜免费欧盟产品合规检查"
       },
       "description": {
-        "en": "By Xiaochu Compliance. What EU rules could apply before I list my product? What should I ask my supplier? Version 0.3.0 starts with a public product name and helps screen GPSR, CE, RoHS, EMC, LVD and RED, check missing evidence, find official legal passages and historical Safety Gate notices, and estimate EU Responsible Person fees. Seven read-only MCP tools. Free web check needs no login or upload. Preliminary guidance. Version 0.2.0 retains two research tools.",
-        "zh": "霄楚合规提供。商品卖到欧盟前要查哪些法规？应该向供应商索取什么资料？0.3.0 可从公开品名开始，初筛 GPSR、CE、RoHS、EMC、LVD、RED，核对资料缺口，查询欧盟条文、Safety Gate 历史通报和欧代参考费用。七项只读 MCP 工具。官网免费初筛免登录、免上传，仅供预审。0.2.0 保留两项研究工具。"
+        "en": "GPSR product listing and label gap check. By Xiaochu Compliance. What EU rules could apply before I list my product? What should I ask my supplier? Version 0.3.0 starts with a public product name and helps screen GPSR, CE, RoHS, EMC, LVD and RED, check missing evidence, find official legal passages and historical Safety Gate notices, and estimate EU Responsible Person fees. Seven read-only MCP tools. Free web check needs no login or upload. Preliminary guidance. Version 0.2.0 retains two research tools.",
+        "zh": "GPSR 商品页与标签缺项检查。霄楚合规提供。商品卖到欧盟前要查哪些法规？应该向供应商索取什么资料？0.3.0 可从公开品名开始，初筛 GPSR、CE、RoHS、EMC、LVD、RED，核对资料缺口，查询欧盟条文、Safety Gate 历史通报和欧代参考费用。七项只读 MCP 工具。官网免费初筛免登录、免上传，仅供预审。0.2.0 保留两项研究工具。"
       },
       "author": "xc-compliance",
       "homepage": "https://xiaochucompliance.com/agent-hub",
