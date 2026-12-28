@@ -87,6 +87,8 @@ GPSR: EU Product Safety Checks
 
 想估算费用，可以问“同款商品有 3 种颜色、5 个尺码，在两个平台销售，一年多少钱？怎么计算系列数？”查询清单和估算费用都不用提供商品编号或原始文件。
 
+需要人工审核的书面报价，可以问“我想申请欧代，请给我提交书面询价的入口。”再登录[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交拟办理的产品范围。聊天里的年费是参考估算，书面报价由工作人员审核。
+
 如果聊天里只能查法规和通报，可直接查看[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代费用](https://xiaochucompliance.com/plans?lang=zh)。
 
 只有产品描述也可以先问，不用上传完整报告。已有具体问题时，可以像下面这样问。
@@ -216,6 +218,8 @@ Look for a clear order of action. If a missing detail could change the answer, s
 To start in chat, ask “I sell cotton painting aprons for adults in France. Based only on this description, what information is missing and what should I check first?” Leave out names, contact details, product codes and original files.
 
 For a fee estimate, ask “One design comes in three colours and five sizes across two marketplaces. What is the annual estimate, and how are product families counted?” You can get the checklist and estimate without sharing product codes or original documents.
+
+For a written quote, ask “I need EU representation. Where can I request a written quote?” Sign in to the [customer workspace](https://xiaochucompliance.com/app?lang=en) to send your proposed product scope for staff review. The annual figure in chat is a reference estimate.
 
 If your chat only offers legal sources and safety alerts, open the [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [EU representative fees](https://xiaochucompliance.com/plans?lang=en).
 
