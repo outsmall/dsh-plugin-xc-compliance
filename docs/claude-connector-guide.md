@@ -42,6 +42,8 @@ For this public read-only endpoint, select No authentication if prompted. No OAu
 
 If Claude asks permission for a tool, check its name and choose **Allow once** for a lookup you requested. No sign-in to Xiaochu is required for the public tools. Check the tool activity in the answer to confirm it ran.
 
+If a reply only shows web search and you want a compliance tool, open the [Claude directory listing](https://claude.ai/directory/free-eu-product-compliance-check) and choose **Try in chat**. Replace the suggested prompt with your own question. The activity record shows whether Claude used a Xiaochu tool.
+
 ## What you can ask
 
 - `assess_product_intake` — screen stated product facts for possible EU rules and evidence gaps.

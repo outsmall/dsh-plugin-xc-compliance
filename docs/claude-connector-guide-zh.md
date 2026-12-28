@@ -40,6 +40,8 @@ https://xiaochucompliance.com/mcp/combined?lang=zh
 
 如果 Claude 弹出工具权限提示，请先核对工具名称。确认这是您要做的查询，再选「允许一次」。公开工具无需登录霄楚账号。可在答复中的工具记录确认查询是否真正执行。
 
+如果答复只显示网页搜索，而您希望使用合规工具，请打开 [Claude 官方目录条目](https://claude.ai/directory/free-eu-product-compliance-check)，选择「在对话中试用」，把预填的提示词换成自己的问题。答复的活动记录会显示 Claude 是否实际使用了霄楚工具。
+
 ## 可以询问什么
 
 - `assess_product_intake` — 根据已提供事实初筛可能适用的法规及资料缺口。
