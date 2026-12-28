@@ -7,7 +7,7 @@
 
 | What are you trying to do? · 你想解决什么问题？ | Where to start · 从哪里开始 |
 | --- | --- |
-| “I want to sell a rechargeable desk lamp in Germany. Which EU rules should I check?” · “充电台灯要卖到德国，我该先查哪些欧盟法规？” | Start with `assess_product_intake` for possible rules, missing facts and what to ask your supplier. A product name is enough to begin. · 用初筛检查可能适用的法规、信息缺口和应向供应商核实的问题。 |
+| “I want to sell a rechargeable desk lamp in Germany. Which EU rules should I check?” · “充电台灯要卖到德国，我该先查哪些欧盟法规？” | Start with `assess_product_intake` for possible rules, missing facts and what to ask your supplier. In the connected AI client, a product name is enough to begin. · 在已连接的 AI 客户端，只给商品名称即可开始，检查可能适用的法规、信息缺口和应向供应商核实的问题。 |
 | “My marketplace asks who is responsible for my product in the EU. Which rule says what I need?” · “平台要求填欧盟责任人，依据是哪条法规？” | Use `search_legal_sources` for official provisions and source links. · 查对应的欧盟条文和官方出处。 |
 | “Have outdoor light strings like mine been recalled in Europe?” · “类似的户外灯串在欧洲被召回过吗？” | Use `search_risk_cases` for historical Safety Gate notices. Check the product, hazard and action in each notice. · 查历史通报，核对产品、风险和实际措施。 |
 | “How much would an EU responsible person cost for my products?” · “我这些商品办欧代大概多少钱？” | Use `get_annual_budget` for an estimate. [Request a staff-reviewed quote](https://xiaochucompliance.com/app?lang=en) · 先查参考费用，[需要正式报价时进入客户工作台](https://xiaochucompliance.com/app?lang=zh)。 |
@@ -60,7 +60,7 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 **免费欧盟产品合规检查 · 霄楚合规**
 
-**选品前先查风险，研发时少走弯路。** 输入商品名称、材质和用途，了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+**选品前先查风险，研发时少走弯路。** 在网页手填商品名称和用途即可开始。知道主要材料也可以补充。初筛会提示该向供应商核实哪些信息，以及包装和商品页可能缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
 
 **想在自己的 AI 里查？** [只需一个连接](docs/one-mcp.md#zh)，就能初筛商品、查欧盟法规和历史通报等，共七项工具。
 
