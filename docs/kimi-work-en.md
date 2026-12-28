@@ -12,6 +12,8 @@ Before sourcing, designing or listing a product, check possible EU requirements,
 2. In Kimi desktop, open **Work → Plugins** and enable **免费欧盟产品合规检查**. If an older version is installed, check the version and use the available update or import option to avoid duplicates.
 3. Select the enabled plugin in a Work conversation and check the MCP connection. Kimi Code is a separate client; see its [setup guide](kimi-code-combined.md).
 
+Kimi Work 0.2.23 connects to the Simplified Chinese endpoint. For a precheck in English, use the [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) or follow the English remote MCP setup in the [Kimi Code guide](kimi-code-combined.md).
+
 ## Try a question
 
 > I plan to sell a cotton shopping bag in Germany. What should I check before ordering? Use only these public details for a first check.
