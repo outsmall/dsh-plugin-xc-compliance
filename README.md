@@ -2,6 +2,18 @@
 
 **免费欧盟产品合规检查 · 霄楚合规**　选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](https://xiaochucompliance.com/mcp/combined?lang=zh)。初筛不能代替正式合规认证。
 
+
+### Questions to try · 有这些问题可以直接试
+
+| What are you trying to do? · 你想解决什么问题？ | Where to start · 从哪里开始 |
+| --- | --- |
+| “I want to sell a rechargeable desk lamp in Germany. Which EU rules should I check?” · “充电台灯要卖到德国，我该先查哪些欧盟法规？” | Start with `assess_product_intake` for possible rules, missing facts and what to ask your supplier. A product name is enough to begin. · 用初筛检查可能适用的法规、信息缺口和应向供应商核实的问题。 |
+| “My marketplace asks who is responsible for my product in the EU. Which rule says what I need?” · “平台要求填欧盟责任人，依据是哪条法规？” | Use `search_legal_sources` for official provisions and source links. · 查对应的欧盟条文和官方出处。 |
+| “Have outdoor light strings like mine been recalled in Europe?” · “类似的户外灯串在欧洲被召回过吗？” | Use `search_risk_cases` for historical Safety Gate notices. Check the product, hazard and action in each notice. · 查历史通报，核对产品、风险和实际措施。 |
+| “How much would an EU responsible person cost for my products?” · “我这些商品办欧代大概多少钱？” | Use `get_annual_budget` for an estimate. [Request a staff-reviewed quote](https://xiaochucompliance.com/app?lang=en) · 先查参考费用，[需要正式报价时进入客户工作台](https://xiaochucompliance.com/app?lang=zh)。 |
+
+For MCP clients and directories · AI 客户端与目录入口：[Glama remote connector](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest). For screening, share only public product facts the seller has authorised. · 初筛只使用卖家同意分享的公开商品信息。
+
 For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) checks missing GPSR fields across up to 100 anonymous rows. It exposes one local tool for checking field presence, not deciding which laws apply. [Try the local CSV demo](docs/one-mcp.md#check-a-csv-on-your-computer) or see the [TensorBlock profile](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad). The [remote connector profile on Glama](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr) lists seven different tools; it is not the local npm package.
 
 如需本地批量核对商品上架字段，[gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) 可检查最多 100 行匿名数据的 GPSR 字段缺口，只核对字段是否存在，不判断适用法规。[试跑本地 CSV 示例](docs/one-mcp.md#local-csv-zh)，或[查看 TensorBlock 目录](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad)。[查看 Glama 远程连接页](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr)，其七项工具与本地 npm 包不同。
