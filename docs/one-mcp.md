@@ -169,6 +169,10 @@ Keep any stated manufacturing country and target market in the conversation. The
 
 制造国和目标销售国如已明确，请在当前对话中保留。初筛工具目前没有这两个国家字段，`claims` 用于产品宣称或比较。涉及某国的具体要求时，请提示卖家另行核查。
 
+**Food contact already confirmed?** Keep `food_contact: "yes"`. For a silicone freezer tray, ask whether the supplier's evidence covers the exact contact material and model, the food types, and the time and temperature of the intended use. A freezer-only claim is different from a claim that the same tray can go into an oven. If the product facts give no reason to ask about electricity first, leave power unknown and start with the food-contact evidence. Check the [European Commission's food-contact rules and national measures](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en) and keep any specialist review flagged.
+
+**已明确直接接触食品？** 保留 `food_contact: "yes"`。以硅胶冷冻盒为例，优先请供应商确认材料及型号证明是否覆盖接触的食品类型、实际温度和接触时长。如果还宣称可以进烤箱，单独核对该使用条件。没有电气线索时，供电状态仍记为未知，先问食品接触证据。查阅[欧盟委员会食品接触材料法规及成员国措施](https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en)，保留专项复核。
+
 ## Verify the primary provision · 核对法规原文
 
 For a question about second-hand or refurbished goods, a search may return official guidance. If the answer needs the binding rule, check the cited regulation as well. For example, call `search_legal_sources` with `https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng Article 2(3)`. Identify the source as the original Official Journal text, check the applicable consolidated version and dates on EUR-Lex, and distinguish goods already repaired from goods clearly marked for repair before use. If the exact passage cannot be found, report the gap.
