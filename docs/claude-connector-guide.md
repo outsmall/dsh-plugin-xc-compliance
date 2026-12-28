@@ -24,7 +24,7 @@ Search for **Free EU Product Compliance Check** by **XIAOCHU COMPLIANCE** in Cla
 
 ## Check fees and appointment steps without connecting Claude
 
-Read [Xiaochu?s public EU representative guide](https://xiaochucompliance.com/guides/eu-representative?lang=en#appointment) for what to confirm before signing, or [check current fees and eligibility](https://xiaochucompliance.com/plans?lang=en). You can read both without signing in, submitting details or contacting anyone. Check which products and tasks the written mandate covers before using the representative?s details. Neither an estimate nor a free precheck appoints a representative.
+Read [Xiaochu's public EU representative guide](https://xiaochucompliance.com/guides/eu-representative?lang=en#appointment) for what to confirm before signing, or [check current fees and eligibility](https://xiaochucompliance.com/plans?lang=en). You can read both without signing in, submitting details or contacting anyone. Check which products and tasks the written mandate covers before using the representative's details. Neither an estimate nor a free precheck appoints a representative. If you want a quote for your products, [request a staff-reviewed quote in the customer workspace](https://xiaochucompliance.com/app?lang=en).
 
 ## Connect in Claude
 
