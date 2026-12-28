@@ -4,11 +4,11 @@
 
 **by Xiaochu Compliance**
 
-Planning to sell a product in Europe? Start with a short product description to identify possible safety rules and missing evidence. The [free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) needs no account or file upload.
+Planning to sell a product in Europe? Start with a short product description to identify possible safety rules and missing evidence. The [free web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#own-product-precheck) needs no account or file upload.
 
 **Use it in Claude:** [Open Free EU Product Compliance Check in the Claude directory](https://claude.ai/directory/free-eu-product-compliance-check). Sign in to Claude to view the connector and its connection status. It offers seven read-only tools and needs no Xiaochu account. The web check above remains available without signing in.
 
-**Before appointing an EU representative:** [Find our Italian VAT number and the official VIES lookup](https://xiaochucompliance.com/?lang=en#identity). Already have a Xiaochu authorisation? [Check its record](https://xiaochucompliance.com/verify?lang=en). To confirm an appointment for your product, check the named legal entity, covered models, duties and dates in the written mandate.
+**Before appointing an EU representative:** [Find our Italian VAT number and the official VIES lookup](https://xiaochucompliance.com/?lang=en#identity). Already have a Xiaochu authorisation? [Check its record](https://xiaochucompliance.com/verify?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing). To confirm an appointment for your product, check the named legal entity, covered models, duties and dates in the written mandate.
 
 ## Claude Code
 
@@ -30,7 +30,7 @@ Search for **Free EU Product Compliance Check** by **XIAOCHU COMPLIANCE** in Cla
 
 ## Check fees and appointment steps without connecting Claude
 
-Read [Xiaochu's public EU representative guide](https://xiaochucompliance.com/guides/eu-representative?lang=en#appointment) for what to confirm before signing, or [check current fees and eligibility](https://xiaochucompliance.com/plans?lang=en). You can read both without signing in, submitting details or contacting anyone. Check which products and tasks the written mandate covers before using the representative's details. Neither an estimate nor a free precheck appoints a representative. If you want a quote for your products, [request a staff-reviewed quote in the customer workspace](https://xiaochucompliance.com/app?lang=en).
+Read [Xiaochu's public EU representative guide](https://xiaochucompliance.com/guides/eu-representative?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#appointment) for what to confirm before signing, or [check current fees and eligibility](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing). You can read both without signing in, submitting details or contacting anyone. Check which products and tasks the written mandate covers before using the representative's details. Neither an estimate nor a free precheck appoints a representative. If you want a quote for your products, [request a staff-reviewed quote in the customer workspace](https://xiaochucompliance.com/app?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing).
 
 ## Connect in Claude
 

@@ -1,7 +1,30 @@
-**GPSR Listing & Label Gap Check · Free EU Product Compliance Check by Xiaochu Compliance** — Check what your EU product listing or label may be missing, including product identification, responsible person details and safety warnings. Check potential EU product safety requirements before sourcing or designing. Explore GPSR, CE, RoHS, EMC, LVD and RED questions, missing evidence and next steps. [Try the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing in or uploading files. [Connect seven read-only MCP tools](docs/one-mcp.md) in a compatible AI client. A precheck does not certify a product.
+# Free EU Product Compliance Check
 
-**GPSR 商品页与标签缺项检查｜免费欧盟产品合规检查 · 霄楚合规**　查看商品页或标签可能缺少哪些商品识别信息、欧盟责任人信息和安全警示。选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](docs/one-mcp.md#zh)。初筛不能代替正式合规认证。
+**by Xiaochu Compliance.** Find out which EU rules may apply to your product, what to ask your supplier, and what your GPSR listing or label may be missing. [中文](#免费欧盟产品合规检查)
 
+| I want to… | Start here |
+| --- | --- |
+| Check one product now | [Open the free web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). No sign-in, upload or plugin. |
+| Ask my AI assistant | [Connect once for seven read-only tools](docs/one-mcp.md), or [install the DeepSeek Harness plugin](#install-030--安装-030). |
+| Check a whole product spreadsheet | [Run gpsr-mcp on your own computer](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally). No AI account needed, and the file is not uploaded. |
+| See what an EU responsible person costs | [Current plans and prices](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) |
+| Sort out a report with a different model number | [Selling insulated bottles in Germany, step by step](docs/selling-insulated-bottles-in-germany.md) |
+
+The check covers GPSR, CE marking, RoHS, EMC, LVD and RED questions. It is a first look, not a certificate or permission to sell. Your AI provider may charge for model use.
+
+## 免费欧盟产品合规检查
+
+**霄楚合规提供。** 查清商品可能涉及哪些欧盟法规、该向供应商要什么，以及 GPSR 商品页或标签可能缺什么。
+
+| 我想… | 从这里开始 |
+| --- | --- |
+| 马上查一件商品 | [打开免费网页初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)，无需登录、上传文件或安装插件。 |
+| 让我的 AI 来查 | [一次连接七项只读工具](docs/one-mcp.md#zh)，或[安装 DeepSeek Harness 插件](#install-030--安装-030)。 |
+| 批量检查整张商品表 | [在自己的电脑上运行 gpsr-mcp](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally)，无需 AI 账号，表格不上传。 |
+| 了解欧代费用 | [当前套餐和价格](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) · [需要准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) |
+| 处理报告型号与实物不一致 | [在德国卖保温杯的分步示例](docs/selling-insulated-bottles-in-germany.md#zh) |
+
+初筛涵盖 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 相关问题，不是认证，也不等于获准销售。AI 平台可能就模型用量收费。
 
 ### Questions to try · 有这些问题可以直接试
 
@@ -10,14 +33,10 @@
 | “I want to sell a rechargeable desk lamp in Germany. Which EU rules should I check?” · “充电台灯要卖到德国，我该先查哪些欧盟法规？” | Start with `assess_product_intake` for possible rules, missing facts and what to ask your supplier. In the connected AI client, a product name is enough to begin. · 在已连接的 AI 客户端，只给商品名称即可开始，检查可能适用的法规、信息缺口和应向供应商核实的问题。 |
 | “My marketplace asks who is responsible for my product in the EU. Which rule says what I need?” · “平台要求填欧盟责任人，依据是哪条法规？” | Use `search_legal_sources` for official provisions and source links. · 查对应的欧盟条文和官方出处。 |
 | “Have outdoor light strings like mine been recalled in Europe?” · “类似的户外灯串在欧洲被召回过吗？” | Use `search_risk_cases` for historical Safety Gate notices. Check the product, hazard and action in each notice. · 查历史通报，核对产品、风险和实际措施。 |
-| “How much would an EU responsible person cost for my products?” · “我这些商品办欧代大概多少钱？” | Use `get_annual_budget` for the standard estimate. Check the current [English pricing](https://xiaochucompliance.com/plans?lang=en) or [中文价格](https://xiaochucompliance.com/plans?lang=zh) without signing in. 年费是参考价，产品范围由工作人员核对。 |
-| “How do I get a written GPSR quote?” · “怎么申请正式书面报价？” | Use `get_service_info` and share `reviewed_quote.workspace_url` when requested. Sign in to the [customer workspace](https://xiaochucompliance.com/app?lang=en) and provide your product scope for staff review. 需要正式报价时，可登录[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交产品范围。 |
+| “How much would an EU responsible person cost for my products?” · “我这些商品办欧代大概多少钱？” | Use `get_annual_budget` for the standard estimate. Check the current [English pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) or [中文价格](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) without signing in. 年费是参考价，产品范围由工作人员核对。 |
+| “How do I get a written GPSR quote?” · “怎么申请正式书面报价？” | Use `get_service_info` and share `reviewed_quote.workspace_url` when requested. Sign in to the [customer workspace](https://xiaochucompliance.com/app?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) and provide your product scope for staff review. 需要正式报价时，可登录[客户工作台](https://xiaochucompliance.com/app?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)提交产品范围。 |
 
 For MCP clients and directories · AI 客户端与目录入口：[Glama remote connector](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest). For screening, share only public product facts the seller has authorised. · 初筛只使用卖家同意分享的公开商品信息。
-
-For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) checks missing GPSR fields across up to 100 anonymous rows. It exposes one local tool for checking field presence, not deciding which laws apply. [Try the local CSV demo](docs/one-mcp.md#check-a-csv-on-your-computer) or see the [TensorBlock profile](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad). The [remote connector profile on Glama](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr) lists seven different tools; it is not the local npm package.
-
-如需本地批量核对商品上架字段，[gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) 可检查最多 100 行匿名数据的 GPSR 字段缺口，只核对字段是否存在，不判断适用法规。[试跑本地 CSV 示例](docs/one-mcp.md#local-csv-zh)，或[查看 TensorBlock 目录](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad)。[查看 Glama 远程连接页](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr)，其七项工具与本地 npm 包不同。
 
 ### Install 0.3.0 · 安装 0.3.0
 
@@ -47,72 +66,22 @@ For the seven-tool version, use the [optional custom index](#optional-dsh-custom
 
 **已升级但仍只有法规和通报？** 在同一配置中打开霄楚插件设置，核对 `endpoint`。旧地址 `/agent-tools/mcp/deepseek` 只提供两项工具。需要商品初筛时，把原地址改成 `https://xiaochucompliance.com/mcp/combined?lang=en`，重新打开会话并查看是否有 `assess_product_intake`。沿用原插件条目即可。
 
-**If a new chat fails with `deployment:persona-prefix`:** Keep your existing profile. You can still check your product in the [free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). In our Windows check with 0.3.0, an isolated fresh profile loaded all seven tools and three read-only calls succeeded. The existing profile still failed to start a chat.
+**If a new chat fails with `deployment:persona-prefix`:** Keep your existing profile. You can still check your product in the [free web form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). In our Windows check with 0.3.0, an isolated fresh profile loaded all seven tools and three read-only calls succeeded. The existing profile still failed to start a chat.
 
-**新会话若报 `deployment:persona-prefix`：** 保留原配置，可先用[官网免费初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。Windows 实测中，0.3.0 在隔离新配置加载了七项工具，三次只读调用成功。原配置的新会话仍报错。
+**新会话若报 `deployment:persona-prefix`：** 保留原配置，可先用[官网免费初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)。Windows 实测中，0.3.0 在隔离新配置加载了七项工具，三次只读调用成功。原配置的新会话仍报错。
 
 ## Version 0.3.0 · Seven-tool connection
 
 New installs use the combined read-only endpoint for product intake, category options, legal passages, historical safety alerts, document checklists, annual estimates and service information. Existing configurations that explicitly use the DeepSeek two-tool endpoint keep working. Use one endpoint at a time. Check `assess_product_intake` for product-name questions; choose other tools only when relevant. No tool certifies a product or submits an application. Model usage remains subject to your own provider's terms and charges.
 
-# Free EU Product Compliance Check
-
-**by Xiaochu Compliance**
-
-**Check before you buy stock or commit to a design.** [Use the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). If entering details by hand, give the product name and describe what it does, who uses it and how. Add the main materials if known. No sign-in, file upload or plugin needed.
-
-**Using an AI assistant?** [Connect once for seven tools](docs/one-mcp.md) to check product details, look up EU rules and find historical Safety Gate alerts.
-
-[How much does an EU responsible person cost? See annual fees, how product families count and how to apply.](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/main/docs/one-mcp.md#gpsr-eu-responsible-person-service-pricing-and-application-steps)
-
-[Check listing fields locally from a CSV](docs/one-mcp.md#check-a-csv-on-your-computer) · No AI account required.
-
-[Can I sell this insulated bottle in Germany? What if the report shows a different model?](docs/selling-insulated-bottles-in-germany.md)
-
-The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
-
-**免费欧盟产品合规检查 · 霄楚合规**
-
-**选品前先查风险，研发时少走弯路。** 在网页手填商品名称和用途即可开始。知道主要材料也可以补充。初筛会提示该向供应商核实哪些信息，以及包装和商品页可能缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
-
-**想在自己的 AI 里查？** [只需一个连接](docs/one-mcp.md#zh)，就能初筛商品、查欧盟法规和历史通报等，共七项工具。
-
-[欧代一年多少钱？同款商品在多个平台销售要重复付费吗？](https://github.com/outsmall/dsh-plugin-xc-compliance/blob/main/docs/one-mcp.md#欧代一年多少钱同款商品在多个平台销售怎么办)
-
-[在电脑上批量查商品页 CSV 缺哪些字段](docs/one-mcp.md#local-csv-zh)，无需 AI 账号。
-
-[我想在德国卖保温杯，报告上的型号和实物不一样，怎么办？](docs/selling-insulated-bottles-in-germany.md#zh)
-
-官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
-
----
-
 ## GPSR checks for DeepSeek Harness and Kimi · Xiaochu Compliance
-
-**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). If entering details by hand, give the product name and describe its intended use. Add materials if known. Use only public details. No sign-in or file upload required.
-
-**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
 
 **For AI clients · 给 AI 客户端** — [Connect the separate GPSR service](#eu-gpsr-checks-without-installing-a-plugin) for a product check. If `assess_product_intake` is available, use only public details the customer agrees to share. The check identifies gaps, cannot approve a product and does not submit an application. Model charges may apply.  
 [另接 GPSR 服务](#eu-gpsr-checks-without-installing-a-plugin)后，确认工具列表中有 `assess_product_intake`。仅使用客户同意分享的公开信息。初筛提示资料缺口，不代为审批或提交申请。模型用量可能产生费用。
 
-**No installation needed** · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+**Already using DeepSeek CLI?** [Set up the standalone GPSR precheck (R7)](https://xiaochucompliance.com/agent-hub?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#dshCliR4Title). Try “I only have photos of an adult backpack I want to sell in Spain. What safety information is missing?” Use a public description only. Your model provider may charge for usage.
 
-**无需安装** · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
-
-**Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)
-
-**批量上架前，哪些商品还缺资料？** 用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) 在本地检查，每批最多 100 条，商品表无需上传。先用虚构的陶瓷杯试查，再看[中文表格操作示例](#csv-zh)。
-
-Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
-
-~~~sh
-npx -y gpsr-mcp@0.3.6 --demo
-~~~
-
-**Already using DeepSeek CLI?** [Set up the standalone GPSR precheck (R7)](https://xiaochucompliance.com/agent-hub?lang=en#dshCliR4Title). Try “I only have photos of an adult backpack I want to sell in Spain. What safety information is missing?” Use a public description only. Your model provider may charge for usage.
-
-**已在用 DeepSeek CLI？** [下载 GPSR 独立初筛配置（R7）](https://xiaochucompliance.com/agent-hub?lang=zh#dshCliR4Title)。配置后试问“成人背包准备卖到西班牙，我只有照片，还缺哪些安全资料？”只需提供可公开的商品描述。模型用量可能产生费用。
+**已在用 DeepSeek CLI？** [下载 GPSR 独立初筛配置（R7）](https://xiaochucompliance.com/agent-hub?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#dshCliR4Title)。配置后试问“成人背包准备卖到西班牙，我只有照片，还缺哪些安全资料？”只需提供可公开的商品描述。模型用量可能产生费用。
 
 [Check your R7 setup with the backpack example · 用背包示例验证初筛](#r7-check)
 
@@ -136,7 +105,7 @@ Both services allow anonymous queries without an API key. Your client may requir
 
 | Customer request · 客户要解决的问题 | Tool · 工具 | How to use the result · 使用方式 |
 | --- | --- | --- |
-| “I’ll fill in the product details myself.” · 我自己填，只要检查入口 | No tool call · 无需调用工具 | [English form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck). Share only the requested link. 只给对应语言的表单链接，不转发商品信息。 |
+| “I’ll fill in the product details myself.” · 我自己填，只要检查入口 | No tool call · 无需调用工具 | [English form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). Share only the requested link. 只给对应语言的表单链接，不转发商品信息。 |
 | “What is my cotton bag missing for Germany?” · 具体商品还缺什么？ | `assess_product_intake` | With permission, send a generic description in `products`. Use `"response_mode": "compact"`. Leave unknown facts open. 仅传获准的公开描述。通报检索无法判断这件商品缺什么。 |
 | “Have similar products been recalled?” · 同类商品有召回吗？ | Research · `search_risk_cases` | Check the alert number and official source. 核对通报编号和官方原文，未检出不能证明安全。 |
 | “Just ask questions offline.” · 不联网，不给链接 | No tool call · 无需调用工具 | Ask about intended use, users and materials. 仅追问缺失事实，不发链接。 |
@@ -184,17 +153,17 @@ Use public product descriptions only. Keep personal details, private files and c
 
 ### Electrical product and adapter
 
-**Gemini CLI** · [Connect the free precheck](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) and try the two messages below. Gemini CLI 1.0.11 already includes the seven tools, so do not add a second connection. If you use a research-only setup, add only the product-check connection when needed. | [No CLI connection? Enter details on the web](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
+**Gemini CLI** · [Connect the free precheck](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) and try the two messages below. Gemini CLI 1.0.11 already includes the seven tools, so do not add a second connection. If you use a research-only setup, add only the product-check connection when needed. | [No CLI connection? Enter details on the web](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
 
-**Gemini CLI 用户** · [接入免费初筛](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) 后，试试下面的两轮提问。Gemini CLI 1.0.11 已含七项工具，无需重复添加。只有检索连接时，有初筛需要再只添加初筛连接。 | [未连接 CLI？直接网页手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+**Gemini CLI 用户** · [接入免费初筛](https://github.com/outsmall/xc-compliance-gemini-cli/blob/f5af860abf8b6c41704d0f1a484471c516c5873f/README.md#one-connection-for-seven-tools) 后，试试下面的两轮提问。Gemini CLI 1.0.11 已含七项工具，无需重复添加。只有检索连接时，有初筛需要再只添加初筛连接。 | [未连接 CLI？直接网页手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
 
-**Which voltage belongs to which part?** With [DeepSeek Harness](#deepseek-harness-precheck) or [Kimi Code CLI](#kimi-code-cli-precheck), check that `assess_product_intake` is available. The research plugin alone cannot run this check. You can also [fill in the free form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
+**Which voltage belongs to which part?** With [DeepSeek Harness](#deepseek-harness-precheck) or [Kimi Code CLI](#kimi-code-cli-precheck), check that `assess_product_intake` is available. The research plugin alone cannot run this check. You can also [fill in the free form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck).
 
 > I’m selling a plastic indoor air quality monitor for adults in the EU. It’s for home use, with no medical purpose. The monitor runs on 5 V DC. The separate mains adapter has no radio function. I don’t know the adapter input voltage, whether the monitor uses radio or whether it has a battery. You may send these public details for a preliminary check. Please assess the two parts separately. What should I check next?
 
 > I’ve confirmed the monitor uses Wi-Fi and the adapter label says 100–240 V AC input. Please recheck with those public details. What changed? The battery is still unknown.
 
-**主机和电源的电压怎么填？** 已接入初筛工具的用户可分两次提问，也可以[自己免费填写](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。
+**主机和电源的电压怎么填？** 已接入初筛工具的用户可分两次提问，也可以[自己免费填写](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)。
 
 > 我要把一款塑料外壳的室内空气质量监测仪卖到欧盟，供成人居家使用，没有医疗用途。主机用 5 V 直流电，另配的电源适配器没有无线功能。适配器输入电压、主机是否有无线功能、是否带电池都不确定。可以把这些公开信息发给初筛服务。请分开检查主机和适配器，我还要核实什么？
 
@@ -242,38 +211,38 @@ Get-Content -Raw .\example.csv | node .\convert.mjs | npx.cmd -y gpsr-mcp@0.3.6 
 
 ## Choose your client
 
-**[Open EU Product Compliance Check in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide) | [No app or account: enter product details](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
+**[Open EU Product Compliance Check in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [English step-by-step guide](docs/chatgpt-gpsr.md#en-guide) | [No app or account: enter product details](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
 
 Check product labels, test reports and past safety alerts. Once connected, start a chat from the plugin page. Keep the **EU Product Compliance Check** label in the message box and try asking:
 
 > I sell the same bag in three colours on two marketplaces. What documents do I need for EU representation? Will I pay separately for each colour or marketplace?
 
-**[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide) | [无需插件或登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+**[在 ChatGPT 打开霄楚合规AI助手](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e)** · [中文试用指南](docs/chatgpt-gpsr.md#cn-guide) | [无需插件或登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
 
 连接后点「在聊天中试用」，保留输入框里的 **EU Product Compliance Check** 标签。可以直接问：
 
 > 同一款包有三种颜色，在两个平台销售。申请欧代要准备哪些资料？不同颜色和平台会重复收费吗？
 
-**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en)折算，平均每天约 0.22 美元。
+**同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)折算，平均每天约 0.22 美元。
 
 **能先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，可做基础分析，不限产品系列数，不收增项费，不自动续费或扣款。体验不含 CE 相关文件出具。正式欧代委任须另行审核并由双方确认。
 
-**Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en) covers up to 100 confirmed, eligible low-risk product families per contracting business and averages about US$0.22 per day.
+**Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) covers up to 100 confirmed, eligible low-risk product families per contracting business and averages about US$0.22 per day.
 
 **Can I try the service first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) covers basic analysis for unlimited product families, with no extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. EU representation requires separate review and acceptance by both parties.
 
 Check the tool activity separately from the citations. [Share a public result or report a problem / 公开反馈](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BChatGPT%5D%20GPSR%20lookup&body=Public%20issue%20%2F%20%E5%85%AC%E5%BC%80%E5%8F%8D%E9%A6%88%E3%80%82No%20private%20data%2C%20screenshots%20or%20logs.%20%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%2019%20or%200567%2F12)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(completed%2C%20failed%2C%20not%20called%2C%20unclear)%0A%0ASource%20opened%20%2F%20%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%E8%83%BD%E5%90%A6%E6%89%93%E5%BC%80%0A%0AWhat%20was%20missing%20%2F%20%E8%BF%98%E7%BC%BA%E4%BB%80%E4%B9%88). No private details or files. 请勿附客户资料或文件。
 
 - **DeepSeek Harness** — [Install the plugin](#install-and-enable) for research or [connect the product precheck / 中文初筛](#deepseek-harness-precheck). The optional [R17 project Skill](#optional-project-skill-for-deepseek-harness) provides instructions only.
-- **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [下载千问办公技能 / Download Qwen Work Skill](https://xiaochucompliance.com/agent-hub/download/qwenwork-skill.zip) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
-- **豆包 / Doubao** ? [Backend and chat availability / 服务端与聊天可用性](docs/one-mcp.md#doubao-verified-scope--豆包接入状态) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+- **千问办公 / Qwen Work** — [技能与连接指南 / Setup guide](docs/qwen-work.md) · [下载千问办公技能 / Download Qwen Work Skill](https://xiaochucompliance.com/agent-hub/download/qwenwork-skill.zip) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
+- **豆包 / Doubao** ? [Backend and chat availability / 服务端与聊天可用性](docs/one-mcp.md#doubao-verified-scope--豆包接入状态) | [无需登录，直接手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)
 - **讯飞星火 / iFlytek Spark** — [工作流接入草案 / Workflow setup](docs/spark-workflow.md) · Custom MCP address in the Agent decision node; native account validation required.
 - **Kimi Work** — [下载 0.2.23 七工具版 / Download the seven-tool ZIP](https://xiaochucompliance.com/agent-hub/download/kimi-work-plugin.zip) · [中文安装指南](docs/kimi-work-zh.md) · [English customer guide](docs/kimi-work-en.md). Import the folder extracted from the ZIP. The repository’s `kimi/` folder is the legacy 0.2.22 build with two research tools. 请导入下载后解压出的文件夹。仓库的 `kimi/` 文件夹是旧版，仅含两项研究工具。
 - **Kimi Code CLI** — [Seven-tool setup / 七工具接入](docs/kimi-code-combined.md) | [Legacy two-tool ZIP 0.1.5 / 旧版两工具包](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/221358b9d22407096aeb4a39d86b9f9d0d475b79/downloads/xc-compliance-kimi-code-v0.1.5.zip) · [Optional product precheck / 中文初筛](#kimi-code-cli-precheck)
 
 ### GitHub Copilot in VS Code and CLI
 
-**Need a document checklist and the EU rule behind it?** [Read the checklist](https://xiaochucompliance.com/guides/documents?lang=en) or connect Copilot to [seven tools](docs/one-mcp.md) for product checks, legal sources and safety alerts.
+**Need a document checklist and the EU rule behind it?** [Read the checklist](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) or connect Copilot to [seven tools](docs/one-mcp.md) for product checks, legal sources and safety alerts.
 
 - **VS Code** — Run `MCP: Add Server` in the Command Palette, choose HTTP and enter `https://xiaochucompliance.com/mcp/combined?lang=en`. [Microsoft setup guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
 - **Copilot CLI** — For a new connection, run the two commands below. If you already use the five-tool `/mcp` connection, keep it for checklists or update its URL to include research. Review permissions and avoid adding the same tools twice.
@@ -289,7 +258,7 @@ copilot mcp get xc-combined
 
 Check tool activity for successful results from `get_document_checklist` and `search_legal_sources`. No file upload or Xiaochu API key is needed. Copilot usage limits may apply.
 
-**申请欧代要准备什么？还想查法规原文？** 可以[直接看资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)，也可以让 Copilot 用[同一个连接](docs/one-mcp.md#zh)查资料、法规和安全通报。
+**申请欧代要准备什么？还想查法规原文？** 可以[直接看资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)，也可以让 Copilot 用[同一个连接](docs/one-mcp.md#zh)查资料、法规和安全通报。
 
 - **VS Code** — 在命令面板运行 `MCP: Add Server`，选择 HTTP，粘贴 `https://xiaochucompliance.com/mcp/combined?lang=zh`。
 - **Copilot CLI** — 首次连接可运行下面两行命令。已有五项工具的 `/mcp` 连接可以继续查清单。要增加法规和通报检索，请更新原连接地址，核对权限，避免重复添加。
@@ -491,9 +460,9 @@ For setup in Claude, see the [English guide](docs/claude-connector-guide.md) or 
 
 ## Kimi package in this repository
 
-**Kimi Work 0.2.23** connects seven read-only tools for product prechecks, EU rules, historical alerts, documents, fees and service information. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en) or [fees](https://xiaochucompliance.com/plans?lang=en). Use public details only. No sign-in or upload is required for the precheck.
+**Kimi Work 0.2.23** connects seven read-only tools for product prechecks, EU rules, historical alerts, documents, fees and service information. For other questions, use the [free product precheck](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck), [document checklist](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) or [fees](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing). Use public details only. No sign-in or upload is required for the precheck.
 
-**Kimi Work 0.2.23** 提供商品初筛、法规、历史通报、资料、费用及服务等七项只读工具。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh)。仅填写公开信息即可初筛，无需登录或上传文件。
+**Kimi Work 0.2.23** 提供商品初筛、法规、历史通报、资料、费用及服务等七项只读工具。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)。仅填写公开信息即可初筛，无需登录或上传文件。
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.23 ZIP](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip)
 
@@ -636,7 +605,7 @@ Harness 0.2.2-rc.5 applied and removed the override in a web profile configurati
 
 > 成人棉质围巾销往德国。我允许将上述公开信息发给霄楚做免费初筛。下单前先核对什么？请解释为什么。
 
-Prefer the web? [Check a product](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with a description alone. No login or uploads required. / [直接在网页自查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，只需商品描述，免登录、免上传。
+Prefer the web? [Check a product](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck) with a description alone. No login or uploads required. / [直接在网页自查](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)，只需商品描述，免登录、免上传。
 
 **Legacy two-tool setup only.** Add the optional product-check connection below only if you kept the two-tool research connection and do not already use the seven-tool combined connection. For legal articles and Safety Gate alerts, keep the [research connection](kimi/INSTALL.txt). You can use either connection independently. The example below returns results in Chinese. For English, change only the `xc-gpsr` URL to `https://xiaochucompliance.com/mcp?lang=en`. Keep just one `xc-gpsr` entry.
 
@@ -759,9 +728,9 @@ This repository is source-installable and is not currently published to npm. The
 
 ### GPSR listing and label gap check · GPSR 商品页与标签缺项检查
 
-To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
+To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
 
-准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方是虾评试用版，可用于法规和历史通报查询。下载 ZIP 需先登录虾评。
+准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方是虾评试用版，可用于法规和历史通报查询。下载 ZIP 需先登录虾评。
 
 ### Try the Coze Skill on Xiaping
 

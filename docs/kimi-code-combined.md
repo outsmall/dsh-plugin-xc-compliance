@@ -2,7 +2,7 @@
 
 # GPSR Listing & Label Gap Check · Kimi Code Free EU Product Compliance Check
 
-[No Kimi connection? Enter product details on the free website](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
+[No Kimi connection? Enter product details on the free website](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle)
 
 Kimi Code CLI and Kimi Work use different plugin and connection settings. This guide is for the CLI. The separate [Kimi Work guide](kimi-work-en.md) covers the 0.2.23 seven-tool plugin; the retained 0.2.22 version has two research tools.
 
@@ -24,7 +24,7 @@ Check the actual tool trace to see what ran. Share only generic public facts, no
 
 # Kimi Code 接入
 
-[未连接 Kimi？直接在免费网页手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+[未连接 Kimi？直接在免费网页手填](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing#ownManualTitle)
 
 本页适用于 Kimi Code CLI。Kimi Work 0.2.23 七工具插件及旧版说明见[单独指南](kimi-work-zh.md)，两者配置不可混用。
 
