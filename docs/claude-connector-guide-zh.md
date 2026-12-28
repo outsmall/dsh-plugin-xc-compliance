@@ -6,6 +6,8 @@
 
 准备将商品销往欧洲？用简短的产品描述初查可能适用的法规和资料缺口。[官网免费检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件。
 
+**在 Claude 中使用：** [打开 Claude 目录的免费欧盟产品合规检查](https://claude.ai/directory/free-eu-product-compliance-check)。登录 Claude 后即可查看连接器和连接状态。连接器提供七项只读工具，无需霄楚账号。无需登录时，可使用上方官网免费检查。
+
 想先确认费用和办理步骤？可直接查阅[欧代办理指南](https://xiaochucompliance.com/guides/eu-representative?lang=zh#appointment)和[现行套餐与费用](https://xiaochucompliance.com/plans?lang=zh)，无需先连接 Claude、登录或提交商品资料。价格参考和初筛都不是正式委任；签署前请核对书面授权覆盖的商品与任务。如需按您的商品范围获取报价，可[到客户工作台申请人工复核报价](https://xiaochucompliance.com/app?lang=zh)。
 
 ## Claude Code
