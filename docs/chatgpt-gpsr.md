@@ -65,6 +65,10 @@ GPSR: EU Product Safety Checks
 
 ### 2. 先试一句，不用上传文件
 
+> 我准备把成人用棉布围裙卖到法国。上架前该先核对什么？请分开列出根据这段描述可以判断的事项、还要向厂家确认的资料，以及相应的欧盟官方依据。
+
+先看回答有没有帮您排出优先顺序。若缺少会影响判断的信息，例如围裙是否宣称具有防护用途，可以补上一句，再问这会改变哪些要求。需要准备欧代申请时，再查资料清单。
+
 > 请霄楚合规AI助手（EU Product Compliance Check）查一下申请欧代的资料清单。哪些资料由我准备，哪些需要向厂家索取？清单里没有明确说明的，请标为待确认。
 
 **手上只有照片，能先做什么？** 可以这样分工，清单本身没有指定由谁提供资料。
@@ -190,6 +194,10 @@ Once connected, start a chat from the plugin page. If a sample question appears,
 Describe the product and its intended use to ask which rules may apply, what information is missing and why it matters. You can also ask for historical safety alerts, legal excerpts, a document checklist or an annual estimate. Results are preliminary and do not appoint a representative. If these tools are unavailable in your chat, use the free web check above.
 
 ### 2. Try one question without uploading a file
+
+> I’m planning to sell cotton aprons for adults in France. What should I check before listing them? Please separate what you can tell from this description, what I need to ask the manufacturer, and the relevant official EU sources.
+
+Look for a clear order of action. If a missing detail could change the answer, such as whether the apron is advertised as protective, add that detail and ask which requirements it changes. When you’re ready to prepare an EU representative application, ask for the document checklist.
 
 > Please use EU Product Compliance Check to look up the EU representative document checklist. What can I prepare myself, and what should I request from the manufacturer? Flag anything the checklist leaves unclear.
 
