@@ -16,6 +16,13 @@ If you see only two research tools in a directory, verify the [official GPSR MCP
 
 Using the Cline extension? Open **MCP Servers → Remote Servers**. Enter a server name, paste the English URL above, select **Streamable HTTP**, and add it. The same manual setup works with the Chinese URL below. No API key is needed. Look for `assess_product_intake` in the tool list, then check whether the first question actually invokes it. [Cline remote setup instructions](https://docs.cline.bot/mcp/mcp-overview).
 
+For an isolated terminal trial, Cline CLI 3.0.77 successfully saved and removed the remote connection using these commands. The check did not run a model.
+
+```sh
+cline mcp add xc-compliance "https://xiaochucompliance.com/mcp/combined?lang=en" --transport http --yes
+cline mcp remove xc-compliance
+```
+
 The two language files use the same server ID, so choose one; do not merge both. Review the URL before saving in a workspace you already trust. In your intended chat session, use `MCP: List Servers` to check the connection; if it is unavailable, check your session and organization policy rather than broadening trust.
 
 Already using a research or precheck connection? Keep it if it meets your needs. The combined connection exposes all seven tools. Try it in a fresh project first. Keep separate connections for narrower permissions. Tool names may have a different prefix, so check any automation before switching.
@@ -43,6 +50,13 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 [VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
 
 使用 Cline 扩展？打开 **MCP Servers → Remote Servers**，填写服务器名称，粘贴上方简中地址，选择 **Streamable HTTP** 后添加。无需 API 密钥。先确认工具列表里有 `assess_product_intake`，再在实际对话的工具记录中确认是否调用。[Cline 远程接入说明](https://docs.cline.bot/mcp/mcp-overview)。
+
+使用终端也可添加或移除连接。已用 Cline CLI 3.0.77 验证英文入口的配置写入和移除，简中请使用下方同语地址。
+
+```sh
+cline mcp add xc-compliance "https://xiaochucompliance.com/mcp/combined?lang=zh" --transport http --yes
+cline mcp remove xc-compliance
+```
 
 中英文示例使用同一服务器 ID，请二选一，不要合并两份。先核对地址，再保存到已信任的工作区。在目标会话使用 `MCP: List Servers` 核查连接；如无法使用，先检查会话和组织策略，不要扩大信任范围。
 
