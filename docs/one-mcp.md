@@ -20,6 +20,11 @@ For an isolated terminal trial, Cline CLI 3.0.77 successfully saved and removed 
 
 ```sh
 cline mcp add xc-compliance "https://xiaochucompliance.com/mcp/combined?lang=en" --transport http --yes
+```
+
+To remove the connection later:
+
+```sh
 cline mcp remove xc-compliance
 ```
 
@@ -55,6 +60,11 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 
 ```sh
 cline mcp add xc-compliance "https://xiaochucompliance.com/mcp/combined?lang=zh" --transport http --yes
+```
+
+日后需要移除时：
+
+```sh
 cline mcp remove xc-compliance
 ```
 
