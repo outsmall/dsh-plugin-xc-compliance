@@ -21,6 +21,10 @@ For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mc
 
 ### Install 0.3.0 · 安装 0.3.0
 
+**DeepSeek Harness session logs.** When you use the official DeepSeek model API, Harness can include a session log. To stop adding that log to future requests, open **Settings → General → Upload Session Log** and turn it off. The selected model still receives your prompt, and Xiaochu’s MCP receives the public information you approve for a check. [DeepSeek session-log settings](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md#configuration).
+
+**DeepSeek Harness 会话日志。** 使用 DeepSeek 官方模型 API 时，Harness 可随请求附带会话日志。如需关闭后续请求的这项上传，请在 **设置 → 通用 → 会话日志上传设置** 中关闭。您选择的模型仍会收到对话输入，霄楚 MCP 会收到您同意用于查询的公开商品信息。[DeepSeek 会话日志设置](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.zh.md#configuration)。
+
 In an existing DeepSeek Harness 0.2.2-rc.5 installation on Windows, use this pinned source for the **seven-tool** version. Review the install confirmation, then enable the plugin in the same profile. This does not require the community directory.
 
 ```powershell
