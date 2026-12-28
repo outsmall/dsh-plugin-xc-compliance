@@ -10,7 +10,7 @@
 
 1. [下载 Kimi Work 0.2.23 安装包](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip)，解压后选择包含 `kimi.plugin.json` 的文件夹。若客户端支持网址导入，也可使用该链接。
 2. 在 Kimi 桌面端进入 **Work → 插件**，导入并启用「免费欧盟产品合规检查」。已有旧版时先核对版本，使用客户端提供的更新或导入入口，避免重复安装。
-3. 在 Work 会话中选择已启用的插件，检查 MCP 连接是否成功。Kimi Code 是独立客户端，请看 [Kimi Code 指南](kimi-code-combined.md)。
+3. 新建 Work 会话，在输入框输入 `/`，选择已安装的「免费欧盟产品合规检查」，确认 MCP 连通后再提供公开商品信息。这个试用步骤会手动选中插件。参见 [Kimi 插件中心说明](https://www.kimi.com/help/kimi-work/plugin-center)。Kimi Code 是独立客户端，请看 [Kimi Code 指南](kimi-code-combined.md)。
 
 ## 试一次
 
