@@ -58,7 +58,7 @@ Before you source, design or list a product for the EU, check which rules may ap
 
 - Call `assess_product_intake` for a product-specific EU precheck. Use `{"products":[{"name":"scissors"}],"response_mode":"compact"}` to start. Omit unknown facts.
 - Read `public_prescreen` and present `possible_laws` and `conditional_references` as useful next checks. Check `public_search_status` before referring to related product evidence. Ask a focused question when the answer would change the regulatory assessment.
-- 用 `assess_product_intake` 开始。先返回 `public_prescreen` 里的可能适用法规和条件建议。只有答案会影响法规判断时才补问。查具体条款时，再调用 `search_legal_sources`。
+- 用 `assess_product_intake` 开始。先返回 `public_prescreen` 里有依据的候选法规和资料缺口，再补与当前商品有关的条件建议。只有答案会影响法规判断时才补问。查具体条款时，再调用 `search_legal_sources`。
 
 ## Check a CSV on your computer
 
@@ -98,9 +98,9 @@ The dedicated Doubao adapter has seven read-only tools at the server level. That
 | Annual estimate · 年费估算 | `get_annual_budget` |
 | Service scope · 服务范围 | `get_service_info` |
 
-**What you get from a product check.** `assess_product_intake` returns preliminary rule candidates and evidence gaps based on the public facts provided. Start with the first supported next step. If the result has no specific follow-up, explain the evidence gap rather than inventing missing facts or implying approval.
+**What you get from a product check.** `assess_product_intake` returns preliminary rule candidates and evidence gaps based on the public facts provided. Lead with the product’s possible rules and the first supported action. Add up to two specific conditional checks when the details or credible comparable products support them. One check is useful. Skip unsupported suggestions and keep comparable products separate from facts about the seller’s model.
 
-**商品初筛会返回什么？** `assess_product_intake` 根据已提供的公开信息给出可能适用的法规和资料缺口。先说明有依据的第一个核对动作。如未返回具体追问，请说明证据缺口，不要猜测未知信息，也不要说成已批准。
+**商品初筛会返回什么？** `assess_product_intake` 根据已提供的公开信息给出可能适用的法规和资料缺口。先给可能适用的法规和有依据的第一个核对动作。再补最多两条有依据、与这款商品有关的条件建议。有一条就给一条，没有就省略。把同类商品线索和客户实际型号的事实分开说明。
 
 Use only public product facts with permission. Never send private documents or identifiers. Check the date of each legal snapshot. A similar alert does not establish a recall of your item.
 
