@@ -46,7 +46,7 @@
 
 ## 1. 按需求下载
 
-- [千问办公技能 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。
+- [下载千问办公技能](https://xiaochucompliance.com/agent-hub/download/qwenwork-skill.zip)　帮助千问整理问题、资料缺口和下一步。技能本身不连接服务。需要重现旧项目时，可取[历史版本 0.4.6](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip)。
 - [旧版双连接配置和使用说明](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip)　解压后打开 `index.html`。请勿把配置包当作技能导入。
 
 在支持本地技能的千问办公项目中安装技能包。核对技能标识 `xiaochu-eu-compliance` 是否已启用。此技能只提供研究与初筛帮助，不办理登录、上传、正式申请或签署。
@@ -116,7 +116,7 @@ Use only the tools relevant to the question. The client may prefix tool names. A
 
 [Check a product on the web](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) with just a description. No login or file upload is required on that page.
 
-For repeated use in Qwen Work, connect the seven tools below. You can also install the optional [0.4.6 Skill](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled.
+For repeated use in Qwen Work, connect the seven tools below. You can also install the optional [Qwen Work Skill download](https://xiaochucompliance.com/agent-hub/download/qwenwork-skill.zip) in a project that supports local skills. Check that `xiaochu-eu-compliance` is enabled. For an older setup, [download the archived 0.4.6 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/xc-compliance-qwen-skill-v0.4.6.zip).
 
 The website download labeled **Download retrieval configuration** provides two research tools only (EU legal sources and historical safety alerts). For a product precheck, use the seven-tool connection below. Choose one setup; do not add duplicate tools.
 
