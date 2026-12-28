@@ -14,6 +14,10 @@
 2. Use the role prompt below. Test with a product name alone and check the tool selection, arguments and final answer.
 3. Verify account permissions and transport compatibility in the console before publishing.
 
+**先选对入口。** 星辰后台的「资源管理 → 新建插件」填写的是普通 API 的路径和请求方法。要接入上面的联合 MCP，请打开工作流的「Agent 智能决策节点」，在「MCP 服务器地址」栏粘贴链接。
+
+**Choose the MCP field in the workflow.** The Resource Management form for a new plugin asks for a regular API path and HTTP method. To use the combined MCP above, paste the URL in the Agent decision node’s MCP server address field.
+
 [Official node documentation](https://www.xfyun.cn/doc/spark/Agent03-%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.html)
 
 # 星火工作流接入草案
