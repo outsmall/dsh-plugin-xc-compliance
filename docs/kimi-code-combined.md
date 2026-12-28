@@ -1,4 +1,6 @@
-# Kimi Code · Free EU Product Compliance Check
+<a id="kimi-code--free-eu-product-compliance-check"></a>
+
+# GPSR Listing & Label Gap Check · Kimi Code Free EU Product Compliance Check
 
 [No Kimi connection? Enter product details on the free website](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
 

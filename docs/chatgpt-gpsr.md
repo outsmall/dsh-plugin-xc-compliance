@@ -1,4 +1,6 @@
-# Free EU Product Compliance Check
+<a id="free-eu-product-compliance-check"></a>
+
+# GPSR Listing & Label Gap Check · Free EU Product Compliance Check
 
 **by Xiaochu Compliance**
 

@@ -1,4 +1,6 @@
-# Kimi Work · 免费欧盟产品合规检查
+<a id="kimi-work--免费欧盟产品合规检查"></a>
+
+# GPSR 商品页与标签缺项检查｜Kimi Work 免费欧盟产品合规检查
 
 **霄楚合规 · Xiaochu Compliance**
 

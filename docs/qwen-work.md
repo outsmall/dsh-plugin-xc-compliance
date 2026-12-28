@@ -1,4 +1,6 @@
-# 千问办公 · 免费欧盟产品合规检查
+<a id="千问办公--免费欧盟产品合规检查"></a>
+
+# GPSR 商品页与标签缺项检查｜千问办公免费欧盟产品合规检查
 
 想先查一件商品？[直接填写商品描述](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，免登录、免上传。需要在千问办公中反复使用时，再按下列步骤设置。
 
