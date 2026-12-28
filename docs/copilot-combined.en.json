@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "xiaochu-eu-precheck": {
+      "type": "http",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=en",
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

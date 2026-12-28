@@ -14,7 +14,9 @@ If you see only two research tools in a directory, verify the [official GPSR MCP
 
 **For AI developers:** The [machine-readable service catalog](https://xiaochucompliance.com/.well-known/ai-catalog.json) links to our [MCP server card](https://xiaochucompliance.com/mcp/server-card). Read `remotes` in that card to find the combined Streamable HTTP endpoint, then use `tools/list` to discover the seven tools. The catalog also lists a separate A2A interface.
 
-[VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
+**Copilot in VS Code.** In a Copilot chat, open **Chat: Open Customizations → MCP Servers → Add Server**, choose HTTP and enter the combined URL above. Choose **Global → Copilot Global** for your personal setup. You can also merge only our server entry from [Copilot JSON](copilot-combined.en.json) into `~/.copilot/mcp-config.json`, or use it as a workspace-root `.mcp.json`. Check that `assess_product_intake` appears in the session before trying a product question.
+
+[Editor-managed VS Code JSON](vscode-combined.en.json) still uses `.vscode/mcp.json`. Keep it for existing editor-managed setups. [Microsoft configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration).
 
 Using the Cline extension? Open **MCP Servers → Remote Servers**. Enter a server name, paste the English URL above, select **Streamable HTTP**, and add it. The same manual setup works with the Chinese URL below. No API key is needed. Look for `assess_product_intake` in the tool list, then check whether the first question actually invokes it. [Cline remote setup instructions](https://docs.cline.bot/mcp/mcp-overview).
 
@@ -56,7 +58,9 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 
 **给 AI 开发者：** [机器可读服务目录](https://xiaochucompliance.com/.well-known/ai-catalog.json)链接到[MCP 服务卡](https://xiaochucompliance.com/mcp/server-card)。从服务卡的 `remotes` 读取联合 Streamable HTTP 地址，再用 `tools/list` 发现七项工具。目录还提供独立的 A2A 接口。
 
-[VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
+**VS Code 中使用 Copilot。** 在 Copilot 聊天打开 **Chat: Open Customizations → MCP Servers → Add Server**，选择 HTTP，粘贴上方联合地址。个人配置可选 **Global → Copilot Global**。也可从 [Copilot JSON](copilot-combined.zh.json) 只合入本服务至 `~/.copilot/mcp-config.json`，或用作工作区根目录的 `.mcp.json`。先确认当前会话列出 `assess_product_intake`，再试商品问题。
+
+[编辑器管理的 VS Code JSON](vscode-combined.zh.json) 仍用 `.vscode/mcp.json`，适合保留现有编辑器连接。[微软配置说明](https://code.visualstudio.com/docs/agents/reference/mcp-configuration)。
 
 使用 Cline 扩展？打开 **MCP Servers → Remote Servers**，填写服务器名称，粘贴上方简中地址，选择 **Streamable HTTP** 后添加。无需 API 密钥。先确认工具列表里有 `assess_product_intake`，再在实际对话的工具记录中确认是否调用。[Cline 远程接入说明](https://docs.cline.bot/mcp/mcp-overview)。
 
@@ -114,9 +118,9 @@ The demo flags three missing EU responsible person fields for `mug-01`: name, po
 
 ### Local listing checks in VS Code · 在 VS Code 本地核对商品页字段
 
-For VS Code Copilot's native `.vscode/mcp.json`, merge this entry under `servers`. Keep existing entries. The TensorBlock profile may display `mcpServers` in its VS Code export; use the native format below. Use `--demo` separately in a terminal, never in the MCP launch arguments. [VS Code MCP settings](https://code.visualstudio.com/docs/agent-customization/mcp-servers).
+For editor-managed `.vscode/mcp.json`, merge the example below under `servers`. For the Copilot harness, choose **Copilot Global** and add this server as a stdio command with `npx` and arguments `-y` and `gpsr-mcp@0.3.6`. A portable Copilot file instead uses `mcpServers`. Keep existing entries. Run `--demo` separately in a terminal. [VS Code MCP settings](https://code.visualstudio.com/docs/agent-customization/mcp-servers).
 
-VS Code Copilot 原生 `.vscode/mcp.json` 请用 `servers`，保留已有项。TensorBlock 的 VS Code 导出如果显示 `mcpServers`，可用下方格式。`--demo` 另在终端运行，不放进 MCP 启动参数。此配置用于本地字段核对；查具体商品可能涉及的法规，用上文远程初筛。
+VS Code 编辑器管理的 `.vscode/mcp.json` 使用下方 `servers` 格式。Copilot 会话请选 **Copilot Global**，以 stdio 添加命令 `npx`，参数填 `-y` 和 `gpsr-mcp@0.3.6`。Copilot 的便携配置文件使用 `mcpServers`。保留已有项，`--demo` 单独在终端运行。查具体商品可能涉及的法规，请用上文远程初筛。
 
 ```json
 {
