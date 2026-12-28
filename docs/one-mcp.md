@@ -14,6 +14,8 @@ If you see only two research tools in a directory, verify the [official GPSR MCP
 
 [VS Code JSON](vscode-combined.en.json). VS Code: save this as `.vscode/mcp.json` in a new workspace. If it already exists, merge only this server and preserve the others.
 
+Using the Cline extension? Open **MCP Servers → Remote Servers**. Enter a server name, paste the English URL above, select **Streamable HTTP**, and add it. The same manual setup works with the Chinese URL below. No API key is needed. Look for `assess_product_intake` in the tool list, then check whether the first question actually invokes it. [Cline remote setup instructions](https://docs.cline.bot/mcp/mcp-overview).
+
 The two language files use the same server ID, so choose one; do not merge both. Review the URL before saving in a workspace you already trust. In your intended chat session, use `MCP: List Servers` to check the connection; if it is unavailable, check your session and organization policy rather than broadening trust.
 
 Already using a research or precheck connection? Keep it if it meets your needs. The combined connection exposes all seven tools. Try it in a fresh project first. Keep separate connections for narrower permissions. Tool names may have a different prefix, so check any automation before switching.
@@ -39,6 +41,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 如果目录只显示两项检索工具，请核对 [GPSR MCP 官方目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)，初筛请用上方统一地址。这个远程服务不是本地表格检查工具 `gpsr-mcp`。[VerifyMCP 也提供接入示例](https://verifymcp.io/servers/outsmall-xc-compliance/mcp-combined)，可选 Claude Code、Cursor、VS Code 等客户端。该目录已切到联合地址，连接后请在客户端核对工具列表。
 
 [VS Code JSON](vscode-combined.zh.json). VS Code 新工作区保存为 `.vscode/mcp.json`；已有配置只合入此连接，不覆盖其他服务。
+
+使用 Cline 扩展？打开 **MCP Servers → Remote Servers**，填写服务器名称，粘贴上方简中地址，选择 **Streamable HTTP** 后添加。无需 API 密钥。先确认工具列表里有 `assess_product_intake`，再在实际对话的工具记录中确认是否调用。[Cline 远程接入说明](https://docs.cline.bot/mcp/mcp-overview)。
 
 中英文示例使用同一服务器 ID，请二选一，不要合并两份。先核对地址，再保存到已信任的工作区。在目标会话使用 `MCP: List Servers` 核查连接；如无法使用，先检查会话和组织策略，不要扩大信任范围。
 
