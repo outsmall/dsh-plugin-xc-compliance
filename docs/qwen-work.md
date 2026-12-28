@@ -28,6 +28,7 @@
 - 已有这项工具，可以直接试问，无需再加霄楚连接。
 - 只有法规和历史通报两项工具，又想做商品初筛，可把原霄楚研究连接那一项换成上面的 `xc-combined`。也可保留研究连接，按下文只加 `xc-gpsr`。选一种即可。
 - 项目有其他服务时，保留 `.mcp.json` 和其他服务的配置。项目里从未添加霄楚时，只把 `xc-combined` 合入 `mcpServers`。
+- 如果旧的用户级连接和项目里的 `xc-combined` 同名，请在当前项目核对实际连接地址。随千问办公提供的 `qoderclicn mcp list` 可显示当前客户端使用的地址，简中初筛应是上面的 `combined?lang=zh`。只需检查当前项目的霄楚配置，其他连接可照常使用。
 
 ### 七项工具怎么选
 
@@ -137,6 +138,7 @@ First look for `assess_product_intake` in the tool list.
 - If you see it, try the example below using your existing connection.
 - If you only see the two research tools and want product checks, replace the Xiaochu research entry with `xc-combined` above. You can also keep the research entry and add only `xc-gpsr` as shown below. Choose one setup.
 - If the project has other services, keep `.mcp.json` and those entries. If Xiaochu is new to the project, merge just `xc-combined` into `mcpServers`.
+- If an older user-level connection has the same name as `xc-combined`, check the address actually used in this project. The `qoderclicn mcp list` command shipped with Qwen Work shows the active address. For the English product check it should end in `combined?lang=en`. Keep the connections you use in other projects.
 
 **Separate connections.** The [downloadable examples](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/2480323e9575a02d3ff67156b06932617a1fdf57/downloads/qwen-quickstart-07.zip) use Chinese for the precheck. For English, use the settings below.
 
