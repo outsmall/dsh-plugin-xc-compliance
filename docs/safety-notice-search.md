@@ -14,6 +14,8 @@
 - [SR/04386/25](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10096984) concerns wire insulation inside the BASU-1601 switches. Ask the supplier to identify the switch assembly for your model and show the corresponding insulation test results.
 - [A12/01618/23](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10008765) concerns power cord anchorage. Compare the cord fixing on the sample with the tested design, then ask for the cord pull test record.
 
+**Ordering string lights advertised for outdoor use?** Check the plug's suitability for the stated exposure and whether the tested insulation covers the exact assembly you plan to sell. Safety Gate [A12/00516/22](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10005207?lang=en) describes electric shock risk in model EK-04 and removal of its marketplace listing. The [Irish CCPC notice](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/shein-recalls-g40-led-outdoor-string-lights-sold-on-shein-marketplace) separately records a recall of a different model, HJ-15L, for electric shock and fire risks. Keep the actions and models with their own sources.
+
 These are historical examples, not findings about the product you plan to sell. Check the linked authority records before relying on them.
 
 ## 中文
@@ -27,6 +29,8 @@ These are historical examples, not findings about the product you plan to sell. 
 
 - [SR/04386/25](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10096984) 涉及 BASU-1601 开关内部导线绝缘。请供应商标出同型号开关的内部结构，并指出检测报告中对应的绝缘测试结果。
 - [A12/01618/23](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10008765) 涉及电源线固定。先核对样品和报告使用的固定结构是否相同，再看电源线拉力测试记录。
+
+**准备采购户外灯串？** 请厂家核对插头是否适合所宣称的使用环境，并确认绝缘测试覆盖拟售的实际型号。Safety Gate [A12/00516/22](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10005207?lang=en) 涉及 EK-04 的触电风险，通报所列措施为平台下架。[爱尔兰 CCPC 公告](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications/details/shein-recalls-g40-led-outdoor-string-lights-sold-on-shein-marketplace) 涉及另一型号 HJ-15L 的触电和火灾风险，措施为召回。引用时把两款型号和各自措施分开。
 
 历史通报帮助确定核对重点。请打开原文复核，不能直接据此判定自己的商品有同样问题。
 
