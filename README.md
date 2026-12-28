@@ -697,6 +697,8 @@ To opt in to discovery, enable the experimental Custom Plugin Index bundle under
 
     https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json
 
+If Discover reports a source format error, use the [verified index URL](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/b913f8ed9490103d2f178f4cbe92837098cbd5c4/index.json) as the source instead. 如「发现」提示索引格式错误，可改用[已验证的索引地址](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/b913f8ed9490103d2f178f4cbe92837098cbd5c4/index.json)。
+
 This author-maintained index retains 0.2.0 and pins 0.3.0 to source commit `32efb3958548f95b24e1b9a31061980fda38b5e7`. DSH does not bundle this index by default. Review the source shown in DSH's install confirmation before installing. The previous dsh.pub listing is historical. The community site is offline; its archive pins 0.2.0. Choose 0.3.0 from this custom index for product prechecks and seven tools.
 
 ## R7 check
