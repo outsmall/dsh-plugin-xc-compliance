@@ -104,7 +104,11 @@ The dedicated Doubao adapter has seven read-only tools at the server level. That
 
 Use only public product facts with permission. Never send private documents or identifiers. Check the date of each legal snapshot. A similar alert does not establish a recall of your item.
 
+Keep any stated manufacturing country and target market in the conversation. The intake tool has no fields for these countries. Reserve `claims` for product claims or comparisons, and tell the seller when country-specific requirements need a separate check.
+
 经同意后只传公开商品事实，不传私人文件或识别码。请核对法规快照日期。同类产品的通报不能证明您的商品被召回。
+
+制造国和目标销售国如已明确，请在当前对话中保留。初筛工具目前没有这两个国家字段，`claims` 用于产品宣称或比较。涉及某国的具体要求时，请提示卖家另行核查。
 
 ## Verify the primary provision · 核对法规原文
 
