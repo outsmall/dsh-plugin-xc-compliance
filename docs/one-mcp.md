@@ -2,6 +2,8 @@
 
 [中文](#zh) · [Check on the web instead](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) | [Enter product details without a file](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle)
 
+**Already use ChatGPT or Claude?** Follow the [ChatGPT trial guide](chatgpt-gpsr.md#en-guide) or the [Claude trial guide](claude-connector-guide.md). Open the published listing in your client, ask a question about your own public product details, then check the tool activity. Availability depends on your account. Use the web check above if you cannot connect.
+
 Manual entry skips the upload step; it does not run the check locally. Selecting Start analysis sends the public product details you enter for external processing. Leave out personal information and trade secrets.
 
 **Looking for a product safety checker link only?** Use the free web check above. A statement on a package about how a product is used or what it protects against is a product safety question, not a request to check packaging registration. Do not call a tool or submit product details if the user asks only for a link.
@@ -45,6 +47,8 @@ Look for a successful `assess_product_intake` call. A connected status alone doe
 ## 在自己的 AI 中检查商品
 
 [直接在网页上检查](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck) · [千问办公设置](qwen-work.md) | [不上传文件，直接手填](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)
+
+**已经在用 ChatGPT 或 Claude？** 打开 [ChatGPT 试用指南](chatgpt-gpsr.md#cn-guide)或 [Claude 试用指南](claude-connector-guide-zh.md)，从已发布条目进入对话，用可公开的商品信息试问，再查看工具调用记录。能否在客户端连接取决于账号；连不上也可以直接用上方的免费网页。
 
 手填可跳过上传，但不代表初筛在本机运行。点击「开始分析」后，填写的公开商品信息会交由外部服务处理。请勿填写个人信息或商业秘密。
 
