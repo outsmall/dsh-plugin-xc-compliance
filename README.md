@@ -750,6 +750,12 @@ Send generic product or risk keywords and public URLs. Keep credentials, custome
 
 This repository is source-installable and is not currently published to npm. It is publicly listed in the [dsh.pub community catalog](https://dsh.pub/en/plugins/dsh-plugin-xc-compliance/) through GitHub topic auto-discovery. The separate intake PR was closed without merge; the catalog listing does not establish maintainer approval or a successful model call. Users may also opt in to the author-maintained custom index above.
 
+### GPSR listing and label gap check · GPSR 商品页与标签缺项检查
+
+To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
+
+准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方虾评试用版仍可用于法规和历史通报查询。
+
 ### Try the Coze Skill on Xiaping
 
 The [XC Compliance Skill](https://xiaping.coze.com/skill/4854be0e-b762-43e2-b006-1f409c066892) is available in Xiaping's public trial area. To look up regulations and alerts, add `https://agent.xiaochucompliance.com/agent-tools/mcp/coze` in an MCP-capable workspace and enable `search_legal_sources` and `search_risk_cases`. The public endpoint accepts read-only requests without an API key.
