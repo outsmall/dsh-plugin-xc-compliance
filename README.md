@@ -752,9 +752,9 @@ This repository is source-installable and is not currently published to npm. It 
 
 ### GPSR listing and label gap check · GPSR 商品页与标签缺项检查
 
-To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
+To check your product before listing it in the EU, [open the free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) and enter its name and intended use. You can check for missing safety information and see what to ask a supplier. The Xiaping trial below is a separate way to look up legal sources and historical alerts.
 
-准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方虾评试用版仍可用于法规和历史通报查询。
+准备上架欧盟？[免登录检查商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，填写品名和用途，先核对商品页及标签还缺什么、该向厂家问什么。下方虾评试用版仍可用于法规和历史通报查询。
 
 ### Try the Coze Skill on Xiaping
 
