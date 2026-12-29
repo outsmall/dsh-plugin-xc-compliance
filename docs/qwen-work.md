@@ -30,6 +30,8 @@
 - 项目有其他服务时，保留 `.mcp.json` 和其他服务的配置。项目里从未添加霄楚时，只把 `xc-combined` 合入 `mcpServers`。
 - 如果旧的用户级连接和项目里的 `xc-combined` 同名，请在当前项目核对实际连接地址。随千问办公提供的 `qoderclicn mcp list` 可显示当前客户端使用的地址，简中初筛应是上面的 `combined?lang=zh`。只需检查当前项目的霄楚配置，其他连接可照常使用。
 
+如果千问办公使用延迟工具搜索，先把客户原话提炼为短搜索词，例如“产品 合规 初筛 标签”或“商品 包装 欧盟”，查找 `assess_product_intake`；找到后按实际问题和分享权限调用。不要把整个中文问句当作唯一搜索词。搜索没找到时先核连接工具列表，无法使用则提供官网手填入口。此步骤仅适用于宿主提供工具搜索的情况。
+
 ### 七项工具怎么选
 
 | 想做什么 | 工具 |
@@ -97,6 +99,8 @@
 只分享您同意提供的公开事实，不提供个人信息、内部编号或客户文件。初筛用于发现证据缺口，不代表获批。
 
 ## Qwen Work · Free EU Product Compliance Check
+
+If the host exposes deferred tool search, search using short terms such as “product compliance precheck label” to find `assess_product_intake`. Call it only for a requested check with permission to share public facts. If unavailable, inspect the connected tool list or offer the manual web check. This applies only where the host provides tool search.
 
 ### Choosing among the seven tools
 
