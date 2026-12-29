@@ -43,7 +43,7 @@ GPSR: EU Product Safety Checks
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
 
 助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
@@ -116,8 +116,8 @@ GPSR: EU Product Safety Checks
 已有欧盟进口商？先问清对方是否负责这款商品、覆盖哪些型号，再决定是否另找欧代。
 
 1. **查缺项。** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填需提供可公开的商品名称和用途，材质按已知补充。提交后可看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
-2. **看费用，再决定是否试用。** [查看报价和 30 天免费体验条件](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。体验期间不限产品系列数量，不自动续费。
-3. **正式委托。** 如需委托霄楚，请在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交厂家和产品资料，由专人核对。初筛和试用都不会自动授予欧代资格。书面委托生效后，再按确认的范围使用欧代信息。
+2. **看费用，或先免费准备。** [查看报价和 30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh&selected=intro)。免费准备最多可整理 100 个产品系列，不收款，不续期，不包含欧代授权。
+3. **正式委托。** 如需委托霄楚，请在[客户工作台](https://xiaochucompliance.com/app?lang=zh)提交厂家和产品资料，由专人核对。初筛和免费准备都不会授予欧代资格。书面委托生效后，再按确认的范围使用欧代信息。
 
 ### 检测报告超过 20 MB，怎么办？
 
@@ -146,7 +146,7 @@ GPSR: EU Product Safety Checks
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [欧代服务免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
 
 助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
@@ -175,7 +175,7 @@ Includes up to 100 confirmed, eligible low-risk product families per contracting
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 
 Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
 
@@ -248,8 +248,8 @@ A short description is enough to start. If you already have a specific concern, 
 Already have an EU importer? Ask whether they take responsibility for this product and which models they cover before deciding whether to appoint a separate representative.
 
 1. **Check for gaps.** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). For manual entry, enter the product name and intended use. Add materials if known to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
-2. **Review the cost and trial terms.** [See pricing and the 30-day free trial](https://xiaochucompliance.com/plans?lang=en&selected=intro). The trial covers unlimited product families and doesn’t renew automatically.
-3. **Submit your documents for review.** To appoint Xiaochu, submit manufacturer and product details in the [customer workspace](https://xiaochucompliance.com/app?lang=en). Neither a precheck nor a trial automatically appoints a representative. Use the representative’s details only for covered products once the written mandate takes effect.
+2. **Review the cost, or prepare for free first.** [See pricing and 30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en&selected=intro). Free preparation covers up to 100 product families, takes no payment, doesn’t renew and doesn’t include EU representation.
+3. **Submit your documents for review.** To appoint Xiaochu, submit manufacturer and product details in the [customer workspace](https://xiaochucompliance.com/app?lang=en). Neither a precheck nor free preparation appoints a representative. Use the representative’s details only for covered products once the written mandate takes effect.
 
 ### What if my test report is over 20 MB?
 
@@ -278,7 +278,7 @@ Includes up to 100 confirmed, eligible low-risk product families per contracting
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day representation trial](https://xiaochucompliance.com/plans?lang=en&selected=intro)
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en&selected=intro)
 
 Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
 

@@ -110,11 +110,11 @@ Both services allow anonymous queries without an API key. Your client may requir
 | “Have similar products been recalled?” · 同类商品有召回吗？ | Research · `search_risk_cases` | Check the alert number and official source. 核对通报编号和官方原文，未检出不能证明安全。 |
 | “Just ask questions offline.” · 不联网，不给链接 | No tool call · 无需调用工具 | Ask about intended use, users and materials. 仅追问缺失事实，不发链接。 |
 | “What files should I prepare?” · 通用资料清单 | `get_document_checklist` | Use `{}`. Read `documents` and `formats`. 无需上传文件。 |
-| “What is the annual cost?” · 年费大约多少？ | `get_annual_budget` | Use `{}`. Quote `display_price` as an estimate without guessing exclusions or adding links. 仅报返回的参考价，不推断套餐排除项，不附试用链接。 |
-| “Just send the trial link.” · 只要试用入口 | `get_service_info` | Use `{}` and return only `urls.trial_information`. 按原样提供入口，由用户自行填写。 |
+| “What is the annual cost?” · 年费大约多少？ | `get_annual_budget` | Use `{}`. Quote `display_price` as an estimate without guessing exclusions or adding links. 仅报返回的参考价，不推断套餐排除项，不附免费准备链接。 |
+| “Just send the free preparation link.” · 只要免费准备入口 | `get_service_info` | Use `{}` and return only `urls.trial_information`. 按原样提供入口，由用户自行填写。 |
 | “Which category should I select on this form?” · 填表选哪类？ | `get_product_categories` | Use `{}` for form options only. 仅供填表。 |
 
-When a request needs a tool and the user permits it, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or trial links only when asked. If a tool is unavailable, say what could not be checked.
+When a request needs a tool and the user permits it, call the matching tool once. Reuse the result for unchanged facts. Skip tools for translation. Discuss services, prices or free preparation links only when asked. If a tool is unavailable, say what could not be checked.
 
 ### EU responsible person fee estimate · 欧代费用估算
 
@@ -225,11 +225,15 @@ Check product labels, test reports and past safety alerts. Once connected, start
 
 **同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)折算，平均每天约 0.22 美元。
 
-**能先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，可做基础分析，不限产品系列数，不收增项费，不自动续费或扣款。体验不含 CE 相关文件出具。正式欧代委任须另行审核并由双方确认。
+**可以先免费准备吗？** [30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh&selected=intro)：可整理最多 100 个产品系列、查看资料缺项、完成资料预审，并预览标签和上架资料。不收款，不续期。免费准备不包含欧代授权，期间请勿将欧代信息用于标签、包装或平台。正式欧代委任须另行审核、签约并付款。
+
+**标准欧代暂不承接：** 儿童用品、带电或含电池产品、食品接触产品、化妆品和防护用品。[免费初筛](https://xiaochucompliance.com/agent-check?lang=zh)仍对所有产品开放。化妆品和医疗器械须走独立评估。
 
 **Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) covers up to 100 confirmed, eligible low-risk product families per contracting business and averages about US$0.22 per day.
 
-**Can I try the service first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) covers basic analysis for unlimited product families, with no extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. EU representation requires separate review and acceptance by both parties.
+**Can I prepare for free first?** Yes, with [30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en&selected=intro). Organise up to 100 product families, find missing documents, get a document pre-review and preview your label and listing information. No payment is taken, and it does not renew. Free preparation does not include EU representation, so do not use our details on labels, packaging or listings during it. EU representation requires a separate review, signed agreement and payment.
+
+**Not currently accepted for standard EU representation:** children's products, electrical or battery-powered products, food-contact products, cosmetics and personal protective equipment. The [free precheck](https://xiaochucompliance.com/agent-check?lang=en) stays open to all products. Cosmetics and medical devices need a separate assessment.
 
 Check the tool activity separately from the citations. [Share a public result or report a problem / 公开反馈](https://github.com/outsmall/dsh-plugin-xc-compliance/issues/new?title=%5BChatGPT%5D%20GPSR%20lookup&body=Public%20issue%20%2F%20%E5%85%AC%E5%BC%80%E5%8F%8D%E9%A6%88%E3%80%82No%20private%20data%2C%20screenshots%20or%20logs.%20%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E6%97%A5%E5%BF%97%E3%80%82%0A%0AExample%20%2F%20%E7%A4%BA%E4%BE%8B%20(Article%2019%20or%200567%2F12)%0A%0ATool%20%2F%20%E5%B7%A5%E5%85%B7%20(completed%2C%20failed%2C%20not%20called%2C%20unclear)%0A%0ASource%20opened%20%2F%20%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%E8%83%BD%E5%90%A6%E6%89%93%E5%BC%80%0A%0AWhat%20was%20missing%20%2F%20%E8%BF%98%E7%BC%BA%E4%BB%80%E4%B9%88). No private details or files. 请勿附客户资料或文件。
 
@@ -651,7 +655,7 @@ Ask one question at a time. Check the tool name, inputs and returned result in t
 |---|---|---|
 | What do I need to apply for EU representation? | 申请欧代要准备什么资料？ | `get_document_checklist` |
 | What is the estimated annual fee for one bag in six colours? | 同一款包有六种颜色，欧代年费大约多少？ | `get_annual_budget` |
-| Is there a trial? | 可以先试用吗？ | `get_service_info` |
+| Can I prepare for free first? | 可以先免费准备吗？ | `get_service_info` |
 | Which product categories can I choose from? | 有哪些产品类别可选？ | `get_product_categories` |
 | Check what’s missing for an adult cotton tote sold in Germany. I only have photos. | 请帮我初筛成人棉布购物袋，销往德国，目前只有照片，还缺什么？ | `assess_product_intake` |
 | Where can I read GPSR Article 16? | 请查 GPSR 第 16 条的原文出处。 | `search_legal_sources` |
