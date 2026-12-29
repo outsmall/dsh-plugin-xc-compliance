@@ -1,10 +1,15 @@
 {
   "mcpServers": {
     "xc-compliance": {
-      "url": "https://agent.xiaochucompliance.com/agent-tools/mcp/kimi",
+      "url": "https://xiaochucompliance.com/mcp/combined?lang=zh",
       "enabledTools": [
-        "search_risk_cases",
-        "search_legal_sources"
+        "assess_product_intake",
+        "get_annual_budget",
+        "get_document_checklist",
+        "get_product_categories",
+        "get_service_info",
+        "search_legal_sources",
+        "search_risk_cases"
       ]
     }
   }

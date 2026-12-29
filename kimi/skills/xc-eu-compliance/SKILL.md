@@ -1,7 +1,11 @@
 ---
 name: xc-eu-compliance
-description: Free EU Product Compliance Check by Xiaochu Compliance. EU legal research and historical safety alerts. 霄楚合规 AI 助手，适用于 Safety Gate 通报编号查询、欧盟法规原文及产品资料核对。Look up specific Safety Gate notifications by number or URL and GPSR articles by citation. Assess EU-bound product materials, report-to-model coverage, labels, responsible-person arrangements and relevant official safety alerts for manufacturers, exporters and importers. Continue related follow-up questions and rechecks. Not for unrelated law, certification, payments or account operations.
+description: Free EU Product Compliance Check by Xiaochu Compliance. Screen products, identify possible EU rules, check documents and indicative fees. 商品初筛、资料清单与参考费用。 EU legal research and historical safety alerts. 霄楚合规 AI 助手，适用于 Safety Gate 通报编号查询、欧盟法规原文及产品资料核对。Look up specific Safety Gate notifications by number or URL and GPSR articles by citation. Assess EU-bound product materials, report-to-model coverage, labels, responsible-person arrangements and relevant official safety alerts for manufacturers, exporters and importers. Continue related follow-up questions and rechecks. Not for unrelated law, certification, payments or account operations.
 ---
+
+## Combined connection · 七项工具
+When available, use assess_product_intake for a product precheck, get_product_categories for category options, get_document_checklist for documents, get_annual_budget for indicative fees and get_service_info for service details. Use search_legal_sources and search_risk_cases for legal excerpts and historical alerts. Send only authorized public facts. If only the legacy research tools are connected, do not claim an intake ran. No tool submits applications or certifies products.
+商品初筛优先用 assess_product_intake；按需查询类别、资料、参考费用和服务信息。法规与通报分别检索。只传经同意的公开信息，不能代提交或认证。
 
 # xc-compliance · 霄楚合规 AI 助手
 

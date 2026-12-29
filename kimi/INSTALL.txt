@@ -1,13 +1,15 @@
 Free EU Product Compliance Check by Xiaochu Compliance
 Kimi Work display name: 免费欧盟产品合规检查
 
-xc-compliance · Kimi Work personal plugin v0.2.22
+xc-compliance · Kimi Work personal plugin v0.2.23
 
 ## Download the plugin
 
-[Download the 0.2.22 ZIP](https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/1c0dbb427434df403f03766b412fd28c5b751eae/downloads/xc-compliance-kimi-0.2.22.zip) · SHA-256 `cc97ecc1494969b6d8c60f804ddef416f16d14371f1aa1d40b3cffeba0b60aed`
+[Download the 0.2.23 ZIP](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip) · SHA-256 `69703ce6c92cc83695ac080168613701e5b5107e0ad1654bbc9a7f69bce308c5`
 
-If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. For GitHub import, use [this Kimi-only snapshot](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4) without adding `/kimi`. The three plugin files match the ZIP. If only Plugin Builder is available, follow the steps below. Desktop conversion remains unverified.
+This is the recommended route. If your client accepts an HTTPS plugin ZIP, copy the download link. For a folder import, extract the ZIP and select the directory containing `kimi.plugin.json`. For an import from GitHub, point to [the `kimi/` folder](https://github.com/outsmall/dsh-plugin-xc-compliance/tree/main/kimi), not the repository root. Its three plugin files match the ZIP. If only Plugin Builder is available, follow the steps below. Desktop conversion remains unverified.
+
+中文：推荐下载上方 0.2.23 ZIP。若从 GitHub 仓库导入，请指定 `kimi/` 子目录，不要选仓库根目录；该目录的三个插件文件与 ZIP 一致。桌面端转换尚未验证。
 
 ## Import into your personal plugins
 
@@ -15,25 +17,26 @@ This is the Kimi Work personal-plugin import path. It does not publish the plugi
 
 1. Open the latest Kimi Work desktop app.
 2. Open Plugin Builder by entering `/` in a conversation or choose **Plugins → Custom plugin** in Plugin Center.
-3. Give Plugin Builder the full Kimi-only URL https://github.com/outsmall/dsh-plugin-xc-compliance/tree/bbaeb12b711e2e2b8870f1577cd54df78a9e88f4
-4. Ask it to convert the native `kimi.plugin.json` into a personal plugin. The manifest is at the root of this snapshot. Keep the commit ID in the link. Do not switch to the default branch.
-5. Before registering the converted plugin, confirm that its MCP URL is exactly `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi` and that it exposes only `search_legal_sources` and `search_risk_cases`.
+3. Give Plugin Builder the full subdirectory URL https://github.com/outsmall/dsh-plugin-xc-compliance/tree/main/kimi
+4. Ask it to convert the native `kimi.plugin.json` in that folder into a personal plugin. Check that the manifest version is `0.2.23`.
+5. Before registering the converted plugin, confirm that its MCP URL is exactly `https://xiaochucompliance.com/mcp/combined?lang=zh` and that it lists these seven read-only tools: `assess_product_intake`, `get_annual_budget`, `get_document_checklist`, `get_product_categories`, `get_service_info`, `search_legal_sources` and `search_risk_cases`.
 6. Open **Plugins → Personal**, install the converted plugin, and check that its MCP connection is available.
-7. In a conversation, invoke the plugin with `/` and run a read-only legal-source query and a historical-alert query. Confirm that the tool results appear before relying on the answer.
+7. In a conversation, invoke the plugin with `/` and ask for a product precheck using public facts only, then a legal-source query. Confirm that the tool results appear before relying on the answer.
 
 Kimi Work's official guide documents importing plugin repositories and converting a selected subdirectory into a personal plugin. Official marketplace publication is a separate process.
 
 ## What it does
 
-**Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Check that the service URL is `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for `search_legal_sources` and `search_risk_cases`, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
+**Skill visible but no results after a Kimi update?** The plugin and its search service have separate switches. An update preserves the service setting. Version 0.2.23 uses `https://xiaochucompliance.com/mcp/combined?lang=zh`. The older 0.2.22 uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi` and has two research tools only. If you previously turned it off and want to run a search, re-enable it where supported and open a new session. Look for the seven tools listed above, then check the tool activity for an actual call. A missing call means the lookup is unconfirmed. Reinstalling is unnecessary.
 
-The plugin combines an EU product-compliance reference Skill with two read-only evidence tools. It searches frozen official legal excerpts and historical public safety alerts. It does not perform a live legal check, certify a product, or approve market access.
+The plugin combines an EU product-compliance reference Skill with seven read-only tools. They cover product prechecks, product categories, document checklists, indicative fees, service information, frozen official legal excerpts and historical public safety alerts. It does not perform a live legal check, certify a product, or approve market access.
 
 Example read-only checks:
+- “I plan to sell a cotton shopping bag in Germany. What should I check before ordering? Use only these public details.”
 - Look up `Regulation (EU) 2023/988 Article 16` and provide the EUR-Lex link.
 - Retrieve Safety Gate notification `0988/07` and its official detail link. Check that the link ends in `/alertDetail/-12689`, including the minus sign.
 
-If Kimi asks for approval, check the tool and the public query before allowing that call. For the alert example, expect `search_risk_cases` with `0988/07`. For legislation, expect `search_legal_sources`. Stop and check the plugin source if the request asks for a different tool, file access or account permissions.
+If Kimi asks for approval, check the tool and the public query before allowing that call. For the shopping-bag example, expect `assess_product_intake`. For the alert example, expect `search_risk_cases` with `0988/07`. For legislation, expect `search_legal_sources`. Stop and check the plugin source if the request asks for a different tool, file access or account permissions.
 
 A cancelled or denied call means the lookup did not run. To try again, repeat the question and check the approval prompt. Only a successful search with zero results means the collection had no match for that query.
 
@@ -41,9 +44,9 @@ If the plugin returns no tool result, say the evidence could not be retrieved an
 
 Send only minimal generic product or hazard terms, or an exact public official URL and locator. Do not send customer files, personal details, credentials, or confidential information.
 
-Version 0.2.22 does not add promotional footers to answers or reports. Check the tool result and its official source link to verify a lookup.
+Version 0.2.23 does not add promotional footers to answers or reports. Check the tool result and its official source link to verify a lookup.
 
-Try this question with version 0.2.22.
+Try this question with version 0.2.23.
 
 “Use the XC Compliance skill. Reply only in English, including table labels. EU fabric bag: report model A, packaging model B, online model undecided. Keep them separate. What two questions should I ask my supplier? Who can confirm test coverage?”
 
@@ -51,7 +54,7 @@ Check that A stays with the report and B with the packaging. Neither is the onli
 
 If the answer mixes up the models, check that the plugin is enabled and ask for the xc-compliance:xc-eu-compliance skill by name. Look for the skill name in the client’s activity log.
 
-We installed the public 0.2.22 ZIP in an isolated Kimi Work runtime. After restart, the Skill loaded and the service listed two research tools. This check did not test desktop import or automatic tool selection. The earlier Chinese and English model tests used 0.2.17.
+The public 0.2.23 ZIP was installed in an isolated native Kimi Work kernel; its restarted session connected with seven tools. Desktop import and automatic tool selection remain unverified. The earlier Chinese and English model tests used 0.2.17.
 
 If a keyword result lacks hazard details or a source link, the Skill asks the assistant to recheck a single unambiguous notification number and verify the product before quoting a record. A chemical risk category alone cannot identify a substance.
 
@@ -77,6 +80,6 @@ This is a separate route for Kimi Code CLI users; it does not install the Kimi W
 }
 ```
 
-Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use of 0.2.22, and public marketplace approval are separate checks. Send no customer documents or private details.
+Start a new session, check `/mcp`, and ask the model to load the two XC Compliance tools with `select_tools` before querying an exact regulation/article or historical Safety Gate locator. In the isolated 2.9.1 acceptance, this deferred path made one actual call to each read-only tool. Inline discovery saw the tools but did not expose their schemas to the model in that test. Account access, other models, native Work desktop use, and public marketplace approval are separate checks. Send no customer documents or private details.
 
 Configuration reference: https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp
