@@ -85,7 +85,7 @@ New installs use the combined read-only endpoint for product intake, category op
 
 [Check your R7 setup with the backpack example · 用背包示例验证初筛](#r7-check)
 
-Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://agent.xiaochucompliance.com/agent-tools/mcp/kimi`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. Category: Tools & Capabilities.
+Find the GPSR article behind a marketplace request or check similar Safety Gate alerts. The DeepSeek Harness plugin uses `https://agent.xiaochucompliance.com/agent-tools/mcp/deepseek`. The [Kimi package](#kimi-package-in-this-repository) uses `https://xiaochucompliance.com/mcp/combined?lang=zh`. Both offer read-only research with `search_legal_sources` and `search_risk_cases` for manufacturers and exporters. The Kimi package also provides five other read-only tools, including the product precheck. Category: Tools & Capabilities.
 
 The service uses frozen evidence. Responses identify source URLs and evidence scope. Product applicability and current law require separate assessment.
 
@@ -465,6 +465,8 @@ For setup in Claude, see the [English guide](docs/claude-connector-guide.md) or 
 **Kimi Work 0.2.23** 提供商品初筛、法规、历史通报、资料、费用及服务等七项只读工具。其他需求可直接看[免费商品初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)、[资料清单](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)或[欧代报价](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)。仅填写公开信息即可初筛，无需登录或上传文件。
 
 [Kimi Work 中文安装与试用指南](docs/kimi-work-zh.md) · [Download the Kimi 0.2.23 ZIP](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/kimi-work-0.2.23/xc-compliance-kimi-0.2.23.zip)
+
+The ZIP is the recommended route. To import from this repository instead, select [the `kimi/` folder](kimi), not the repository root. 推荐使用 ZIP。若从本仓库导入，请指定 [`kimi/` 子目录](kimi)，不要选仓库根目录。
 
 [GitHub release · Kimi Work 0.2.22 备用下载](https://github.com/outsmall/dsh-plugin-xc-compliance/releases/download/clients-r16-kimi-0.2.22-qwen-0.4.6/xc-compliance-kimi-0.2.22.zip)
 
