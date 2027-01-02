@@ -43,7 +43,7 @@ GPSR: EU Product Safety Checks
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh#free-preparation)
 
 助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
@@ -146,7 +146,7 @@ GPSR: EU Product Safety Checks
 
 按五年总价、每年 365 天折算，并非按日付款。[查看美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh&selected=intro)
+[在 ChatGPT 试查](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [向 AI 咨询我的产品](https://xiaochucompliance.com/consult?lang=zh) · [30 天免费合规准备（不含欧代授权）](https://xiaochucompliance.com/plans?lang=zh#free-preparation)
 
 助手使用已收录的法规和历史通报，请核对最新官方文本。聊天不会提交申请或授予欧代资格。以上报价为欧代服务费。
 
@@ -175,7 +175,7 @@ Includes up to 100 confirmed, eligible low-risk product families per contracting
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en&selected=intro)
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en#free-preparation)
 
 Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
 
@@ -278,7 +278,7 @@ Includes up to 100 confirmed, eligible low-risk product families per contracting
 
 Based on 365 days a year. The daily figure is for comparison only. [View pricing](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=docs&utm_campaign=gpsr_listing)
 
-[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en&selected=intro)
+[Try in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b070c7ab2888191a8724102b1e7173e) · [Ask the AI about my product](https://xiaochucompliance.com/consult?lang=en) · [30-day free compliance preparation (no EU representation)](https://xiaochucompliance.com/plans?lang=en#free-preparation)
 
 Check current official texts. The assistant uses saved sources and historical alerts. Chat does not file applications or appoint a representative. Prices refer to representation services.
 

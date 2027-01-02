@@ -225,13 +225,13 @@ Check product labels, test reports and past safety alerts. Once connected, start
 
 **同款商品在多个平台销售，欧代费用怎么算？** 同一经营主体的同一产品系列只计一次，系列内不同颜色、尺码、型号或条码不另收费。每个变体仍需登记唯一编号。[五年标准套餐](https://xiaochucompliance.com/plans?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列，按[美元报价](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing)折算，平均每天约 0.22 美元。
 
-**可以先免费准备吗？** [30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh&selected=intro)：可整理最多 100 个产品系列、查看资料缺项、完成资料预审，并预览标签和上架资料。不收款，不续期。免费准备不包含欧代授权，期间请勿将欧代信息用于标签、包装或平台。正式欧代委任须另行审核、签约并付款。
+**可以先免费准备吗？** [30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh#free-preparation)：可整理最多 100 个产品系列、查看资料缺项、完成资料预审，并预览标签和上架资料。不收款，不续期。免费准备不包含欧代授权，期间请勿将欧代信息用于标签、包装或平台。正式欧代委任须另行审核、签约并付款。
 
 **儿童用品、带电或含电池产品、食品接触产品、化妆品和防护用品能办欧代吗？** 可以提交，由人工评估后确认能否办理和费用。可先用[免费初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)查看要点，所有产品都能查。化妆品和医疗器械另行评估和报价。
 
 **Do I pay for each marketplace or variant?** For one business, Xiaochu counts the same product family once across marketplaces. Colours, sizes, models and barcodes within that family do not add fees. Each variant still needs its own identifier. The [five-year standard plan](https://xiaochucompliance.com/plans?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing) covers up to 100 confirmed, eligible low-risk product families per contracting business and averages about US$0.22 per day.
 
-**Can I prepare for free first?** Yes, with [30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en&selected=intro). Organise up to 100 product families, find missing documents, get a document pre-review and preview your label and listing information. No payment is taken, and it does not renew. Free preparation does not include EU representation, so do not use our details on labels, packaging or listings during it. EU representation requires a separate review, signed agreement and payment.
+**Can I prepare for free first?** Yes, with [30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en#free-preparation). Organise up to 100 product families, find missing documents, get a document pre-review and preview your label and listing information. No payment is taken, and it does not renew. Free preparation does not include EU representation, so do not use our details on labels, packaging or listings during it. EU representation requires a separate review, signed agreement and payment.
 
 **Can you represent children's products, electrical or battery-powered products, food-contact products, cosmetics or personal protective equipment?** You can apply. These go to manual review, and we confirm whether we can take them on and the price. Start with the [free precheck](https://xiaochucompliance.com/agent-check?lang=en&utm_source=dsh-plugin&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck), which is open to all products. Cosmetics and medical devices are assessed and quoted separately.
 
